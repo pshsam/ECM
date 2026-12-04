@@ -692,6 +692,7 @@
   },
   "infinity-nikki:EYESONTHEGOLDENFEAST": {
     "reward": "헤드웨어 'Flavorful Moments'",
+    "expireDate": "2027-08-09",
     "src": [
       "https://x.com/InfinityNikkiEN/status/2086739343780323337",
       "https://www.pockettactics.com/infinity-nikki/codes",
@@ -1050,6 +1051,13 @@
       "https://www.pockettactics.com/rise-of-kingdoms/codes"
     ],
     "removed": "2026-11-04"
+  },
+  "rise-of-kingdoms:ROKTHX2026": {
+    "reward": "추수감사절 선물 코드",
+    "expireDate": "2026-12-26",
+    "src": [
+      "https://x.com/riseofkingdoms/status/2125809272525304144"
+    ]
   },
   "roblox-99-nights-in-the-forest:afterparty": {
     "reward": "다이아몬드 15개",
