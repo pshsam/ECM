@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-09 05:55",
+ "updated": "2026-12-09 06:03",
  "mode": "새 날",
  "blogs": {
   "gamenews": [
@@ -828,66 +828,66 @@
   ]
  },
  "ecm": {
-  "report_date": "2026-12-08",
+  "report_date": "2026-12-09",
   "topics": [
    {
     "rank": 1,
-    "title": "검은사막 쿠폰 코드 5개, 12월8·9일 마감 전에 등록하는 법",
+    "title": "로스트아크 12월9일 정기점검, 2부 업데이트 예고 정리",
     "keywords": [
-     "검은사막 쿠폰",
-     "검은사막 코드 등록"
+     "로스트아크 2부 업데이트",
+     "로스트아크 점검"
     ],
-    "reason": "ECM 카탈로그에 이미 등록된 살아 있는 코드 5개가 12월8일·9일에 차례로 마감된다(펄어비스 공식 공지 근거). 오늘(12/8) 기준 카탈로그를 재확인해도 여전히 5개가 살아 있어 마감 임박 콘텐츠로 아직 유효하다(검색량지수 11.74168, 추세 하락, 경쟁글 7049건)",
-    "outline": "1) 지금 쓸 수 있는 코드 5개와 보상 요약(코드 문자열 대신 ECM 쿠폰 페이지 링크로 안내) 2) 공식 홈페이지 [상점]-[쿠폰사용] 등록 경로 3) 인게임 [ESC-모험가지원센터(F11)-쿠폰사용] 경로 4) 보상은 편지(B)로 수령 5) 마감 전 체크리스트(12/8·12/9 중 어느 코드가 먼저 마감되는지)",
+    "reason": "로스트아크 공식 공지(12/8 게시)로 12월9일(수) 06~10시 점검과 11/25부터 사전 공지된 '2부 업데이트' 개편 예고가 확인됐다. ECM에 이미 로스트아크 쿠폰 페이지가 있어 트래픽 연결이 바로 된다. (네이버 검색량지수 데이터 없음, 추세 데이터 없음, 경쟁글 2330건)",
+    "outline": "1) 12/9 점검 시간(06~10시) 2) 2부 업데이트 사전 공지 핵심(장비·각인·보석·생활 개편 예고, 적용일 미정) 3) 로스트아크 쿠폰은 지금 없다는 점과 ECM 쿠폰 페이지 안내 4) 다음에 코드 나오면 어디서 확인하는지",
     "score": 8.5,
-    "game_name": "검은사막 PC",
-    "catalog_status": "있음_쿠폰있음",
-    "evidence_date": "2026-12-08",
-    "evidence_url": "https://www.kr.playblackdesert.com/News/Notice/Detail?groupContentNo=10748",
+    "game_name": "로스트아크",
+    "catalog_status": "있음_쿠폰없음",
+    "evidence_date": "2026-12-09",
+    "evidence_url": "https://lostark.game.onstove.com/News/Notice/Views/13613",
     "fact_check": "확인",
-    "blog_post_count": 7049,
-    "search_volume_latest": 11.74168,
-    "search_volume_trend": "하락",
-    "monthly_search_total": 510,
-    "est_click_total": 1
-   },
-   {
-    "rank": 2,
-    "title": "왈츠앤잼 크래프톤 신작, 가격 2만7천원·15% 할인 정리(12/17까지)",
-    "keywords": [
-     "왈츠앤잼",
-     "크래프톤 신작"
-    ],
-    "reason": "크래프톤 산하 플라이웨이게임즈가 12/3 정식 출시, 국내 스팀·스위치2 가격·할인율이 매체(아이뉴스24)로 확인됨. 검색량지수 100·추세 상승, 경쟁글 927건으로 틈새가 뚜렷하다 (카탈로그 없음 — 추가 필요)",
-    "outline": "1) 게임 소개(크래프톤·플라이웨이게임즈, 탑다운 퍼즐 액션) 2) 출시일·플랫폼(12/3, PC·PS5·스위치2) 3) 가격·할인(2만7천원, 15% 할인 12/17까지) 4) 지금 쿠폰·이벤트 코드가 있는지 확인(공식 발표 전이라면 '없음'을 사실대로 안내) 5) ECM에 게임이 추가되면 쿠폰 코드 페이지로 연결 예정",
-    "score": 8.0,
-    "game_name": "왈츠앤잼",
-    "catalog_status": "없음",
-    "evidence_date": "2026-12-08",
-    "evidence_url": "https://inews24.com/view/2033587",
-    "fact_check": "확인",
-    "blog_post_count": 927,
-    "search_volume_latest": 100,
-    "search_volume_trend": "상승",
-    "monthly_search_total": 1790,
+    "blog_post_count": 2330,
+    "search_volume_latest": null,
+    "search_volume_trend": null,
+    "monthly_search_total": 20,
     "est_click_total": 0
    },
    {
-    "rank": 3,
-    "title": "보더랜드4 SHiFT 코드 등록 방법, 볼트 헌터 스킨 받는 법",
+    "rank": 2,
+    "title": "니케 승리의여신 겨울 업데이트 COZY ROZY X-MAS, 쿠폰 입력 방법",
     "keywords": [
-     "SHiFT 코드 등록",
-     "보더랜드4 코드"
+     "니케 쿠폰",
+     "니케 COZY ROZY X-MAS"
     ],
-    "reason": "ECM 카탈로그에 보더랜드(SHiFT) 코드가 16개나 등록돼 있지만(오늘 재확인해도 16개 그대로) 블로그에는 '기록 분석' 글만 있고 실제 '등록 방법' 가이드가 없다. 2K 공식 SHiFT 사용자 가이드로 절차가 확인됨 (검색량 데이터 없음, 경쟁글 9373건)",
-    "outline": "1) SHiFT 계정 만들기(무료, 플랫폼 계정 연동 필요) 2) 웹사이트에서 등록: SHiFT 사이트 로그인 → Rewards 탭에서 코드 입력 3) 게임 내 등록: 일시정지 메뉴 → Social → SHiFT → Rewards 4) 코드 적용에는 게임이 실행 중이어야 함 5) ECM 보더랜드 코드 목록 링크로 지금 쓸 수 있는 코드 확인",
-    "score": 8.0,
-    "game_name": "보더랜드 (SHiFT)",
-    "catalog_status": "있음_쿠폰있음",
-    "evidence_date": "2026-12-08",
-    "evidence_url": "https://borderlands.2k.com/borderlands-4/news/shift-user-guide/",
+    "reason": "인벤글로벌 보도(12/8)로 니케 겨울 업데이트 'COZY ROZY X-MAS'(21일 접속 보상, 한정 코스튬)가 확인됐다. 검색량(PC+모바일) 2,560·예상클릭 9로 ECM 후보 중 수치가 가장 안정적이다. (네이버 검색량지수 11.2, 추세 하락, 경쟁글 5070건)",
+    "outline": "1) 겨울 업데이트 핵심(21일 누적 접속 이벤트, 한정 코스튬) 2) 니케 쿠폰 입력 방법(공식 교환 페이지·우편함) 3) 지금 등록된 코드가 있는지(카탈로그 기준 없음) 4) 공식 카페·X에서 코드 확인하는 법",
+    "score": 8.2,
+    "game_name": "승리의 여신: 니케",
+    "catalog_status": "있음_쿠폰없음",
+    "evidence_date": "2026-12-09",
+    "evidence_url": "https://www.invenglobal.com/articles/29439/goddess-of-victory-nikke-adds-two-new-ssrs-in-winter-update",
     "fact_check": "확인",
-    "blog_post_count": 9373,
+    "blog_post_count": 5070,
+    "search_volume_latest": 11.1816,
+    "search_volume_trend": "하락",
+    "monthly_search_total": 2560,
+    "est_click_total": 9
+   },
+   {
+    "rank": 3,
+    "title": "TL 쓰론 앤 리버티 4.24.0 업데이트, 무기 스킬 밸런스 정리",
+    "keywords": [
+     "TL 쓰론앤리버티 업데이트",
+     "TL 4.24.0"
+    ],
+    "reason": "인벤 TL 게시판 공지로 12월9일(수) 점검과 4.24.0 업데이트(무기 스킬 밸런스)가 확인됐다. 카탈로그에 이미 있는 게임이라 ECM 쿠폰 페이지로 바로 연결된다. (네이버 검색량지수 데이터 없음, 경쟁글 1035건)",
+    "outline": "1) 12/9 점검 시간 2) 4.24.0 무기 스킬 밸런스 변경 핵심(전→후 표) 3) TL 쿠폰은 지금 없다는 점, ECM 쿠폰 페이지 링크",
+    "score": 7.5,
+    "game_name": "TL (쓰론 앤 리버티)",
+    "catalog_status": "있음_쿠폰없음",
+    "evidence_date": "2026-12-09",
+    "evidence_url": "https://www.inven.co.kr/board/tl/6068/19589",
+    "fact_check": "확인",
+    "blog_post_count": 1035,
     "search_volume_latest": null,
     "search_volume_trend": null,
     "monthly_search_total": null,
@@ -895,148 +895,147 @@
    },
    {
     "rank": 4,
-    "title": "포켓몬 GO 아디다스 콜라보 코드, 아바타 신발 받는 법",
+    "title": "에픽세븐 12월10일 업데이트, 8년 만의 신규 속성 에테르 추가",
     "keywords": [
-     "포켓몬고 코드",
-     "포켓몬고 아디다스"
+     "에픽세븐 에테르",
+     "에픽세븐 12월 업데이트"
     ],
-    "reason": "포켓몬GO 공식 뉴스(pokemongo.com/ko/news)로 확인된 코드로, ECM 카탈로그에 이미 등록돼 있지만 전용 가이드 글은 없다. 오늘 재확인해도 카탈로그에 1개 그대로 살아 있다. 월간 검색량 2,550으로 가장 크다 (검색량지수 4.73001, 추세 하락, 경쟁글 18147건)",
-    "outline": "1) 아디다스 콜라보 코드로 받는 보상(아바타 신발) 2) 코드 등록 경로(포켓몬GO 앱 내 설정-프로모션 코드) 3) 유효기간(2027년1월15일까지) 4) ECM 포켓몬GO 코드 페이지 링크",
-    "score": 8.0,
-    "game_name": "포켓몬 GO",
-    "catalog_status": "있음_쿠폰있음",
-    "evidence_date": "2026-12-08",
-    "evidence_url": "https://pokemongo.com/ko/news/pokemon-x-adidas-2026",
+    "reason": "인벤글로벌 보도로 12월10일 에픽세븐에 출시 8년 만의 신규 속성 '에테르'와 신규 영웅 '사이키'가 추가됨이 확인됐다. 카탈로그 게임이라 ECM 쿠폰 페이지 연결 가능. (경쟁글 84건으로 틈새가 있다)",
+    "outline": "1) 에테르 속성이 왜 화제인가(8년 만의 첫 신규 속성) 2) 신규 영웅 사이키 픽업 기간(12/10~1/7) 3) 에픽세븐 쿠폰은 지금 없다는 점, ECM 쿠폰 페이지 링크",
+    "score": 7.3,
+    "game_name": "에픽세븐",
+    "catalog_status": "있음_쿠폰없음",
+    "evidence_date": "2026-12-09",
+    "evidence_url": "https://www.invenglobal.com/articles/29404/epic-seven-reveals-december-update-featuring-new-element-aether-after-8-years",
     "fact_check": "확인",
-    "blog_post_count": 18147,
-    "search_volume_latest": 4.73001,
-    "search_volume_trend": "하락",
-    "monthly_search_total": 2550,
-    "est_click_total": 0
-   },
-   {
-    "rank": 5,
-    "title": "일랜시아 모바일 12월1일 정식 출시, 넥슨 리플레이 1호작 정리",
-    "keywords": [
-     "일랜시아 모바일",
-     "넥슨 리플레이"
-    ],
-    "reason": "넥슨의 리마스터 브랜드 '리플레이' 1호작으로 12/1 무료·한국어 지원 정식 출시(인벤글로벌 확인). 월간 검색량 79,100으로 TOP10 중 가장 크고 경쟁글은 1,511건으로 적다 (검색량지수 68.05325, 추세 상승) (카탈로그 없음 — 추가 필요)",
-    "outline": "1) 일랜시아 모바일이 뭔가요(2002년 원작의 리마스터, 넥슨 리플레이 1호작) 2) 출시일·가격(12/1, 무료) 3) 사전예약 보상이 있었는지(공식 발표 기준만) 4) 지금 이벤트 코드가 있는지 확인(없으면 사실대로) 5) ECM에 게임이 추가되면 쿠폰 코드 페이지로 연결 예정",
-    "score": 7.5,
-    "game_name": "일랜시아 모바일",
-    "catalog_status": "없음",
-    "evidence_date": "2026-12-08",
-    "evidence_url": "https://www.invenglobal.com/articles/29309/elancia-mobile-officially-launches-on-december-1",
-    "fact_check": "확인",
-    "blog_post_count": 1511,
-    "search_volume_latest": 68.05325,
-    "search_volume_trend": "상승",
-    "monthly_search_total": 79100,
-    "est_click_total": 0
-   },
-   {
-    "rank": 6,
-    "title": "리그 오브 레전드 26.24 패치 12월9일, 점검 시간과 변경점 정리",
-    "keywords": [
-     "롤 26.24패치",
-     "리그오브레전드 패치"
-    ],
-    "reason": "라이엇 공식 패치표+매체 기사로 12/9(수) 6~13시 한국 서버 점검이 확인됐다. 경쟁글이 68건으로 TOP10 중 가장 적어 틈새가 뚜렷하다(검색량지수 100, 추세 상승, 월간 검색량 100) (카탈로그 없음 — 추가 필요)",
-    "outline": "1) 점검 시간(12/9 6시~13시) 2) 이번 패치 핵심 변경점(공식 패치노트 수치 그대로, 반올림·추측 금지) 3) 밸런스 변경 전→후 표 4) 새 이벤트·상점 변경(있으면) 5) ECM에는 롤 코드/쿠폰 생태계가 없어 추가 대상은 아님 — 참고용 뉴스 주제",
-    "score": 6.5,
-    "game_name": "리그 오브 레전드",
-    "catalog_status": "없음",
-    "evidence_date": "2026-12-08",
-    "evidence_url": "https://www.xportsnews.com/article/2225166",
-    "fact_check": "확인",
-    "blog_post_count": 68,
-    "search_volume_latest": 100,
-    "search_volume_trend": "상승",
-    "monthly_search_total": 100,
-    "est_click_total": 0
-   },
-   {
-    "rank": 7,
-    "title": "패스 오브 엑자일2 12월12일 정식 출시! 신규 클래스 2종 정리 (가격·한국어 지원)",
-    "keywords": [
-     "패스오브엑자일2",
-     "POE2 정식출시"
-    ],
-    "reason": "카카오게임즈 공식 발표로 12/12 정식 출시가 확정됐고 음성까지 한국어 지원, 전직 클래스 2종 추가가 매체(위키트리)로 확인됨. 월간 검색량 11,390으로 크지만 경쟁글도 15,467건으로 많다(검색량지수 28.24945, 추세 하락) (카탈로그 없음 — 추가 필요)",
-    "outline": "1) 얼리 액세스를 마치고 12/12 정식 서비스 시작(액트5·6 추가) 2) 신규 전직 클래스 '어쌔신'·'인필트레이터' 3) 가격·플랫폼(PC, 무료 F2P) 4) 한국어 음성 더빙 지원 5) 사전 인증 이벤트(추첨 굿즈) — 코드성 혜택은 공식 확인된 것만, 추측 금지",
-    "score": 6.0,
-    "game_name": "패스 오브 엑자일2",
-    "catalog_status": "없음",
-    "evidence_date": "2026-12-08",
-    "evidence_url": "https://www.wikitree.co.kr/articles/1173380",
-    "fact_check": "확인",
-    "blog_post_count": 15467,
-    "search_volume_latest": 28.24945,
-    "search_volume_trend": "하락",
-    "monthly_search_total": 11390,
-    "est_click_total": 30
-   },
-   {
-    "rank": 8,
-    "title": "트릭컬 리바이브 특별 쿠폰, 브랜드 사이트에서 받는 법",
-    "keywords": [
-     "트릭컬리바이브 쿠폰"
-    ],
-    "reason": "트릭컬 리바이브 공식 브랜드 사이트(trickcal.com/revive/specialcoupon)의 상시 쿠폰으로, ECM 카탈로그에 있지만(오늘 재확인해도 1개 그대로) 전용 가이드가 없다. 경쟁글이 779건으로 적어 틈새가 있다 (검색량지수 3.43137, 추세 하락, 월간 검색량 260)",
-    "outline": "1) 쿠폰 내용(사도 모집 티켓 10개, 시온 포스터) 2) 받는 곳(trickcal.com/revive/specialcoupon, 브랜드 사이트 런칭 기념) 3) 게임 내 등록 경로 4) ECM 트릭컬 리바이브 코드 페이지 링크",
-    "score": 6.0,
-    "game_name": "트릭컬 리바이브",
-    "catalog_status": "있음_쿠폰있음",
-    "evidence_date": "2026-12-08",
-    "evidence_url": "https://trickcal.com/revive/specialcoupon",
-    "fact_check": "확인",
-    "blog_post_count": 779,
-    "search_volume_latest": 3.43137,
-    "search_volume_trend": "하락",
-    "monthly_search_total": 260,
-    "est_click_total": 0
-   },
-   {
-    "rank": 9,
-    "title": "인피니티 니키 코드 2개, 다이아·블링 받는 법",
-    "keywords": [
-     "인피니티니키 코드"
-    ],
-    "reason": "공식 X(@InfinityNikkiEN)와 매체(pockettactics·pcgamesn) 두 곳으로 확인된 코드 2개가 ECM 카탈로그에 등록돼 있지만(오늘 재확인해도 2개 그대로) 전용 가이드가 없다",
-    "outline": "1) 코드로 받는 보상(헤드웨어, 다이아 200개·블링 20,000) 2) 게임 내 코드 입력 경로 3) 유효기간(2027년) 4) ECM 인피니티 니키 코드 페이지 링크",
-    "score": 5.5,
-    "game_name": "인피니티 니키",
-    "catalog_status": "있음_쿠폰있음",
-    "evidence_date": "2026-12-08",
-    "evidence_url": "https://x.com/InfinityNikkiEN/status/2086739343780323337",
-    "fact_check": "확인",
-    "blog_post_count": 135,
+    "blog_post_count": 84,
     "search_volume_latest": null,
     "search_volume_trend": null,
     "monthly_search_total": null,
     "est_click_total": 0
    },
    {
-    "rank": 10,
-    "title": "니케 COZY ROZY X-MAS 업데이트, 신규 SSR 2종 정리",
+    "rank": 5,
+    "title": "천상비M2 정식 출시, 사전예약 100만 돌파 정리",
     "keywords": [
-     "니케 업데이트",
-     "COZY ROZY"
+     "천상비M2",
+     "천상비M2 사전예약"
     ],
-    "reason": "InvenGlobal 기사로 신규 SSR 2종 추가를 포함한 겨울 업데이트가 확인됨. ECM 카탈로그에 게임은 있지만 지금 살아 있는 쿠폰 코드는 없어(있음_쿠폰없음) 제목에 '쿠폰'을 넣지 않고 업데이트 소식으로만 다룬다(검색량지수 50, 추세 하락, 경쟁글 9896건)",
-    "outline": "1) COZY ROZY X-MAS 업데이트 핵심(신규 SSR 2종) 2) 접속 보상(12/21까지) 3) 지금 쿠폰 코드가 있는지 확인(없으면 '없음'을 사실대로 안내, 생기면 ECM 니케 페이지로 연결) 4) ECM에는 니케가 이미 있지만 쿠폰이 없다는 점 안내",
-    "score": 5.0,
-    "game_name": "승리의 여신: 니케",
-    "catalog_status": "있음_쿠폰없음",
-    "evidence_date": "2026-12-08",
-    "evidence_url": "https://www.invenglobal.com/articles/29439/goddess-of-victory-nikke-adds-two-new-ssrs-in-winter-update",
+    "reason": "인벤글로벌 보도로 세시소프트의 천상비M2가 12월8일 정식 출시, 사전예약 100만 돌파가 확인됐다. 검색량(PC+모바일) 20,070으로 수치가 강하다. 카탈로그에 없는 신작이라 추가가 필요하다. (네이버 검색량지수 92.4, 추세 상승, 경쟁글 156건) (카탈로그 없음 — 추가 필요)",
+    "outline": "1) 어떤 게임인가(천상비 IP 모바일 신작) 2) 출시일·플랫폼, 사전예약 100만 3) 지금 쿠폰 등록 여부(확인 안 됨) 4) ECM에 게임 추가되면 쿠폰 등록 예정",
+    "score": 6.5,
+    "game_name": "천상비M2",
+    "catalog_status": "없음",
+    "evidence_date": "2026-12-09",
+    "evidence_url": "https://www.invenglobal.com/articles/29224/sesisoft-to-officially-launch-cheonsangbi-m2-on-december-8",
     "fact_check": "확인",
-    "blog_post_count": 9896,
-    "search_volume_latest": 50,
+    "blog_post_count": 156,
+    "search_volume_latest": 92.4372,
+    "search_volume_trend": "상승",
+    "monthly_search_total": 20070,
+    "est_click_total": 0
+   },
+   {
+    "rank": 6,
+    "title": "일랜시아 모바일 정식 출시, 넥슨 리플레이 1호작 사전예약 정리",
+    "keywords": [
+     "일랜시아 모바일",
+     "넥슨 리플레이"
+    ],
+    "reason": "인벤글로벌 보도로 게임듀오의 일랜시아 모바일이 12월1일 정식 출시(넥슨 IP 개방 '넥슨 리플레이' 1호작)됨이 확인됐다. 검색량(PC+모바일) 82,000으로 ECM 후보 중 가장 크다. 카탈로그에 없는 신작. (네이버 검색량지수 73.9, 추세 상승, 경쟁글 1544건) (카탈로그 없음 — 추가 필요)",
+    "outline": "1) 넥슨 리플레이 1호작이라는 의미 2) 출시일·플랫폼(PC·모바일 동시) 3) 사전예약 30만 돌파 4) 지금 쿠폰 등록 여부(확인 안 됨)",
+    "score": 6.3,
+    "game_name": "일랜시아 모바일",
+    "catalog_status": "없음",
+    "evidence_date": "2026-12-09",
+    "evidence_url": "https://www.invenglobal.com/articles/29309/elancia-mobile-officially-launches-on-december-1",
+    "fact_check": "확인",
+    "blog_post_count": 1544,
+    "search_volume_latest": 73.87952,
+    "search_volume_trend": "상승",
+    "monthly_search_total": 82000,
+    "est_click_total": 0
+   },
+   {
+    "rank": 7,
+    "title": "발로란트 마스터스 서울 2027 티켓, 일반예매 등급·구매처 정리",
+    "keywords": [
+     "발로란트 마스터스 서울",
+     "마스터스 서울 티켓"
+    ],
+    "reason": "인벤글로벌 보도로 2027년2월20일~3월7일 고양 킨텍스 발로란트 국제대회와 12월9일 일반예매가 확인됐다. 쿠폰과는 무관하지만 게임 화제성이 커 트래픽 유입용으로 가치가 있다. 카탈로그에 없는 게임. (네이버 검색량지수 100, 추세 상승, 경쟁글 384건) (카탈로그 없음 — 추가 필요)",
+    "outline": "1) 대회 개요(2027년2월 고양 킨텍스) 2) 티켓 예매 일정(12/8 선예매, 12/9 일반예매) 3) 발로란트는 쿠폰보다 티켓 소식 중심이라는 점 안내",
+    "score": 5.5,
+    "game_name": "발로란트",
+    "catalog_status": "없음",
+    "evidence_date": "2026-12-09",
+    "evidence_url": "https://www.invenglobal.com/articles/29354/valorant-masters-seoul-to-be-held-at-kintex-on-feb-20-next-year",
+    "fact_check": "확인",
+    "blog_post_count": 384,
+    "search_volume_latest": 100,
+    "search_volume_trend": "상승",
+    "monthly_search_total": 510,
+    "est_click_total": 0
+   },
+   {
+    "rank": 8,
+    "title": "닌자 베이스볼 리그맨 베이시스 로디드 출시, 가격·한국어 지원 정리",
+    "keywords": [
+     "닌자 베이스볼 리그맨"
+    ],
+    "reason": "게임메카 보도로 12월10일 '닌자 베이스볼 리그맨: 베이시스 로디드' 출시가 확인됐다. 카탈로그에 없는 게임. (네이버 검색량지수 26.8, 추세 하락, 경쟁글 251건) (카탈로그 없음 — 추가 필요)",
+    "outline": "1) 어떤 게임인가(레트로 야구 액션 리부트) 2) 출시일·가격·한국어 지원 여부 3) 쿠폰 등록 여부(확인 안 됨)",
+    "score": 5.0,
+    "game_name": "닌자 베이스볼 리그맨",
+    "catalog_status": "없음",
+    "evidence_date": "2026-12-09",
+    "evidence_url": "https://www.gamemeca.com/view.php?gid=1784346",
+    "fact_check": "확인",
+    "blog_post_count": 251,
+    "search_volume_latest": 26.81388,
     "search_volume_trend": "하락",
-    "monthly_search_total": 220,
-    "est_click_total": 14
+    "monthly_search_total": 770,
+    "est_click_total": 0
+   },
+   {
+    "rank": 9,
+    "title": "LCK 2027 스토브리그 로스터, 10개팀 핵심 이동 정리",
+    "keywords": [
+     "LCK 스토브리그"
+    ],
+    "reason": "위키트리 보도로 2027시즌 LCK 10개팀 로스터 이동 현황이 확인됐다. 리그 소식이라 특정 게임 쿠폰과는 무관하지만 검색량(PC+모바일) 50,700으로 매우 높다. 게임이 아니라 리그 소식이라 카탈로그 대상은 아니다.",
+    "outline": "1) 주요 팀 로스터 변화 2) 2027시즌 출범 일정 3) ECM과 직접 연결점은 없으나 게임 뉴스 블로그(gamenews)로 교차 홍보 가능",
+    "score": 4.8,
+    "game_name": null,
+    "catalog_status": null,
+    "evidence_date": "2026-12-09",
+    "evidence_url": "https://www.wikitree.co.kr/articles/1175659",
+    "fact_check": "확인",
+    "blog_post_count": 5902,
+    "search_volume_latest": 4.20017,
+    "search_volume_trend": "상승",
+    "monthly_search_total": 50700,
+    "est_click_total": 0
+   },
+   {
+    "rank": 10,
+    "title": "12월 꼭 챙겨야 할 신작 게임 라인업, 올해 마지막 출시작 정리",
+    "keywords": [
+     "12월 신작 게임"
+    ],
+    "reason": "인벤글로벌의 '12월 35개 신작 중 12선'(일랜시아 모바일~패스 오브 엑자일2) 기사를 토대로 한 라인업 정리. 월간검색량 180으로 낮고 경쟁글이 181,406건으로 매우 많아 틈새가 크지 않다는 점을 감안해 순위를 낮게 뒀다.",
+    "outline": "1) 이번 기사에서 꼽은 12선 중 ECM 카탈로그 게임만 추려 소개 2) 각 게임 쿠폰 등록 여부 3) 신작 추가 예정 안내",
+    "score": 4.5,
+    "game_name": null,
+    "catalog_status": null,
+    "evidence_date": "2026-12-09",
+    "evidence_url": "https://www.invenglobal.com/articles/29425/no-time-to-rest-until-years-end-12-most-anticipated-games-of-december",
+    "fact_check": "확인",
+    "blog_post_count": 181406,
+    "search_volume_latest": 100,
+    "search_volume_trend": "상승",
+    "monthly_search_total": 180,
+    "est_click_total": 0
    }
   ]
  },
