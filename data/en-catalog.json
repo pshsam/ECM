@@ -344,16 +344,16 @@
    "in_kr": false,
    "note": "pockettactics(12/4)+beebom(12/1)+pcgamesn(12/4) 세 곳으로 기존 24개 전부 동일 표기·동일 상태로 재확인(변동 없음). LIGHTNINGABUSE는 beebom만 만료로 옮겼지만 pockettactics+pcgamesn 두 곳이 여전히 동일 표기로 활성이라 지난 회차와 같은 기준으로 유지. CHANDLER/Chandler는 beebom·pcgamesn 표기가 여전히 달라 제외. us_coverage는 오늘 검색 1페이지가 좁게 나와 기존 누적 목록을 유지(오늘도 progameguides.com·pockettactics.com 재확인).",
    "last_checked": "2026-12-06",
-   "playing": 311830,
-   "visits": 65909646735,
+   "playing": 284723,
+   "visits": 65929705387,
    "roblox_updated": "2026-11-26",
    "score_parts": {
-    "수요": 33.3,
+    "수요": 32.7,
     "코드": 25.0,
     "경쟁 여유": 0
    },
    "score": 58,
-   "evidence": "Roblox 동시 접속 311,830명 · 살아 있는 코드 24개 · 미국 큰 코드 사이트 6곳이 다룸",
+   "evidence": "Roblox 동시 접속 284,723명 · 살아 있는 코드 24개 · 미국 큰 코드 사이트 6곳이 다룸",
    "code_source": "https://www.roblox.com/games/2753915549",
    "place_id": 2753915549,
    "redeem_sources": [
@@ -369,124 +369,124 @@
    "codes": [
     {
      "code": "RAMADAN",
-     "reward": "free Wheel Spin",
+     "reward": "1x Free Spin",
      "sources": [
-      "https://www.pockettactics.com/blade-ball/codes",
-      "https://www.gamesradar.com/games/action/blade-ball-codes/"
+      "https://beebom.com/roblox-blade-ball-codes/",
+      "https://www.pockettactics.com/roblox/blade-ball-codes"
      ],
      "first_seen": "2026-09-29",
-     "last_verified": "2026-11-09",
-     "status": "unconfirmed"
+     "last_verified": "2026-12-09",
+     "status": "active"
     },
     {
      "code": "4BVISITS",
-     "reward": "Bubble Wand sword skin (private servers only)",
+     "reward": "Bubble Wand Sword (private servers only)",
      "sources": [
-      "https://www.pockettactics.com/blade-ball/codes",
-      "https://www.gamesradar.com/games/action/blade-ball-codes/"
+      "https://beebom.com/roblox-blade-ball-codes/",
+      "https://www.pockettactics.com/roblox/blade-ball-codes"
      ],
      "first_seen": "2026-09-29",
-     "last_verified": "2026-11-09",
-     "status": "unconfirmed"
+     "last_verified": "2026-12-09",
+     "status": "active"
     },
     {
      "code": "2BTHANKS",
-     "reward": "one spin",
+     "reward": "1x Free Spin",
      "sources": [
-      "https://www.pockettactics.com/blade-ball/codes",
-      "https://www.gamesradar.com/games/action/blade-ball-codes/"
+      "https://beebom.com/roblox-blade-ball-codes/",
+      "https://www.pockettactics.com/roblox/blade-ball-codes"
      ],
      "first_seen": "2026-09-29",
-     "last_verified": "2026-11-09",
-     "status": "unconfirmed"
+     "last_verified": "2026-12-09",
+     "status": "active"
     },
     {
      "code": "SPOOKYSEASON",
-     "reward": "free Wheel Spin",
+     "reward": "1x Free Spin / a sword",
      "sources": [
-      "https://www.pockettactics.com/blade-ball/codes",
-      "https://www.gamesradar.com/games/action/blade-ball-codes/"
+      "https://beebom.com/roblox-blade-ball-codes/",
+      "https://www.pockettactics.com/roblox/blade-ball-codes"
      ],
      "first_seen": "2026-09-29",
-     "last_verified": "2026-11-09",
-     "status": "unconfirmed"
+     "last_verified": "2026-12-09",
+     "status": "active"
     },
     {
      "code": "FROGS",
-     "reward": "free Wheel Spin",
+     "reward": "1x Free Spin",
      "sources": [
-      "https://www.pockettactics.com/blade-ball/codes",
-      "https://www.gamesradar.com/games/action/blade-ball-codes/"
+      "https://beebom.com/roblox-blade-ball-codes/",
+      "https://www.pockettactics.com/roblox/blade-ball-codes"
      ],
      "first_seen": "2026-09-29",
-     "last_verified": "2026-11-09",
-     "status": "unconfirmed"
+     "last_verified": "2026-12-09",
+     "status": "active"
     },
     {
      "code": "ENERGYSWORDS",
-     "reward": "free Wheel Spin",
+     "reward": "1x Free Spin",
      "sources": [
-      "https://www.pockettactics.com/blade-ball/codes",
-      "https://www.gamesradar.com/games/action/blade-ball-codes/"
+      "https://beebom.com/roblox-blade-ball-codes/",
+      "https://www.pockettactics.com/roblox/blade-ball-codes"
      ],
      "first_seen": "2026-09-29",
-     "last_verified": "2026-11-09",
-     "status": "unconfirmed"
+     "last_verified": "2026-12-09",
+     "status": "active"
     },
     {
      "code": "SHARKATTACK",
-     "reward": "free Wheel Spin",
+     "reward": "1x Free Spin",
      "sources": [
-      "https://www.pockettactics.com/blade-ball/codes",
-      "https://www.gamesradar.com/games/action/blade-ball-codes/"
+      "https://beebom.com/roblox-blade-ball-codes/",
+      "https://www.pockettactics.com/roblox/blade-ball-codes"
      ],
      "first_seen": "2026-09-29",
-     "last_verified": "2026-11-09",
-     "status": "unconfirmed"
+     "last_verified": "2026-12-09",
+     "status": "active"
     },
     {
      "code": "SUMMERWHEEL",
-     "reward": "free Wheel Spin",
+     "reward": "1x Free Spin",
      "sources": [
-      "https://www.pockettactics.com/blade-ball/codes",
-      "https://www.gamesradar.com/games/action/blade-ball-codes/"
+      "https://beebom.com/roblox-blade-ball-codes/",
+      "https://www.pockettactics.com/roblox/blade-ball-codes"
      ],
      "first_seen": "2026-09-29",
-     "last_verified": "2026-11-09",
-     "status": "unconfirmed"
+     "last_verified": "2026-12-09",
+     "status": "active"
     },
     {
      "code": "SUMMERSTARTSHERE",
-     "reward": "free Wheel Spin",
+     "reward": "1x Free Spin",
      "sources": [
-      "https://www.pockettactics.com/blade-ball/codes",
-      "https://www.gamesradar.com/games/action/blade-ball-codes/"
+      "https://beebom.com/roblox-blade-ball-codes/",
+      "https://www.pockettactics.com/roblox/blade-ball-codes"
      ],
      "first_seen": "2026-09-29",
-     "last_verified": "2026-11-09",
-     "status": "unconfirmed"
+     "last_verified": "2026-12-09",
+     "status": "active"
     },
     {
      "code": "RNGEMOTES",
-     "reward": "free Wheel Spin",
+     "reward": "1x Free Spin",
      "sources": [
-      "https://www.pockettactics.com/blade-ball/codes",
-      "https://www.gamesradar.com/games/action/blade-ball-codes/"
+      "https://beebom.com/roblox-blade-ball-codes/",
+      "https://www.pockettactics.com/roblox/blade-ball-codes"
      ],
      "first_seen": "2026-09-29",
-     "last_verified": "2026-11-09",
-     "status": "unconfirmed"
+     "last_verified": "2026-12-09",
+     "status": "active"
     },
     {
      "code": "GIVEMELUCK",
-     "reward": "x4 Luck Boost for 10 minutes in the AFK World",
+     "reward": "4x Luck in AFK world for 10 minutes",
      "sources": [
-      "https://www.pockettactics.com/blade-ball/codes",
-      "https://www.gamesradar.com/games/action/blade-ball-codes/"
+      "https://beebom.com/roblox-blade-ball-codes/",
+      "https://www.pockettactics.com/roblox/blade-ball-codes"
      ],
      "first_seen": "2026-09-29",
-     "last_verified": "2026-11-09",
-     "status": "unconfirmed"
+     "last_verified": "2026-12-09",
+     "status": "active"
     },
     {
      "code": "GOODVSEVIL",
@@ -516,25 +516,25 @@
     },
     {
      "code": "FREESPINS",
-     "reward": "free Wheel Spin",
+     "reward": "1x Free Spin",
      "sources": [
-      "https://www.pockettactics.com/blade-ball/codes",
-      "https://www.gamesradar.com/games/action/blade-ball-codes/"
+      "https://beebom.com/roblox-blade-ball-codes/",
+      "https://www.pockettactics.com/roblox/blade-ball-codes"
      ],
      "first_seen": "2026-09-29",
-     "last_verified": "2026-11-09",
-     "status": "unconfirmed"
+     "last_verified": "2026-12-09",
+     "status": "active"
     },
     {
      "code": "BATTLEROYALE",
-     "reward": "storm ticket",
+     "reward": "1x Free Spin / a storm ticket",
      "sources": [
-      "https://www.pockettactics.com/blade-ball/codes",
-      "https://www.gamesradar.com/games/action/blade-ball-codes/"
+      "https://beebom.com/roblox-blade-ball-codes/",
+      "https://www.pockettactics.com/roblox/blade-ball-codes"
      ],
      "first_seen": "2026-10-01",
-     "last_verified": "2026-10-27",
-     "status": "unconfirmed"
+     "last_verified": "2026-12-09",
+     "status": "active"
     },
     {
      "code": "SERPENT",
@@ -555,27 +555,23 @@
     "progameguides.com",
     "destructoid.com",
     "pockettactics.com",
-    "softwaretestinghelp.com",
-    "g2a.com",
-    "fossbytes.com",
-    "coingate.com",
     "gamesradar.com",
-    "allthings.how",
-    "bluestacks.com"
+    "pcgamer.com",
+    "beebom.com"
    ],
    "in_kr": false,
-   "note": "No source dated within the 11/18-12/02 freshness window could be read (progameguides.com 403, destructoid.com DNS-blocked). pockettactics.com (10/26) and pcgamesn.com (7/3) agree on 9 of the 14 unconfirmed codes, but both are stale, so no code promoted to active. None confirmed expired either; status quo.",
-   "last_checked": "2026-12-02",
-   "playing": 12009,
-   "visits": 6580627901,
-   "roblox_updated": "2026-12-07",
+   "note": "beebom(12/1)·pockettactics(12/3) 모두 동일 13개 코드(대소문자 일치) 활성으로 확인. GOODVSEVIL·DUNGEONSRELEASE는 beebom만 활성이라 하고 카탈로그엔 만료로 있어 그대로 둠. SERPENT는 두 출처 표기/상태가 엇갈려 넣지 않음.",
+   "last_checked": "2026-12-09",
+   "playing": 11911,
+   "visits": 6582178363,
+   "roblox_updated": "2026-12-08",
    "score_parts": {
-    "수요": 14.4,
-    "코드": 0.0,
-    "경쟁 여유": 5
+    "수요": 14.3,
+    "코드": 25.0,
+    "경쟁 여유": 0
    },
-   "score": 19,
-   "evidence": "Roblox 동시 접속 12,009명 · 살아 있는 코드 0개 · 미국 큰 코드 사이트 4곳이 다룸",
+   "score": 39,
+   "evidence": "Roblox 동시 접속 11,911명 · 살아 있는 코드 13개 · 미국 큰 코드 사이트 6곳이 다룸",
    "code_source": "https://www.roblox.com/games/13772394625",
    "place_id": 13772394625
   },
@@ -882,16 +878,16 @@
    "in_kr": true,
    "note": "12/3 재확인: pockettactics(11/29)의 '활성' 목록은 Assault·2ndAnniDay1~6 등 이미 11/9~11/14 만료 확인된 옛 코드를 그대로 재노출(신뢰 안 함). beebom(11/29)은 그 옛 코드들을 정확히 expired로 적고 EternalPuppet·Union·YouSayRun 3개를 신규(NEW)로 적었으나 beebom 단독이라 서로 다른 사이트 2곳 기준 미달 — 코드 추가 없음(다음 확인에서 둘째 출처 확인).",
    "last_checked": "2026-12-03",
-   "playing": 1440,
-   "visits": 2112905972,
-   "roblox_updated": "2026-11-28",
+   "playing": 1313,
+   "visits": 2112953635,
+   "roblox_updated": "2026-12-08",
    "score_parts": {
-    "수요": 2.1,
+    "수요": 1.6,
     "코드": 0.0,
     "경쟁 여유": 5
    },
    "score": 7,
-   "evidence": "Roblox 동시 접속 1,440명 · 살아 있는 코드 0개 · 미국 큰 코드 사이트 5곳이 다룸",
+   "evidence": "Roblox 동시 접속 1,313명 · 살아 있는 코드 0개 · 미국 큰 코드 사이트 5곳이 다룸",
    "code_source": "https://www.roblox.com/games/16146832113/Vanguards-Embers-of-Justice",
    "place_id": 16146832113,
    "launch_exclude": {
@@ -1077,16 +1073,16 @@
    "in_kr": true,
    "note": "12/3 재확인: pockettactics·pcgamesn(둘 다 11/30자) 동일 표기로 7개 재확인, 신규·만료 변동 없음. [대소문자 불일치 지속] FOURtunate(pockettactics) / fourtunate(pcgamesn), BopMaster(pcgamesn) / Bopmaster(pockettactics) — 공식 출처 없어 미등록 유지. 38217 은 pcgamesn 자체 목록에 active·expired 동시 등재되어 미등록. ClubConverters 는 pcgamesn 단독이라 미등록.",
    "last_checked": "2026-12-03",
-   "playing": 58032,
-   "visits": 4749750649,
+   "playing": 59268,
+   "visits": 4754382644,
    "roblox_updated": "2026-11-21",
    "score_parts": {
-    "수요": 23.5,
+    "수요": 23.6,
     "코드": 17.5,
     "경쟁 여유": 5
    },
    "score": 46,
-   "evidence": "Roblox 동시 접속 58,032명 · 살아 있는 코드 7개 · 미국 큰 코드 사이트 4곳이 다룸",
+   "evidence": "Roblox 동시 접속 59,268명 · 살아 있는 코드 7개 · 미국 큰 코드 사이트 4곳이 다룸",
    "code_source": "https://www.roblox.com/games/1537690962/Bee-Swarm-Simulator",
    "place_id": 1537690962
   },
@@ -1238,16 +1234,16 @@
    "in_kr": true,
    "note": "12/3 재확인: pockettactics·pcgamesn 모두 10/4자(14일 밖) 글을 재노출. DONREVAMP·SENDOUNEXT·ACEEATER 는 이미 11/5 만료 처리된 코드와 동일 — 코드 추가 없음.",
    "last_checked": "2026-12-03",
-   "playing": 10987,
-   "visits": 5072994639,
+   "playing": 10298,
+   "visits": 5074172999,
    "roblox_updated": "2026-12-05",
    "score_parts": {
-    "수요": 13.9,
+    "수요": 13.5,
     "코드": 0.0,
     "경쟁 여유": 5
    },
-   "score": 19,
-   "evidence": "Roblox 동시 접속 10,987명 · 살아 있는 코드 0개 · 미국 큰 코드 사이트 4곳이 다룸",
+   "score": 18,
+   "evidence": "Roblox 동시 접속 10,298명 · 살아 있는 코드 0개 · 미국 큰 코드 사이트 4곳이 다룸",
    "code_source": "https://www.roblox.com/games/18668065416/Blue-Lock-Rivals"
   },
   "roblox-fisch": {
@@ -1407,16 +1403,16 @@
    "in_kr": false,
    "note": "AdventSoon, TurkeySoon, CompanionHatTime는 pocketgamer(12/1, 활성 주장)와 beebom(12/1, 만료 주장)이 서로 상충해 2개 출처 일치 조건을 충족하지 못했으므로 만료 쪽으로 처리했고, 기존에 불확실했던 TemporarySubmarine은 pockettactics(12/4)와 pocketgamer(12/1) 두 출처에서 동일 표기로 활성 확인되어 scarlet·CARBON과 함께 신규 포함했습니다. ThanksFor5B는 pocketgamer 단독 언급뿐이라 미검증 상태로 남겼고, destructoid.com은 DNS 실패로 접근 불가했으며 pockettactics 페이지는 날짜 배너만 최신(12/4)이고 본문에 '2월 업데이트'를 언급하는 등 캐시가 일부 오래된 것으로 보여 신뢰도를 낮춰 반영했습니다.",
    "last_checked": "2026-12-05",
-   "playing": 75591,
-   "visits": 5230223319,
+   "playing": 72519,
+   "visits": 5234797633,
    "roblox_updated": "2026-12-07",
    "score_parts": {
-    "수요": 25.0,
+    "수요": 24.8,
     "코드": 7.5,
     "경쟁 여유": 5
    },
-   "score": 38,
-   "evidence": "Roblox 동시 접속 75,591명 · 살아 있는 코드 3개 · 미국 큰 코드 사이트 5곳이 다룸"
+   "score": 37,
+   "evidence": "Roblox 동시 접속 72,519명 · 살아 있는 코드 3개 · 미국 큰 코드 사이트 5곳이 다룸"
   },
   "kingshot": {
    "name": "Kingshot",
@@ -1489,11 +1485,11 @@
    "app_rank": {},
    "score_parts": {
     "수요": 0.0,
-    "코드": 17.5,
+    "코드": 2.5,
     "경쟁 여유": 5
    },
-   "score": 22,
-   "evidence": "살아 있는 코드 1개 (14일 안 새 코드 1개) · 미국 큰 코드 사이트 5곳이 다룸"
+   "score": 8,
+   "evidence": "살아 있는 코드 1개 · 미국 큰 코드 사이트 5곳이 다룸"
   },
   "genshin-impact": {
    "name": "Genshin Impact",
@@ -1823,16 +1819,16 @@
    "in_kr": false,
    "note": "재확인(12/7): A7D2L26RNEPG74A3Q 를 pocketgamer.com(12/5)·pockettactics.com 두 곳에서 동일 표기로 재확인. RIA2026 은 pockettactics만 활성으로 적어 2곳 기준 미달로 보류. launch_exclude 는 사용자 결정이라 손대지 않음.",
    "last_checked": "2026-12-07",
-   "playing": 69547,
-   "visits": 8137766780,
+   "playing": 66272,
+   "visits": 8145566202,
    "roblox_updated": "2026-12-06",
    "score_parts": {
-    "수요": 24.6,
+    "수요": 24.3,
     "코드": 2.5,
     "경쟁 여유": 5
    },
    "score": 32,
-   "evidence": "Roblox 동시 접속 69,547명 · 살아 있는 코드 1개 · 미국 큰 코드 사이트 4곳이 다룸",
+   "evidence": "Roblox 동시 접속 66,272명 · 살아 있는 코드 1개 · 미국 큰 코드 사이트 4곳이 다룸",
    "code_source": "https://www.roblox.com/games/9391468976",
    "place_id": 9391468976,
    "launch_exclude": {
@@ -2177,16 +2173,16 @@
    "in_kr": false,
    "note": "기존 UPDATE1* 12개는 2번째 신선 출처(14일 안) 못 구함(pockettactics 11/23로 하루 밖). beebom(12/1)은 THANKSGIVING·TURKEYBREATHING·TURKEYBDA를 신규/활성으로 적었고 progameguides도 같은 내용을 말하는 듯하나 403으로 직접 못 열어 2번째 출처로 확정 못함 — 다음 실행에서 progameguides 재확인 필요.",
    "last_checked": "2026-12-08",
-   "playing": 6397,
-   "visits": 168186201,
-   "roblox_updated": "2026-12-08",
+   "playing": 6102,
+   "visits": 168494958,
+   "roblox_updated": "2026-12-09",
    "score_parts": {
-    "수요": 10.7,
+    "수요": 10.5,
     "코드": 0.0,
     "경쟁 여유": 5
    },
    "score": 16,
-   "evidence": "Roblox 동시 접속 6,397명 · 살아 있는 코드 0개 · 미국 큰 코드 사이트 5곳이 다룸",
+   "evidence": "Roblox 동시 접속 6,102명 · 살아 있는 코드 0개 · 미국 큰 코드 사이트 5곳이 다룸",
    "code_source": "https://www.roblox.com/games/16205713724"
   },
   "roblox-sols-rng": {
@@ -2355,16 +2351,16 @@
    "in_kr": false,
    "note": "지난 실행에서 1곳뿐이던 7개 코드(AdominAbuse·AdosTAKEOVER·RolledBack·Part2Halloween·SolsRNGUPD·ItsSpookyMonth·UPD20261031)가 beebom(12/1)·pocketgamer(12/5) 2곳에서 대소문자·보상 모두 일치해 활성으로 확정.",
    "last_checked": "2026-12-08",
-   "playing": 46426,
-   "visits": 2349077359,
+   "playing": 44438,
+   "visits": 2351422270,
    "roblox_updated": "2026-12-08",
    "score_parts": {
-    "수요": 22.2,
+    "수요": 22.0,
     "코드": 32.5,
     "경쟁 여유": 5
    },
    "score": 60,
-   "evidence": "Roblox 동시 접속 46,426명 · 살아 있는 코드 7개 (14일 안 새 코드 5개) · 미국 큰 코드 사이트 5곳이 다룸",
+   "evidence": "Roblox 동시 접속 44,438명 · 살아 있는 코드 7개 (14일 안 새 코드 4개) · 미국 큰 코드 사이트 5곳이 다룸",
    "place_id": 15532962292
   },
   "roblox-tower-defense-simulator": {
@@ -2409,16 +2405,16 @@
    "in_kr": false,
    "note": "2MILLION·1MILCOMMUNITY 여전히 확인 필요. Roblox 게임 설명(공식)엔 코드 언급 없음. pcgamesn은 9/28자로 14일 밖. destructoid·progameguides·sportskeeda 접근 차단으로 14일 안 2번째 출처 못 구함.",
    "last_checked": "2026-12-08",
-   "playing": 11463,
-   "visits": 5121763058,
+   "playing": 9607,
+   "visits": 5123066461,
    "roblox_updated": "2026-12-07",
    "score_parts": {
-    "수요": 14.1,
+    "수요": 13.1,
     "코드": 0.0,
     "경쟁 여유": 5
    },
-   "score": 19,
-   "evidence": "Roblox 동시 접속 11,463명 · 살아 있는 코드 0개 · 미국 큰 코드 사이트 5곳이 다룸"
+   "score": 18,
+   "evidence": "Roblox 동시 접속 9,607명 · 살아 있는 코드 0개 · 미국 큰 코드 사이트 5곳이 다룸"
   },
   "roblox-99-nights-in-the-forest": {
    "name": "99 Nights in the Forest",
@@ -2530,16 +2526,16 @@
    "in_kr": false,
    "note": "pockettactics(11/30)+pcgamesn(11/30) 두 곳으로 기존 3개(awardwinner_yay/forestwakesup26/afterparty) 동일 표기 재확인(변동 없음). destructoid.com은 이번 세션에서 DNS 차단으로 못 엶(getaddrinfo ENOTFOUND). 'yay fishing' 채팅 코드는 여전히 pockettactics 단독이라 미등록.",
    "last_checked": "2026-12-06",
-   "playing": 123648,
-   "visits": 30865664785,
-   "roblox_updated": "2026-12-05",
+   "playing": 116422,
+   "visits": 30877546081,
+   "roblox_updated": "2026-12-09",
    "score_parts": {
-    "수요": 27.9,
+    "수요": 27.5,
     "코드": 7.5,
     "경쟁 여유": 0
    },
    "score": 35,
-   "evidence": "Roblox 동시 접속 123,648명 · 살아 있는 코드 3개 · 미국 큰 코드 사이트 6곳이 다룸"
+   "evidence": "Roblox 동시 접속 116,422명 · 살아 있는 코드 3개 · 미국 큰 코드 사이트 6곳이 다룸"
   },
   "roblox-fish-it": {
    "name": "Fish It!",
@@ -2658,8 +2654,8 @@
    "in_kr": false,
    "note": "MERDEKA·POTIONSSS·MUTATION2는 pockettactics(12/2)와 beebom(11/29) 양쪽에서 동일 표기로 활성 확인됐지만, YEEHAW·1M_GOAL·500K_GOAL_FXCB·EASTER2026·DIVING은 pockettactics만 활성이라 주장하고 beebom은 만료로 보며(12월에 부활절 코드가 활성이라는 주장은 논리적으로도 의심스러움) 전과 동일하게 만료 판정을 유지했습니다. progameguides.com은 403으로, dexerto.com·destructoid.com은 DNS 실패로 접근하지 못해 타이브레이커를 찾지 못했고, beebom이 11/29에 새로 올린 BDAYSPINYAY·CONTRA는 다른 출처에서 확인되지 않아 미검증 상태로 제외했습니다.",
    "last_checked": "2026-12-05",
-   "playing": 79957,
-   "visits": 4857193912,
+   "playing": 79985,
+   "visits": 4858686736,
    "roblox_updated": "2026-12-08",
    "score_parts": {
     "수요": 25.4,
@@ -2667,7 +2663,7 @@
     "경쟁 여유": 5
    },
    "score": 38,
-   "evidence": "Roblox 동시 접속 79,957명 · 살아 있는 코드 3개 · 미국 큰 코드 사이트 4곳이 다룸"
+   "evidence": "Roblox 동시 접속 79,985명 · 살아 있는 코드 3개 · 미국 큰 코드 사이트 4곳이 다룸"
   },
   "roblox-dandys-world": {
    "name": "Dandy's World",
@@ -2713,16 +2709,16 @@
    "in_kr": true,
    "note": "12/4 재확인: 쓸 수 있는 코드 0개 유지. beebom.com(11/21, 14일 안)에 ICHOR·AD2026(신규)이 보이지만 둘째 독립 출처가 전부 14일 밖(pcgamesn.com 9~10월 자)이거나 접속 불가(progameguides.com 403, gamesradar.com 본문 추출 실패, robloxden.com DNS 차단)라 둘 다 미등록. launch_exclude 유지(건드리지 않음).",
    "last_checked": "2026-12-04",
-   "playing": 54889,
-   "visits": 8161588127,
+   "playing": 49074,
+   "visits": 8167083289,
    "roblox_updated": "2026-12-02",
    "score_parts": {
-    "수요": 23.2,
+    "수요": 22.5,
     "코드": 0.0,
     "경쟁 여유": 5
    },
    "score": 28,
-   "evidence": "Roblox 동시 접속 54,889명 · 살아 있는 코드 0개 · 미국 큰 코드 사이트 5곳이 다룸",
+   "evidence": "Roblox 동시 접속 49,074명 · 살아 있는 코드 0개 · 미국 큰 코드 사이트 5곳이 다룸",
    "launch_exclude": {
     "decided": "2026-10-10",
     "reason": "사용자 결정: 10/10 기준 쓸 수 있는 코드 1개뿐(얇은 페이지 우려) — 첫 공개 목록에서 뺌"
@@ -2794,30 +2790,22 @@
    "redeem": "Open The Strongest Battlegrounds in Roblox. Purchase the Kill Sound pack with Robux from the in-game shop. Enter the numeric Sound ID in the Kill Sound menu. Confirm to apply it.",
    "code_source": "https://www.roblox.com/games/10449761463/The-Strongest-Battlegrounds",
    "us_coverage": [
-    "sportskeeda.com",
-    "supercheats.com",
-    "videogamer.com",
-    "twinfinite.net",
-    "gamezebo.com",
-    "gamertweak.com",
-    "beebom.com",
-    "driffle.com",
-    "nerdschalk.com",
-    "followchain.org"
+    "progameguides.com",
+    "sportskeeda.com"
    ],
    "in_kr": false,
-   "note": "Reconfirmed: no real coupon-code system exists, only a paid numeric Kill Sound ID feature. sportskeeda.com and supercheats.com both explicitly confirm no code redemption box. launch_exclude untouched.",
-   "last_checked": "2026-12-02",
-   "playing": 45050,
-   "visits": 19777412435,
+   "note": "14일 안에 날짜가 찍힌 출처를 못 찾음(가장 최근 beebom 기사가 2026-02-01). 이번엔 코드 갱신 없이 재확인 시도만 기록.",
+   "last_checked": "2026-12-09",
+   "playing": 43519,
+   "visits": 19783377760,
    "roblox_updated": "2026-12-07",
    "score_parts": {
-    "수요": 22.0,
+    "수요": 21.8,
     "코드": 0.0,
     "경쟁 여유": 12
    },
    "score": 34,
-   "evidence": "Roblox 동시 접속 45,050명 · 살아 있는 코드 0개 · 미국 큰 코드 사이트 2곳이 다룸",
+   "evidence": "Roblox 동시 접속 43,519명 · 살아 있는 코드 0개 · 미국 큰 코드 사이트 2곳이 다룸",
    "launch_exclude": {
     "decided": "2026-10-10",
     "reason": "사용자 결정: 10/10 기준 쓸 수 있는 코드 0개 — 첫 공개 목록에서 뺌"
@@ -3510,16 +3498,16 @@
    "in_kr": false,
    "note": "12/4 재확인: pocketgamer.com·beebom.com 둘 다 12/1 갱신, 기존 23개 전부 재확인 + UPDATE11 신규 등록(두 출처 대소문자까지 일치 UPDATE11, 이전엔 pockettactics 표기 Update11와 엇갈려 보류했던 코드가 이번에 beebom 표기가 UPDATE11로 바뀌며 해소). pockettactics.com은 11/16 갱신(14일 밖)으로 둘째 출처에서 제외. beebom에만 보인 LEAFTOWER는 pockettactics(11/16)가 오히려 expired로 적어 상충하여 미등록, JpCoooooode·sorry4delay도 beebom 단독이라 미등록. progameguides.com은 403으로 직접 열람 실패.",
    "last_checked": "2026-12-04",
-   "playing": 2942,
-   "visits": 186417405,
+   "playing": 2488,
+   "visits": 186582740,
    "roblox_updated": "2026-11-30",
    "score_parts": {
-    "수요": 6.2,
+    "수요": 5.3,
     "코드": 40.0,
     "경쟁 여유": 0
    },
-   "score": 46,
-   "evidence": "Roblox 동시 접속 2,942명 · 살아 있는 코드 24개 (14일 안 새 코드 1개) · 미국 큰 코드 사이트 6곳이 다룸"
+   "score": 45,
+   "evidence": "Roblox 동시 접속 2,488명 · 살아 있는 코드 24개 (14일 안 새 코드 1개) · 미국 큰 코드 사이트 6곳이 다룸"
   },
   "honkai-star-rail": {
    "name": "Honkai: Star Rail",
@@ -3950,7 +3938,7 @@
     "경쟁 여유": 5
    },
    "score": 38,
-   "evidence": "살아 있는 코드 7개 (14일 안 새 코드 3개) · 미국 큰 코드 사이트 4곳이 다룸"
+   "evidence": "살아 있는 코드 7개 (14일 안 새 코드 1개) · 미국 큰 코드 사이트 4곳이 다룸"
   },
   "roblox-steal-a-brainrot": {
    "name": "Steal a Brainrot",
@@ -3993,16 +3981,16 @@
    "in_kr": false,
    "note": "변화 없음. pocketgamer(12/5)는 모든 코드가 만료됐다고 명시. beebom은 10/4로 오래돼 반영 안 함. 여전히 활성 코드 0개.",
    "last_checked": "2026-12-08",
-   "playing": 51659,
-   "visits": 74712049611,
-   "roblox_updated": "2026-12-07",
+   "playing": 61196,
+   "visits": 74727703992,
+   "roblox_updated": "2026-12-09",
    "score_parts": {
-    "수요": 22.8,
+    "수요": 23.8,
     "코드": 0.0,
     "경쟁 여유": 5
    },
-   "score": 28,
-   "evidence": "Roblox 동시 접속 51,659명 · 살아 있는 코드 0개 · 미국 큰 코드 사이트 5곳이 다룸",
+   "score": 29,
+   "evidence": "Roblox 동시 접속 61,196명 · 살아 있는 코드 0개 · 미국 큰 코드 사이트 5곳이 다룸",
    "launch_exclude": {
     "decided": "2026-10-10",
     "reason": "사용자 결정: 10/10 기준 쓸 수 있는 코드 1개뿐(얇은 페이지 우려) — 첫 공개 목록에서 뺌"
@@ -4393,16 +4381,16 @@
    "in_kr": false,
    "note": "COMMUNITY28·BOOST 2곳 재확인(대소문자 일치). FREE204 pocketgamer 명시 만료. FREE205·SPOOKYSCARYGARGOYLES 아직 1곳뿐. roblox_rtc/ROBLOX_RTC 대소문자 불일치 미해결(beebom 소문자/pocketgamer 대문자, 공식 출처 없음). BONUS는 pocketgamer 안에서 active·expired 동시 등재(자기 모순)로 계속 제외.",
    "last_checked": "2026-12-08",
-   "playing": 79575,
-   "visits": 19680179131,
+   "playing": 74924,
+   "visits": 19694225563,
    "roblox_updated": "2026-12-04",
    "score_parts": {
-    "수요": 25.3,
-    "코드": 20.0,
+    "수요": 25.0,
+    "코드": 5.0,
     "경쟁 여유": 0
    },
-   "score": 45,
-   "evidence": "Roblox 동시 접속 79,575명 · 살아 있는 코드 2개 (14일 안 새 코드 1개) · 미국 큰 코드 사이트 7곳이 다룸"
+   "score": 30,
+   "evidence": "Roblox 동시 접속 74,924명 · 살아 있는 코드 2개 · 미국 큰 코드 사이트 7곳이 다룸"
   },
   "roblox-shindo-life": {
    "name": "Shindo Life",
@@ -4411,156 +4399,156 @@
    "codes": [
     {
      "code": "NewBugPatchandFixes250!",
-     "reward": "10k RELLcoins and 100 spins",
+     "reward": "10K RELLcoins and 100 Spins",
      "sources": [
-      "https://www.pcgamesn.com/roblox/shindo-life-codes",
-      "https://beebom.com/roblox-shindo-life-codes/"
+      "https://beebom.com/roblox-shindo-life-codes/",
+      "https://www.pockettactics.com/roblox/shindo-life-codes"
      ],
      "first_seen": "2026-10-08",
-     "last_verified": "2026-12-02",
+     "last_verified": "2026-12-09",
      "status": "active"
     },
     {
      "code": "NewFREEFALLings2026!",
-     "reward": "10k RELLcoins and 100 spins",
+     "reward": "10K RELLcoins and 100 Spins",
      "sources": [
-      "https://www.pcgamesn.com/roblox/shindo-life-codes",
-      "https://beebom.com/roblox-shindo-life-codes/"
+      "https://beebom.com/roblox-shindo-life-codes/",
+      "https://www.pockettactics.com/roblox/shindo-life-codes"
      ],
      "first_seen": "2026-10-08",
-     "last_verified": "2026-12-02",
+     "last_verified": "2026-12-09",
      "status": "active"
     },
     {
      "code": "20NewCloaksAdded!",
-     "reward": "10k RELLcoins and 100 spins",
+     "reward": "10K RELLcoins and 100 Spins",
      "sources": [
-      "https://www.pcgamesn.com/roblox/shindo-life-codes",
-      "https://beebom.com/roblox-shindo-life-codes/"
+      "https://beebom.com/roblox-shindo-life-codes/",
+      "https://www.pockettactics.com/roblox/shindo-life-codes"
      ],
      "first_seen": "2026-10-08",
-     "last_verified": "2026-12-02",
+     "last_verified": "2026-12-09",
      "status": "active"
     },
     {
      "code": "FixUpdateIsOutEarly!",
-     "reward": "10k RELLcoins and 100 spins",
+     "reward": "10K RELLcoins and 100 Spins",
      "sources": [
-      "https://www.pcgamesn.com/roblox/shindo-life-codes",
-      "https://beebom.com/roblox-shindo-life-codes/"
+      "https://beebom.com/roblox-shindo-life-codes/",
+      "https://www.pockettactics.com/roblox/shindo-life-codes"
      ],
      "first_seen": "2026-10-08",
-     "last_verified": "2026-12-02",
+     "last_verified": "2026-12-09",
      "status": "active"
     },
     {
      "code": "ThankYouForPatience250Patch!",
-     "reward": "10k RELLcoins and 100 spins",
+     "reward": "10K RELLcoins and 100 Spins",
      "sources": [
-      "https://progameguides.com/roblox/roblox-shindo-life-codes/",
-      "https://www.pcgamesn.com/roblox/shindo-life-codes"
+      "https://beebom.com/roblox-shindo-life-codes/",
+      "https://www.pockettactics.com/roblox/shindo-life-codes"
      ],
      "first_seen": "2026-10-11",
-     "last_verified": "2026-11-25",
-     "status": "unconfirmed"
+     "last_verified": "2026-12-09",
+     "status": "active"
     },
     {
      "code": "FixingShindoBuggyTimes!",
-     "reward": "10k RELLcoins and 100 spins",
+     "reward": "10K RELLcoins and 100 Spins",
      "sources": [
-      "https://www.pcgamesn.com/roblox/shindo-life-codes",
-      "https://beebom.com/roblox-shindo-life-codes/"
+      "https://beebom.com/roblox-shindo-life-codes/",
+      "https://www.pockettactics.com/roblox/shindo-life-codes"
      ],
      "first_seen": "2026-10-11",
-     "last_verified": "2026-12-02",
+     "last_verified": "2026-12-09",
      "status": "active"
     },
     {
      "code": "TickDamageBugs!",
-     "reward": "10k RELLcoins and 100 spins",
+     "reward": "10K RELLcoins and 100 Spins",
      "sources": [
-      "https://www.pcgamesn.com/roblox/shindo-life-codes",
-      "https://beebom.com/roblox-shindo-life-codes/"
+      "https://beebom.com/roblox-shindo-life-codes/",
+      "https://www.pockettactics.com/roblox/shindo-life-codes"
      ],
      "first_seen": "2026-10-11",
-     "last_verified": "2026-12-02",
+     "last_verified": "2026-12-09",
      "status": "active"
     },
     {
      "code": "PatchUpdate249point5!",
-     "reward": "10k RELLcoins and 100 spins",
+     "reward": "10K RELLcoins and 100 Spins",
      "sources": [
-      "https://www.pcgamesn.com/roblox/shindo-life-codes",
-      "https://beebom.com/roblox-shindo-life-codes/"
+      "https://beebom.com/roblox-shindo-life-codes/",
+      "https://www.pockettactics.com/roblox/shindo-life-codes"
      ],
      "first_seen": "2026-10-11",
-     "last_verified": "2026-12-02",
+     "last_verified": "2026-12-09",
      "status": "active"
     },
     {
      "code": "LetsGOOOO40k!",
-     "reward": "10k RELLcoins and 100 spins",
+     "reward": "10K RELLcoins and 100 Spins",
      "sources": [
-      "https://www.pcgamesn.com/roblox/shindo-life-codes",
-      "https://beebom.com/roblox-shindo-life-codes/"
+      "https://beebom.com/roblox-shindo-life-codes/",
+      "https://www.pockettactics.com/roblox/shindo-life-codes"
      ],
      "first_seen": "2026-10-11",
-     "last_verified": "2026-12-02",
+     "last_verified": "2026-12-09",
      "status": "active"
     },
     {
      "code": "WalkingOnTheWalls!",
-     "reward": "10k RELLcoins and 100 spins",
+     "reward": "10K-25K RELLcoins and 100-250 Spins",
      "sources": [
-      "https://www.pcgamesn.com/roblox/shindo-life-codes",
-      "https://beebom.com/roblox-shindo-life-codes/"
+      "https://beebom.com/roblox-shindo-life-codes/",
+      "https://www.pockettactics.com/roblox/shindo-life-codes"
      ],
      "first_seen": "2026-10-11",
-     "last_verified": "2026-12-02",
+     "last_verified": "2026-12-09",
      "status": "active"
     },
     {
      "code": "ShindoLife2026Peak!",
-     "reward": "10k RELLcoins and 100 spins",
+     "reward": "10K-25K RELLcoins and 100-250 Spins",
      "sources": [
-      "https://www.pcgamesn.com/roblox/shindo-life-codes",
-      "https://beebom.com/roblox-shindo-life-codes/"
+      "https://beebom.com/roblox-shindo-life-codes/",
+      "https://www.pockettactics.com/roblox/shindo-life-codes"
      ],
      "first_seen": "2026-10-11",
-     "last_verified": "2026-12-02",
+     "last_verified": "2026-12-09",
      "status": "active"
     },
     {
      "code": "Shindo4Life2026!",
-     "reward": "10k RELLcoins and 100 spins",
+     "reward": "10K RELLcoins and 100 Spins",
      "sources": [
-      "https://www.pcgamesn.com/roblox/shindo-life-codes",
-      "https://beebom.com/roblox-shindo-life-codes/"
+      "https://beebom.com/roblox-shindo-life-codes/",
+      "https://www.pockettactics.com/roblox/shindo-life-codes"
      ],
      "first_seen": "2026-10-11",
-     "last_verified": "2026-12-02",
+     "last_verified": "2026-12-09",
      "status": "active"
     },
     {
      "code": "6YearsofShindoSoon!",
-     "reward": "10k RELLcoins and 100 spins",
+     "reward": "10K RELLcoins and 100 Spins",
      "sources": [
-      "https://www.pcgamesn.com/roblox/shindo-life-codes",
-      "https://beebom.com/roblox-shindo-life-codes/"
+      "https://beebom.com/roblox-shindo-life-codes/",
+      "https://www.pockettactics.com/roblox/shindo-life-codes"
      ],
      "first_seen": "2026-10-11",
-     "last_verified": "2026-12-02",
+     "last_verified": "2026-12-09",
      "status": "active"
     },
     {
      "code": "6Years0fSHINDOLIFE!",
-     "reward": "150k RELLcoins and 300 spins",
+     "reward": "150K RELLcoins and 300 Spins",
      "sources": [
-      "https://www.pcgamesn.com/roblox/shindo-life-codes",
-      "https://beebom.com/roblox-shindo-life-codes/"
+      "https://beebom.com/roblox-shindo-life-codes/",
+      "https://www.pockettactics.com/roblox/shindo-life-codes"
      ],
      "first_seen": "2026-12-02",
-     "last_verified": "2026-12-02",
+     "last_verified": "2026-12-09",
      "status": "active"
     }
    ],
@@ -4569,35 +4557,23 @@
    "redeem": "Open Shindo Life in Roblox. Select the Twitter bird icon or Codes button on the left edge of the screen. Type the code exactly as written, including capital letters and the exclamation mark. Press Enter to redeem. Collect the reward from your inventory.",
    "code_source": "https://www.roblox.com/games/4616652839/Shindo-Life",
    "us_coverage": [
-    "pcgamesn.com",
     "progameguides.com",
-    "beebom.com",
-    "destructoid.com",
     "gamesradar.com",
-    "pocketgamer.com",
-    "techwiser.com",
-    "allthings.how",
-    "digitalcitizen.life",
-    "twinfinite.net",
-    "fossbytes.com",
-    "softwaretestinghelp.com",
-    "robloxden.com",
-    "igeeksblog.com",
-    "giga.de"
+    "beebom.com"
    ],
    "in_kr": false,
-   "note": "12 previously-active codes reconfirmed; added 6Years0fSHINDOLIFE! (150k RELLcoins/300 spins), confirmed on pcgamesn.com and beebom.com. Dropped ThankYouForPatience250Patch! - pcgamesn shows '250Patch!' vs beebom's '249Patch!' for the same list position/reward, unresolved digit mismatch.",
-   "last_checked": "2026-12-02",
-   "playing": 2930,
-   "visits": 2740997966,
+   "note": "beebom(12/1)·pockettactics(12/4) 공통 14개 코드(대소문자 일치) 활성.",
+   "last_checked": "2026-12-09",
+   "playing": 2651,
+   "visits": 2741159570,
    "roblox_updated": "2026-11-29",
    "score_parts": {
-    "수요": 6.2,
+    "수요": 5.6,
     "코드": 40.0,
-    "경쟁 여유": 5
+    "경쟁 여유": 12
    },
-   "score": 51,
-   "evidence": "Roblox 동시 접속 2,930명 · 살아 있는 코드 13개 (14일 안 새 코드 1개) · 미국 큰 코드 사이트 4곳이 다룸"
+   "score": 58,
+   "evidence": "Roblox 동시 접속 2,651명 · 살아 있는 코드 14개 (14일 안 새 코드 1개) · 미국 큰 코드 사이트 3곳이 다룸"
   },
   "roblox-king-legacy": {
    "name": "King Legacy",
@@ -4797,14 +4773,14 @@
    "note": "재확인(12/7): pockettactics(12/1)·beebom(12/4) 동일 표기로 기존 활성 7개 재확인, 신규 코드 없음. SKGames·RainbowDragon·DragonColorRefund·WELCOMETOKINGLEGACY·<3LEEPUNGG·FREESTATSRESET·2MFAV·Peodiz·DinoxLive 9개는 이번에도 pockettactics(만료)·beebom(활성)이 정반대로 상충해 등록·만료 모두 보류(지난 회차와 동일한 교착).",
    "last_checked": "2026-12-07",
    "score_parts": {
-    "수요": 16.9,
-    "코드": 32.5,
+    "수요": 17.1,
+    "코드": 17.5,
     "경쟁 여유": 0
    },
-   "score": 49,
-   "evidence": "Roblox 동시 접속 18,504명 · 살아 있는 코드 7개 (14일 안 새 코드 2개) · 미국 큰 코드 사이트 6곳이 다룸",
-   "playing": 18504,
-   "visits": 4140327004,
+   "score": 35,
+   "evidence": "Roblox 동시 접속 19,240명 · 살아 있는 코드 7개 · 미국 큰 코드 사이트 6곳이 다룸",
+   "playing": 19240,
+   "visits": 4141624396,
    "roblox_updated": "2026-11-24"
   },
   "roblox-anime-zero": {
@@ -4814,277 +4790,277 @@
    "codes": [
     {
      "code": "UPDATESOONWEPROMISE",
-     "reward": "100 trait rerolls, 100k coins, and 11 lucky spins",
+     "reward": "100 trait rerolls, 100k coins, 11 lucky spins",
      "sources": [
-      "https://www.pcgamesn.com/roblox/anime-zero-codes",
-      "https://www.pockettactics.com/anime-zero"
+      "https://www.pockettactics.com/roblox/anime-zero-codes",
+      "https://www.pcgamesn.com/roblox/anime-zero-codes"
      ],
      "first_seen": "2026-10-09",
-     "last_verified": "2026-12-02",
+     "last_verified": "2026-12-09",
      "status": "active"
     },
     {
      "code": "NEWRAID",
-     "reward": "100 trait rerolls, 75k coins, and 10k gems (level 50+ only)",
+     "reward": "100 trait rerolls, 75k coins, 10k gems (level 50+)",
      "sources": [
-      "https://www.pcgamesn.com/roblox/anime-zero-codes",
-      "https://www.pockettactics.com/anime-zero"
+      "https://www.pockettactics.com/roblox/anime-zero-codes",
+      "https://www.pcgamesn.com/roblox/anime-zero-codes"
      ],
      "first_seen": "2026-10-09",
-     "last_verified": "2026-12-02",
+     "last_verified": "2026-12-09",
      "status": "active"
     },
     {
      "code": "SORRYFORDELAY",
-     "reward": "50 trait rerolls, 25k coins, and 5k gems (level 25+ only)",
+     "reward": "50 trait rerolls, 25k coins, 5k gems (level 25+)",
      "sources": [
-      "https://www.pcgamesn.com/roblox/anime-zero-codes",
-      "https://www.pockettactics.com/anime-zero"
+      "https://www.pockettactics.com/roblox/anime-zero-codes",
+      "https://www.pcgamesn.com/roblox/anime-zero-codes"
      ],
      "first_seen": "2026-10-09",
-     "last_verified": "2026-12-02",
+     "last_verified": "2026-12-09",
      "status": "active"
     },
     {
      "code": "TYASHIRA",
      "reward": "500 lucky spins",
      "sources": [
-      "https://www.pcgamesn.com/roblox/anime-zero-codes",
-      "https://www.pockettactics.com/anime-zero"
+      "https://www.pockettactics.com/roblox/anime-zero-codes",
+      "https://www.pcgamesn.com/roblox/anime-zero-codes"
      ],
      "first_seen": "2026-10-09",
-     "last_verified": "2026-12-02",
+     "last_verified": "2026-12-09",
      "status": "active"
     },
     {
      "code": "TYFRIGID",
      "reward": "222 trait rerolls",
      "sources": [
-      "https://www.pcgamesn.com/roblox/anime-zero-codes",
-      "https://www.pockettactics.com/anime-zero"
+      "https://www.pockettactics.com/roblox/anime-zero-codes",
+      "https://www.pcgamesn.com/roblox/anime-zero-codes"
      ],
      "first_seen": "2026-10-09",
-     "last_verified": "2026-12-02",
+     "last_verified": "2026-12-09",
      "status": "active"
     },
     {
      "code": "SERVERLIVE67",
-     "reward": "222 lucky spins and 67 trait rerolls",
+     "reward": "222 lucky spins, 67 trait rerolls",
      "sources": [
-      "https://www.pcgamesn.com/roblox/anime-zero-codes",
-      "https://www.pockettactics.com/anime-zero"
+      "https://www.pockettactics.com/roblox/anime-zero-codes",
+      "https://www.pcgamesn.com/roblox/anime-zero-codes"
      ],
      "first_seen": "2026-10-09",
-     "last_verified": "2026-12-02",
+     "last_verified": "2026-12-09",
      "status": "active"
     },
     {
      "code": "BENICE2ME",
-     "reward": "100k coins and 222 trait rerolls",
+     "reward": "100k coins, 222 trait rerolls",
      "sources": [
-      "https://www.pcgamesn.com/roblox/anime-zero-codes",
-      "https://www.pockettactics.com/anime-zero"
+      "https://www.pockettactics.com/roblox/anime-zero-codes",
+      "https://www.pcgamesn.com/roblox/anime-zero-codes"
      ],
      "first_seen": "2026-10-09",
-     "last_verified": "2026-12-02",
+     "last_verified": "2026-12-09",
      "status": "active"
     },
     {
      "code": "BACKUPSTRONGER",
-     "reward": "25k coins, 25 trait rerolls, and 50 lucky spins",
+     "reward": "25k coins, 25 trait rerolls, 50 lucky spins",
      "sources": [
-      "https://www.pcgamesn.com/roblox/anime-zero-codes",
-      "https://www.pockettactics.com/anime-zero"
+      "https://www.pockettactics.com/roblox/anime-zero-codes",
+      "https://www.pcgamesn.com/roblox/anime-zero-codes"
      ],
      "first_seen": "2026-10-09",
-     "last_verified": "2026-12-02",
+     "last_verified": "2026-12-09",
      "status": "active"
     },
     {
      "code": "LAPASSION",
-     "reward": "10k coins, 25 trait rerolls, and 60 lucky spins",
+     "reward": "10k coins, 25 trait rerolls, 60 lucky spins",
      "sources": [
-      "https://www.pcgamesn.com/roblox/anime-zero-codes",
-      "https://www.pockettactics.com/anime-zero"
+      "https://www.pockettactics.com/roblox/anime-zero-codes",
+      "https://www.pcgamesn.com/roblox/anime-zero-codes"
      ],
      "first_seen": "2026-10-09",
-     "last_verified": "2026-12-02",
+     "last_verified": "2026-12-09",
      "status": "active"
     },
     {
      "code": "1MVISITS",
-     "reward": "50k coins, 200 trait rerolls, and 300 lucky spins",
+     "reward": "50k coins, 200 trait rerolls, 300 lucky spins",
      "sources": [
-      "https://www.pcgamesn.com/roblox/anime-zero-codes",
-      "https://www.pockettactics.com/anime-zero"
+      "https://www.pockettactics.com/roblox/anime-zero-codes",
+      "https://www.pcgamesn.com/roblox/anime-zero-codes"
      ],
      "first_seen": "2026-10-09",
-     "last_verified": "2026-12-02",
+     "last_verified": "2026-12-09",
      "status": "active"
     },
     {
      "code": "SIXSEVEN",
      "reward": "67 coins",
      "sources": [
-      "https://www.pcgamesn.com/roblox/anime-zero-codes",
-      "https://www.pockettactics.com/anime-zero"
+      "https://www.pockettactics.com/roblox/anime-zero-codes",
+      "https://www.pcgamesn.com/roblox/anime-zero-codes"
      ],
      "first_seen": "2026-10-09",
-     "last_verified": "2026-12-02",
+     "last_verified": "2026-12-09",
      "status": "active"
     },
     {
      "code": "LESSLAG",
-     "reward": "Ten spins, 25 lucky spins, 5k coins, and 300 gems",
+     "reward": "10 spins, 25 lucky spins, 5k coins, 300 gems",
      "sources": [
-      "https://www.pcgamesn.com/roblox/anime-zero-codes",
-      "https://www.pockettactics.com/anime-zero"
+      "https://www.pockettactics.com/roblox/anime-zero-codes",
+      "https://www.pcgamesn.com/roblox/anime-zero-codes"
      ],
      "first_seen": "2026-10-09",
-     "last_verified": "2026-12-02",
+     "last_verified": "2026-12-09",
      "status": "active"
     },
     {
      "code": "AZISOUT",
-     "reward": "Five spins, a lucky spin, and 1.5k coins",
+     "reward": "5 spins, 1 lucky spin, 1.5k coins",
      "sources": [
-      "https://www.pcgamesn.com/roblox/anime-zero-codes",
-      "https://www.pockettactics.com/anime-zero"
+      "https://www.pockettactics.com/roblox/anime-zero-codes",
+      "https://www.pcgamesn.com/roblox/anime-zero-codes"
      ],
      "first_seen": "2026-10-09",
-     "last_verified": "2026-12-02",
+     "last_verified": "2026-12-09",
      "status": "active"
     },
     {
      "code": "LETSGO",
-     "reward": "20 rolls, five trait rerolls, and 2k coins",
+     "reward": "20 spins/rolls, 5 trait rerolls, 2k coins",
      "sources": [
-      "https://www.pcgamesn.com/roblox/anime-zero-codes",
-      "https://www.pockettactics.com/anime-zero"
+      "https://www.pockettactics.com/roblox/anime-zero-codes",
+      "https://www.pcgamesn.com/roblox/anime-zero-codes"
      ],
      "first_seen": "2026-10-09",
-     "last_verified": "2026-12-02",
+     "last_verified": "2026-12-09",
      "status": "active"
     },
     {
      "code": "HOP3YOU3NJOY",
      "reward": "250 spins",
      "sources": [
-      "https://www.pcgamesn.com/roblox/anime-zero-codes",
-      "https://www.pockettactics.com/anime-zero"
+      "https://www.pockettactics.com/roblox/anime-zero-codes",
+      "https://www.pcgamesn.com/roblox/anime-zero-codes"
      ],
      "first_seen": "2026-10-09",
-     "last_verified": "2026-12-02",
+     "last_verified": "2026-12-09",
      "status": "active"
     },
     {
      "code": "PATCH1",
-     "reward": "Ten spins, three lucky spins, 3k coins, and 150 gems",
+     "reward": "10 spins/rolls, 3 lucky spins, 3k coins, 150 gems",
      "sources": [
-      "https://www.pcgamesn.com/roblox/anime-zero-codes",
-      "https://www.pockettactics.com/anime-zero"
+      "https://www.pockettactics.com/roblox/anime-zero-codes",
+      "https://www.pcgamesn.com/roblox/anime-zero-codes"
      ],
      "first_seen": "2026-10-09",
-     "last_verified": "2026-12-02",
+     "last_verified": "2026-12-09",
      "status": "active"
     },
     {
      "code": "PATCH2",
-     "reward": "5k coins, three trait rerolls, and 250 gems",
+     "reward": "5k coins, 3 trait rerolls, 250 gems",
      "sources": [
-      "https://www.pcgamesn.com/roblox/anime-zero-codes",
-      "https://www.pockettactics.com/anime-zero"
+      "https://www.pockettactics.com/roblox/anime-zero-codes",
+      "https://www.pcgamesn.com/roblox/anime-zero-codes"
      ],
      "first_seen": "2026-10-09",
-     "last_verified": "2026-12-02",
+     "last_verified": "2026-12-09",
      "status": "active"
     },
     {
      "code": "PATCHNOTE67",
-     "reward": "10k coins, 50 trait rerolls, and 75 lucky spins",
+     "reward": "10k coins, 50 trait rerolls, 75 lucky spins",
      "sources": [
-      "https://www.pcgamesn.com/roblox/anime-zero-codes",
-      "https://www.pockettactics.com/anime-zero"
+      "https://www.pockettactics.com/roblox/anime-zero-codes",
+      "https://www.pcgamesn.com/roblox/anime-zero-codes"
      ],
      "first_seen": "2026-10-09",
-     "last_verified": "2026-12-02",
+     "last_verified": "2026-12-09",
      "status": "active"
     },
     {
      "code": "SORRYXD67",
-     "reward": "25 lucky spins, and 300 gems",
+     "reward": "25 lucky spins, 300 gems",
      "sources": [
-      "https://www.pcgamesn.com/roblox/anime-zero-codes",
-      "https://www.pockettactics.com/anime-zero"
+      "https://www.pockettactics.com/roblox/anime-zero-codes",
+      "https://www.pcgamesn.com/roblox/anime-zero-codes"
      ],
      "first_seen": "2026-10-09",
-     "last_verified": "2026-12-02",
+     "last_verified": "2026-12-09",
      "status": "active"
     },
     {
      "code": "RELEASE",
-     "reward": "A lucky spin, ten rerolls, and 2.5k coins",
+     "reward": "1 lucky spin, 10 rerolls, 2.5k coins",
      "sources": [
-      "https://www.pcgamesn.com/roblox/anime-zero-codes",
-      "https://www.pockettactics.com/anime-zero"
+      "https://www.pockettactics.com/roblox/anime-zero-codes",
+      "https://www.pcgamesn.com/roblox/anime-zero-codes"
      ],
      "first_seen": "2026-10-09",
-     "last_verified": "2026-12-02",
+     "last_verified": "2026-12-09",
      "status": "active"
     },
     {
      "code": "50KCCU",
      "reward": "500 lucky spins, 350 trait rerolls, 250k coins, 5k gems",
      "sources": [
-      "https://www.pcgamesn.com/roblox/anime-zero-codes",
-      "https://www.pockettactics.com/anime-zero"
+      "https://www.pockettactics.com/roblox/anime-zero-codes",
+      "https://www.pcgamesn.com/roblox/anime-zero-codes"
      ],
      "first_seen": "2026-10-11",
-     "last_verified": "2026-12-02",
+     "last_verified": "2026-12-09",
      "status": "active"
     },
     {
      "code": "SORRYFORZEDELAY",
      "reward": "333 trait rerolls, 222,222 coins, 333 lucky spins",
      "sources": [
-      "https://www.pcgamesn.com/roblox/anime-zero-codes",
-      "https://www.pockettactics.com/anime-zero"
+      "https://www.pockettactics.com/roblox/anime-zero-codes",
+      "https://www.pcgamesn.com/roblox/anime-zero-codes"
      ],
      "first_seen": "2026-10-11",
-     "last_verified": "2026-12-02",
+     "last_verified": "2026-12-09",
      "status": "active"
     },
     {
      "code": "UPDATETWO",
      "reward": "150 trait rerolls, 100k coins, 150 lucky spins (level 50+)",
      "sources": [
-      "https://www.pcgamesn.com/roblox/anime-zero-codes",
-      "https://www.pockettactics.com/anime-zero"
+      "https://www.pockettactics.com/roblox/anime-zero-codes",
+      "https://www.pcgamesn.com/roblox/anime-zero-codes"
      ],
      "first_seen": "2026-10-11",
-     "last_verified": "2026-12-02",
+     "last_verified": "2026-12-09",
      "status": "active"
     },
     {
      "code": "ARISE67",
      "reward": "222 trait rerolls, 200k coins, 400 lucky spins (level 50+)",
      "sources": [
-      "https://www.pcgamesn.com/roblox/anime-zero-codes",
-      "https://www.pockettactics.com/anime-zero"
+      "https://www.pockettactics.com/roblox/anime-zero-codes",
+      "https://www.pcgamesn.com/roblox/anime-zero-codes"
      ],
      "first_seen": "2026-10-11",
-     "last_verified": "2026-12-02",
+     "last_verified": "2026-12-09",
      "status": "active"
     },
     {
      "code": "BIGTYPO",
      "reward": "100 lucky spins",
      "sources": [
-      "https://www.pcgamesn.com/roblox/anime-zero-codes",
-      "https://www.pockettactics.com/anime-zero"
+      "https://www.pockettactics.com/roblox/anime-zero-codes",
+      "https://www.pcgamesn.com/roblox/anime-zero-codes"
      ],
      "first_seen": "2026-10-11",
-     "last_verified": "2026-12-02",
+     "last_verified": "2026-12-09",
      "status": "active"
     },
     {
@@ -5102,189 +5078,189 @@
     },
     {
      "code": "TRIALSPATCH",
-     "reward": "300 trait rerolls, 1m coins, 150 lucky spins (level 35+)",
+     "reward": "300 trait rerolls, 1M coins, 150 lucky spins (level 35+)",
      "sources": [
-      "https://www.pcgamesn.com/roblox/anime-zero-codes",
-      "https://www.pockettactics.com/anime-zero"
+      "https://www.pockettactics.com/roblox/anime-zero-codes",
+      "https://www.pcgamesn.com/roblox/anime-zero-codes"
      ],
      "first_seen": "2026-10-12",
-     "last_verified": "2026-12-02",
+     "last_verified": "2026-12-09",
      "status": "active"
     },
     {
      "code": "MINICODE",
      "reward": "10 lucky spins, 10 trait rerolls, 100 gems, 2.5k coins",
      "sources": [
-      "https://www.pcgamesn.com/roblox/anime-zero-codes",
-      "https://www.pockettactics.com/anime-zero"
+      "https://www.pockettactics.com/roblox/anime-zero-codes",
+      "https://www.pcgamesn.com/roblox/anime-zero-codes"
      ],
      "first_seen": "2026-10-28",
-     "last_verified": "2026-12-02",
+     "last_verified": "2026-12-09",
      "status": "active"
     },
     {
      "code": "THANKS4WAITING",
      "reward": "1 burger, 1 caprese, 1 ham",
      "sources": [
-      "https://www.pcgamesn.com/roblox/anime-zero-codes",
-      "https://www.pockettactics.com/anime-zero"
+      "https://www.pockettactics.com/roblox/anime-zero-codes",
+      "https://www.pcgamesn.com/roblox/anime-zero-codes"
      ],
      "first_seen": "2026-10-28",
-     "last_verified": "2026-12-02",
+     "last_verified": "2026-12-09",
      "status": "active"
     },
     {
      "code": "UPDATEFOUR",
-     "reward": "Rewards (level 50+)",
+     "reward": "Reward (level 50+)",
      "sources": [
-      "https://www.pcgamesn.com/roblox/anime-zero-codes",
-      "https://www.pockettactics.com/anime-zero"
+      "https://www.pockettactics.com/roblox/anime-zero-codes",
+      "https://www.pcgamesn.com/roblox/anime-zero-codes"
      ],
      "first_seen": "2026-10-28",
-     "last_verified": "2026-12-02",
+     "last_verified": "2026-12-09",
      "status": "active"
     },
     {
      "code": "SORRY4DELAY",
      "reward": "222 lucky spins, 222 trait rerolls, 222,222 coins",
      "sources": [
-      "https://www.pcgamesn.com/roblox/anime-zero-codes",
-      "https://www.pockettactics.com/anime-zero"
+      "https://www.pockettactics.com/roblox/anime-zero-codes",
+      "https://www.pcgamesn.com/roblox/anime-zero-codes"
      ],
      "first_seen": "2026-10-28",
-     "last_verified": "2026-12-02",
+     "last_verified": "2026-12-09",
      "status": "active"
     },
     {
      "code": "UPDATE3LEGACY",
      "reward": "333 lucky spins, 122 trait rerolls, 322,222 coins",
      "sources": [
-      "https://www.pcgamesn.com/roblox/anime-zero-codes",
-      "https://www.pockettactics.com/anime-zero"
+      "https://www.pockettactics.com/roblox/anime-zero-codes",
+      "https://www.pcgamesn.com/roblox/anime-zero-codes"
      ],
      "first_seen": "2026-10-28",
-     "last_verified": "2026-12-02",
+     "last_verified": "2026-12-09",
      "status": "active"
     },
     {
      "code": "3TIMESACHARM",
      "reward": "111 lucky spins, 111 trait rerolls, 111,111 coins",
      "sources": [
-      "https://www.pcgamesn.com/roblox/anime-zero-codes",
-      "https://www.pockettactics.com/anime-zero"
+      "https://www.pockettactics.com/roblox/anime-zero-codes",
+      "https://www.pcgamesn.com/roblox/anime-zero-codes"
      ],
      "first_seen": "2026-10-28",
-     "last_verified": "2026-12-02",
+     "last_verified": "2026-12-09",
      "status": "active"
     },
     {
      "code": "POTENTIAL",
      "reward": "1 omurice, 1 burger, 3 caprese, 2 ham",
      "sources": [
-      "https://www.pcgamesn.com/roblox/anime-zero-codes",
-      "https://www.pockettactics.com/anime-zero"
+      "https://www.pockettactics.com/roblox/anime-zero-codes",
+      "https://www.pcgamesn.com/roblox/anime-zero-codes"
      ],
      "first_seen": "2026-11-01",
-     "last_verified": "2026-12-02",
+     "last_verified": "2026-12-09",
      "status": "active"
     },
     {
      "code": "ANEWCHAPTER",
      "reward": "2 omurice, 3 forbidden fruits, 5 soul fragments, 5 magic pendants",
      "sources": [
-      "https://www.pcgamesn.com/roblox/anime-zero-codes",
-      "https://www.pockettactics.com/anime-zero"
+      "https://www.pockettactics.com/roblox/anime-zero-codes",
+      "https://www.pcgamesn.com/roblox/anime-zero-codes"
      ],
      "first_seen": "2026-11-01",
-     "last_verified": "2026-12-02",
+     "last_verified": "2026-12-09",
      "status": "active"
     },
     {
      "code": "ZODIAC",
-     "reward": "25 lucky spins, 25 trait crystals, 500 gems, 50k coins, and some food",
+     "reward": "25 lucky spins, 25 trait crystals, 500 gems, 50k coins, food",
      "sources": [
-      "https://www.pcgamesn.com/roblox/anime-zero-codes",
-      "https://www.pockettactics.com/anime-zero"
+      "https://www.pockettactics.com/roblox/anime-zero-codes",
+      "https://www.pcgamesn.com/roblox/anime-zero-codes"
      ],
      "first_seen": "2026-11-06",
-     "last_verified": "2026-12-02",
+     "last_verified": "2026-12-09",
      "status": "active"
     },
     {
      "code": "ARTIFACTS",
      "reward": "100 relic shards, 25 tempering dust",
      "sources": [
-      "https://www.pcgamesn.com/roblox/anime-zero-codes",
-      "https://www.pockettactics.com/anime-zero"
+      "https://www.pockettactics.com/roblox/anime-zero-codes",
+      "https://www.pcgamesn.com/roblox/anime-zero-codes"
      ],
      "first_seen": "2026-11-06",
-     "last_verified": "2026-12-02",
+     "last_verified": "2026-12-09",
      "status": "active"
     },
     {
      "code": "HYPE",
      "reward": "5 lucky spins, 3 trait rerolls, 20 rolls, 100 gems, 2.5k coins",
      "sources": [
-      "https://www.pcgamesn.com/roblox/anime-zero-codes",
-      "https://www.pockettactics.com/anime-zero"
+      "https://www.pockettactics.com/roblox/anime-zero-codes",
+      "https://www.pcgamesn.com/roblox/anime-zero-codes"
      ],
      "first_seen": "2026-11-21",
-     "last_verified": "2026-12-02",
+     "last_verified": "2026-12-09",
      "status": "active"
     },
     {
      "code": "FIRSTUPDATE",
      "reward": "1 lucky spin, 5 trait rerolls, 3 rolls, 100 gems, 2.5k coins",
      "sources": [
-      "https://www.pcgamesn.com/roblox/anime-zero-codes",
-      "https://www.pockettactics.com/anime-zero"
+      "https://www.pockettactics.com/roblox/anime-zero-codes",
+      "https://www.pcgamesn.com/roblox/anime-zero-codes"
      ],
      "first_seen": "2026-11-21",
-     "last_verified": "2026-12-02",
+     "last_verified": "2026-12-09",
      "status": "active"
     },
     {
      "code": "UPDATE1",
      "reward": "2 lucky spins, 10 trait rerolls, 5 rolls, 100 gems, 2.5k coins",
      "sources": [
-      "https://www.pcgamesn.com/roblox/anime-zero-codes",
-      "https://www.pockettactics.com/anime-zero"
+      "https://www.pockettactics.com/roblox/anime-zero-codes",
+      "https://www.pcgamesn.com/roblox/anime-zero-codes"
      ],
      "first_seen": "2026-11-21",
-     "last_verified": "2026-12-02",
+     "last_verified": "2026-12-09",
      "status": "active"
     },
     {
      "code": "UPDATE2",
      "reward": "4 lucky spins, 10 rolls, 100 gems, 2.5k coins",
      "sources": [
-      "https://www.pcgamesn.com/roblox/anime-zero-codes",
-      "https://www.pockettactics.com/anime-zero"
+      "https://www.pockettactics.com/roblox/anime-zero-codes",
+      "https://www.pcgamesn.com/roblox/anime-zero-codes"
      ],
      "first_seen": "2026-11-21",
-     "last_verified": "2026-12-02",
+     "last_verified": "2026-12-09",
      "status": "active"
     },
     {
      "code": "UPDATETHREE",
-     "reward": "7 lucky spins, 15 rolls, 100 gems, 2.5 coins",
+     "reward": "7 lucky spins, 15 rolls, 100 gems, 2.5k coins",
      "sources": [
-      "https://www.pcgamesn.com/roblox/anime-zero-codes",
-      "https://www.pockettactics.com/anime-zero"
+      "https://www.pockettactics.com/roblox/anime-zero-codes",
+      "https://www.pcgamesn.com/roblox/anime-zero-codes"
      ],
      "first_seen": "2026-11-21",
-     "last_verified": "2026-12-02",
+     "last_verified": "2026-12-09",
      "status": "active"
     },
     {
      "code": "REBORN",
-     "reward": "spins, rolls, gems, and coins",
+     "reward": "Spins, rolls, gems, and coins",
      "sources": [
-      "https://www.pcgamesn.com/roblox/anime-zero-codes",
-      "https://www.pockettactics.com/anime-zero"
+      "https://www.pockettactics.com/roblox/anime-zero-codes",
+      "https://www.pcgamesn.com/roblox/anime-zero-codes"
      ],
      "first_seen": "2026-12-02",
-     "last_verified": "2026-12-02",
+     "last_verified": "2026-12-09",
      "status": "active"
     }
    ],
@@ -5294,34 +5270,21 @@
    "code_source": "https://www.roblox.com/games/114574503491412/Anime-Zero",
    "us_coverage": [
     "progameguides.com",
-    "beebom.com",
-    "pockettactics.com",
-    "pcgamesn.com",
-    "dexerto.com",
-    "robloxden.com",
-    "cheatcc.com",
-    "bloxodes.com",
-    "game.guide",
-    "mobilematters.gg",
-    "mrguider.org",
-    "gamepur.com",
-    "roonby.com",
-    "igeeksblog.com",
-    "allthings.how"
+    "pockettactics.com"
    ],
    "in_kr": false,
-   "note": "Grew from 34 to 42 active codes; new addition REBORN confirmed by both pcgamesn.com and pockettactics.com (both updated 11/29). No codes found expired.",
-   "last_checked": "2026-12-02",
-   "playing": 279,
-   "visits": 61875266,
+   "note": "pockettactics.com, pcgamesn.com 모두 12/4~12/9 기준 동일 42개 코드(대소문자 일치) 확인. FORGIVEUSPLEASE는 두 출처 모두에 없어 만료로 둠(이미 catalog에 expired로 표시됨).",
+   "last_checked": "2026-12-09",
+   "playing": 262,
+   "visits": 61912927,
    "roblox_updated": "2026-11-24",
    "score_parts": {
     "수요": 0,
     "코드": 40.0,
-    "경쟁 여유": 5
+    "경쟁 여유": 12
    },
-   "score": 45,
-   "evidence": "Roblox 동시 접속 279명 · 살아 있는 코드 42개 (14일 안 새 코드 1개) · 미국 큰 코드 사이트 4곳이 다룸"
+   "score": 52,
+   "evidence": "Roblox 동시 접속 262명 · 살아 있는 코드 42개 (14일 안 새 코드 1개) · 미국 큰 코드 사이트 2곳이 다룸"
   },
   "roblox-grow-a-garden": {
    "name": "Grow a Garden",
@@ -5364,16 +5327,16 @@
    "in_kr": true,
    "note": "12/4 재확인: 쓸 수 있는 코드 0개(유지). beebom.com만 14일 안(12/1 갱신)에서 RDCAward·BEANORLEAVE10을 active로 보여주나 단일 출처. pcgamesn.com(9/26, 14일 밖)·pockettactics.com(6/12, 14일 밖) 둘 다 같은 두 코드를 보여주지만 14일 밖이라 둘째 출처로 못 씀(게다가 pcgamesn은 beebom이 expired로 둔 torigate를 active라 해 내용도 엇갈림). gamesradar.com은 WebFetch 결과가 제목만 남고 본문이 잘려 확인 불가.",
    "last_checked": "2026-12-04",
-   "playing": 21354,
-   "visits": 36050570975,
+   "playing": 19190,
+   "visits": 36052002714,
    "roblox_updated": "2026-12-07",
    "score_parts": {
-    "수요": 17.7,
+    "수요": 17.1,
     "코드": 0.0,
     "경쟁 여유": 5
    },
-   "score": 23,
-   "evidence": "Roblox 동시 접속 21,354명 · 살아 있는 코드 0개 · 미국 큰 코드 사이트 4곳이 다룸"
+   "score": 22,
+   "evidence": "Roblox 동시 접속 19,190명 · 살아 있는 코드 0개 · 미국 큰 코드 사이트 4곳이 다룸"
   },
   "roblox-basketball-zero": {
    "name": "Basketball Zero",
@@ -5431,16 +5394,16 @@
    "in_kr": true,
    "note": "pockettactics.com(11/29)은 LUH·15LUH를, pocketgamer.com(11/21)은 FALL·15FALL을 각각 활성으로 적어 서로 다른 코드를 말하고 겹치는 코드가 없어 2곳 기준을 충족하는 코드가 없음(둘 다 미등록). 쓸 수 있는 코드 0개 유지.",
    "last_checked": "2026-12-05",
-   "playing": 3990,
-   "visits": 1183653397,
-   "roblox_updated": "2026-12-05",
+   "playing": 3504,
+   "visits": 1184000717,
+   "roblox_updated": "2026-12-09",
    "score_parts": {
-    "수요": 8.0,
+    "수요": 7.3,
     "코드": 0.0,
     "경쟁 여유": 12
    },
-   "score": 20,
-   "evidence": "Roblox 동시 접속 3,990명 · 살아 있는 코드 0개 · 미국 큰 코드 사이트 2곳이 다룸"
+   "score": 19,
+   "evidence": "Roblox 동시 접속 3,504명 · 살아 있는 코드 0개 · 미국 큰 코드 사이트 2곳이 다룸"
   },
   "roblox-da-hood": {
    "name": "Da Hood",
@@ -5585,16 +5548,16 @@
    "in_kr": true,
    "note": "기존 미확정 코드 MACRO!·ETERNAL이 pcgamesn.com(12/4)과 pocketgamer.com(11/21) 두 곳에서 동일 표기로 확인되어 활성으로 등록. TURKEY!·HALLOWEEN26은 pcgamesn 단독이라 미등록. launch_exclude는 그대로 둠(사용자 결정, 수정하지 않음).",
    "last_checked": "2026-12-05",
-   "playing": 2724,
-   "visits": 2972567109,
-   "roblox_updated": "2026-12-04",
+   "playing": 2367,
+   "visits": 2972858013,
+   "roblox_updated": "2026-12-08",
    "score_parts": {
-    "수요": 5.8,
+    "수요": 5.0,
     "코드": 5.0,
     "경쟁 여유": 12
    },
-   "score": 23,
-   "evidence": "Roblox 동시 접속 2,724명 · 살아 있는 코드 2개 · 미국 큰 코드 사이트 2곳이 다룸",
+   "score": 22,
+   "evidence": "Roblox 동시 접속 2,367명 · 살아 있는 코드 2개 · 미국 큰 코드 사이트 2곳이 다룸",
    "launch_exclude": {
     "decided": "2026-10-10",
     "reason": "사용자 결정: 로블록스 공개 정보에서 제목이 'TITLE UNAVAILABLE'로 나옴(연령 제한 게임으로 보임) — 첫 공개 목록에서 뺌"
@@ -5609,100 +5572,110 @@
      "code": "MONKEYS",
      "reward": "1k gems",
      "sources": [
-      "https://www.roblox.com/games/99409088950210/Survive-a-Million-Monkeys",
-      "https://www.pockettactics.com/survive-a-million-monkeys-codes",
-      "https://beebom.com/survive-a-million-monkeys-codes/"
+      "https://beebom.com/survive-a-million-monkeys-codes/",
+      "https://www.pockettactics.com/roblox/survive-a-million-monkeys-codes"
      ],
      "first_seen": "2026-10-11",
-     "last_verified": "2026-12-02",
+     "last_verified": "2026-12-09",
      "status": "active"
     },
     {
      "code": "SURVIVE",
      "reward": "1k gems",
      "sources": [
-      "https://www.pockettactics.com/survive-a-million-monkeys-codes",
-      "https://beebom.com/survive-a-million-monkeys-codes/"
+      "https://beebom.com/survive-a-million-monkeys-codes/",
+      "https://www.pockettactics.com/roblox/survive-a-million-monkeys-codes"
      ],
      "first_seen": "2026-10-11",
-     "last_verified": "2026-12-02",
+     "last_verified": "2026-12-09",
      "status": "active"
     },
     {
      "code": "1MVISITS",
      "reward": "10k gems",
      "sources": [
-      "https://www.pockettactics.com/survive-a-million-monkeys-codes",
-      "https://beebom.com/survive-a-million-monkeys-codes/"
+      "https://beebom.com/survive-a-million-monkeys-codes/",
+      "https://www.pockettactics.com/roblox/survive-a-million-monkeys-codes"
      ],
      "first_seen": "2026-10-11",
-     "last_verified": "2026-12-02",
+     "last_verified": "2026-12-09",
      "status": "active"
     },
     {
      "code": "5MVISITS",
      "reward": "10k gems",
      "sources": [
-      "https://www.pockettactics.com/survive-a-million-monkeys-codes",
-      "https://beebom.com/survive-a-million-monkeys-codes/"
+      "https://beebom.com/survive-a-million-monkeys-codes/",
+      "https://www.pockettactics.com/roblox/survive-a-million-monkeys-codes"
      ],
      "first_seen": "2026-10-11",
-     "last_verified": "2026-12-02",
+     "last_verified": "2026-12-09",
      "status": "active"
     },
     {
      "code": "MAYHEM",
      "reward": "5k gems",
      "sources": [
-      "https://www.pockettactics.com/survive-a-million-monkeys-codes",
-      "https://beebom.com/survive-a-million-monkeys-codes/"
+      "https://beebom.com/survive-a-million-monkeys-codes/",
+      "https://www.pockettactics.com/roblox/survive-a-million-monkeys-codes"
      ],
      "first_seen": "2026-10-16",
-     "last_verified": "2026-12-02",
+     "last_verified": "2026-12-09",
      "status": "active"
     },
     {
      "code": "GORILLA",
      "reward": "25k gems",
      "sources": [
-      "https://www.pockettactics.com/survive-a-million-monkeys-codes",
-      "https://beebom.com/survive-a-million-monkeys-codes/"
+      "https://beebom.com/survive-a-million-monkeys-codes/",
+      "https://www.pockettactics.com/roblox/survive-a-million-monkeys-codes"
      ],
      "first_seen": "2026-10-20",
-     "last_verified": "2026-12-02",
+     "last_verified": "2026-12-09",
      "status": "active"
     },
     {
      "code": "HALLOWEEN",
      "reward": "10k gems and 400 candy",
      "sources": [
-      "https://www.pockettactics.com/survive-a-million-monkeys-codes",
-      "https://progameguides.com/roblox/survive-a-million-monkeys-codes/"
+      "https://www.pockettactics.com/roblox/survive-a-million-monkeys-codes",
+      "https://www.destructoid.com/survive-a-million-monkeys-codes/"
      ],
      "first_seen": "2026-10-26",
-     "last_verified": "2026-12-02",
+     "last_verified": "2026-12-09",
      "status": "active"
     },
     {
      "code": "25MVISITS",
      "reward": "5k gems",
      "sources": [
-      "https://www.pockettactics.com/survive-a-million-monkeys-codes",
-      "https://progameguides.com/roblox/survive-a-million-monkeys-codes/"
+      "https://www.pockettactics.com/roblox/survive-a-million-monkeys-codes",
+      "https://www.destructoid.com/survive-a-million-monkeys-codes/"
      ],
      "first_seen": "2026-11-01",
-     "last_verified": "2026-12-02",
+     "last_verified": "2026-12-09",
      "status": "active"
     },
     {
      "code": "GUNNY",
      "reward": "15k gems and 1k candy",
      "sources": [
-      "https://www.pockettactics.com/survive-a-million-monkeys-codes",
-      "https://progameguides.com/roblox/survive-a-million-monkeys-codes/"
+      "https://www.pockettactics.com/roblox/survive-a-million-monkeys-codes",
+      "https://www.destructoid.com/survive-a-million-monkeys-codes/"
      ],
      "first_seen": "2026-11-07",
-     "last_verified": "2026-12-02",
+     "last_verified": "2026-12-09",
+     "status": "active"
+    },
+    {
+     "code": "50MVISITS",
+     "reward": "50k gems (new)",
+     "sources": [
+      "https://www.pockettactics.com/roblox/survive-a-million-monkeys-codes",
+      "https://www.destructoid.com/survive-a-million-monkeys-codes/"
+     ],
+     "first_seen": "2026-12-09",
+     "last_verified": "2026-12-09",
      "status": "active"
     }
    ],
@@ -5712,33 +5685,23 @@
    "code_source": "https://www.roblox.com/games/99409088950210/Survive-a-Million-Monkeys",
    "us_coverage": [
     "destructoid.com",
-    "dexerto.com",
     "progameguides.com",
-    "beebom.com",
-    "pockettactics.com",
-    "cheatcc.com",
-    "bloxodes.com",
-    "game.guide",
-    "mrguider.org",
-    "robloxden.com",
-    "supercheats.com",
-    "earnaldo.com",
-    "rosenberryrooms.com",
-    "games.gg"
+    "dexerto.com",
+    "pockettactics.com"
    ],
    "in_kr": false,
-   "note": "All 9 previously-active codes reconfirmed (MONKEYS confirmed directly on the official Roblox game page). A 10th candidate, 50MVISITS, appears on only one source and may be a generic code reused across other Roblox games, so excluded.",
-   "last_checked": "2026-12-02",
+   "note": "beebom(10/18)+pockettactics(12/7)로 6개, pockettactics+destructoid(11/16)로 4개(HALLOWEEN·25MVISITS·GUNNY·50MVISITS, 50MVISITS는 신규) 교차 확인. THANKSGIVING은 출처 1곳뿐이라 넣지 않음.",
+   "last_checked": "2026-12-09",
    "score_parts": {
-    "수요": 6.9,
-    "코드": 22.5,
+    "수요": 6.3,
+    "코드": 40.0,
     "경쟁 여유": 5
    },
-   "score": 34,
-   "evidence": "Roblox 동시 접속 3,281명 · 살아 있는 코드 9개 · 미국 큰 코드 사이트 5곳이 다룸",
-   "playing": 3281,
-   "visits": 73057154,
-   "roblox_updated": "2026-12-08"
+   "score": 51,
+   "evidence": "Roblox 동시 접속 2,979명 · 살아 있는 코드 10개 (14일 안 새 코드 1개) · 미국 큰 코드 사이트 4곳이 다룸",
+   "playing": 2979,
+   "visits": 73436403,
+   "roblox_updated": "2026-12-09"
   },
   "roblox-sniper-arena": {
    "name": "Sniper Arena",
@@ -5760,26 +5723,26 @@
     },
     {
      "code": "freecase",
-     "reward": "a free release case",
+     "reward": "One free Release Case",
      "sources": [
-      "https://www.pockettactics.com/sniper-arena-codes",
-      "https://beebom.com/sniper-arena-codes"
+      "https://www.pockettactics.com/roblox/sniper-arena-codes",
+      "https://progameguides.com/roblox/sniper-arena-codes/"
      ],
      "first_seen": "2026-10-07",
-     "last_verified": "2026-12-02",
+     "last_verified": "2026-12-09",
      "status": "active",
      "expired_on": "2026-11-01",
      "expired_source": "https://www.dexerto.com/roblox/sniper-arena-codes-3318527/"
     },
     {
      "code": "FREELIKE6",
-     "reward": "a random mystic knife and a dream case",
+     "reward": "Random Mystic Knife and a Dream Case",
      "sources": [
-      "https://www.pockettactics.com/sniper-arena-codes",
-      "https://beebom.com/sniper-arena-codes"
+      "https://www.pockettactics.com/roblox/sniper-arena-codes",
+      "https://progameguides.com/roblox/sniper-arena-codes/"
      ],
      "first_seen": "2026-10-28",
-     "last_verified": "2026-12-02",
+     "last_verified": "2026-12-09",
      "status": "active"
     }
    ],
@@ -5788,30 +5751,23 @@
    "redeem": "Launch Sniper Arena in Roblox. Open the settings menu using the cog icon in the lobby. Select the Redeem Code option. Type the code exactly as shown, matching upper and lower case. Confirm to claim the reward.",
    "code_source": "https://www.roblox.com/games/122446657157717/Sniper-Arena",
    "us_coverage": [
-    "gamesradar.com",
     "progameguides.com",
     "destructoid.com",
-    "pockettactics.com",
-    "allthings.how",
-    "robloxden.com",
-    "beebom.com",
-    "supercheats.com",
-    "nerdschalk.com",
-    "driffle.com"
+    "pockettactics.com"
    ],
    "in_kr": false,
-   "note": "No change: FREELIKE6 and freecase remain the only active codes, confirmed by pockettactics.com (11/24) and beebom.com (12/1), identical casing/rewards.",
-   "last_checked": "2026-12-02",
+   "note": "pockettactics(11/24)·progameguides(11월) 공통 2개 코드(FREELIKE6, freecase — 대소문자 일치) 활성.",
+   "last_checked": "2026-12-09",
    "score_parts": {
-    "수요": 9.9,
+    "수요": 10.3,
     "코드": 5.0,
-    "경쟁 여유": 5
+    "경쟁 여유": 12
    },
-   "score": 20,
-   "evidence": "Roblox 동시 접속 5,538명 · 살아 있는 코드 2개 · 미국 큰 코드 사이트 5곳이 다룸",
-   "playing": 5538,
-   "visits": 389789719,
-   "roblox_updated": "2026-12-08"
+   "score": 27,
+   "evidence": "Roblox 동시 접속 5,969명 · 살아 있는 코드 2개 · 미국 큰 코드 사이트 3곳이 다룸",
+   "playing": 5969,
+   "visits": 390423437,
+   "roblox_updated": "2026-12-09"
   },
   "roblox-evade": {
    "name": "Evade",
@@ -5891,16 +5847,16 @@
    "in_kr": false,
    "note": "iloveevade·HALLOWEEN2026을 언급한 출처(destructoid.com, twinfinite.net, igeeksblog.com)가 모두 11/1~11/2자라 14일 기준(11/21 이후)을 벗어나 재확인 불가, 신규 코드도 발견하지 못함. 쓸 수 있는 코드 0개 유지.",
    "last_checked": "2026-12-05",
-   "playing": 36515,
-   "visits": 9588350010,
+   "playing": 33876,
+   "visits": 9593002820,
    "roblox_updated": "2026-12-08",
    "score_parts": {
-    "수요": 20.8,
+    "수요": 20.4,
     "코드": 0.0,
     "경쟁 여유": 12
    },
-   "score": 33,
-   "evidence": "Roblox 동시 접속 36,515명 · 살아 있는 코드 0개 · 미국 큰 코드 사이트 2곳이 다룸"
+   "score": 32,
+   "evidence": "Roblox 동시 접속 33,876명 · 살아 있는 코드 0개 · 미국 큰 코드 사이트 2곳이 다룸"
   },
   "roblox-nfl-universe-football": {
    "name": "NFL Universe Football",
@@ -6429,16 +6385,16 @@
    "in_kr": false,
    "note": "12/4 재확인: 이번 라운드는 쓸 수 있는 코드 0개로 처리(기존 41개 전부 'unconfirmed'로 넘어감 — 만료 근거는 아님, 둘째 신선 출처를 못 구한 네트워크/신선도 공백). pocketgamer.com(11/21 갱신, 14일 안)은 기존 41개를 거의 그대로 재확인(SEASONSMODE·HALLOWEEN26 포함). 그러나 공식 채널이 없는 게임이라 둘째 독립 출처가 14일 안이어야 하는데, beebom.com은 이번에 봐도 'Updated: November 1, 2026'로 14일 밖(33일 전)이라 자격 미달. progameguides.com·sportskeeda.com은 403, dexerto.com·robloxden.com·twinfinite.net·games.gg·findingdulcinea.com은 이 세션 네트워크에서 DNS 차단. 지난 라운드(11/27)는 beebom을 '라이브'로 셌지만 그때도 beebom 표시 갱신일은 이미 14일을 넘었을 가능성이 높아, 이번엔 신선도 기준을 엄격히 적용함.",
    "last_checked": "2026-12-04",
-   "playing": 9215,
-   "visits": 1043405755,
-   "roblox_updated": "2026-12-05",
+   "playing": 9133,
+   "visits": 1043816975,
+   "roblox_updated": "2026-12-08",
    "score_parts": {
-    "수요": 12.9,
+    "수요": 12.8,
     "코드": 0.0,
     "경쟁 여유": 5
    },
    "score": 18,
-   "evidence": "Roblox 동시 접속 9,215명 · 살아 있는 코드 0개 · 미국 큰 코드 사이트 5곳이 다룸"
+   "evidence": "Roblox 동시 접속 9,133명 · 살아 있는 코드 0개 · 미국 큰 코드 사이트 5곳이 다룸"
   },
   "nba-2k27": {
    "name": "NBA 2K27",
@@ -6772,33 +6728,33 @@
      "code": "UPDATE_98",
      "reward": "5 Lucky Style Spins",
      "sources": [
-      "https://beebom.com/haikyuu-legends-codes/",
-      "https://volleyball-legends.fandom.com/wiki/Codes"
+      "https://progameguides.com/roblox/haikyuu-legends-codes/",
+      "https://roonby.com/2026/12/05/volleyball-legends-codes/"
      ],
      "first_seen": "2026-12-02",
-     "last_verified": "2026-12-02",
+     "last_verified": "2026-12-09",
      "status": "active"
     },
     {
      "code": "KORUTO",
      "reward": "5 Lucky Style Spins",
      "sources": [
-      "https://beebom.com/haikyuu-legends-codes/",
-      "https://volleyball-legends.fandom.com/wiki/Codes"
+      "https://progameguides.com/roblox/haikyuu-legends-codes/",
+      "https://roonby.com/2026/12/05/volleyball-legends-codes/"
      ],
      "first_seen": "2026-12-02",
-     "last_verified": "2026-12-02",
+     "last_verified": "2026-12-09",
      "status": "active"
     },
     {
      "code": "HIGH_NOON",
      "reward": "5 Lucky Ability Spins",
      "sources": [
-      "https://beebom.com/haikyuu-legends-codes/",
-      "https://volleyball-legends.fandom.com/wiki/Codes"
+      "https://progameguides.com/roblox/haikyuu-legends-codes/",
+      "https://roonby.com/2026/12/05/volleyball-legends-codes/"
      ],
      "first_seen": "2026-12-02",
-     "last_verified": "2026-12-02",
+     "last_verified": "2026-12-09",
      "status": "active"
     }
    ],
@@ -6807,36 +6763,26 @@
    "redeem": "Open Volleyball Legends in Roblox. Reach player level 15. Tap the shop icon. Select the codes button. Enter the code exactly as shown. Press confirm to claim the reward.",
    "code_source": "https://www.roblox.com/games/73956553001240/Volleyball-Legends",
    "us_coverage": [
+    "progameguides.com",
     "pcgamer.com",
-    "gamesradar.com",
-    "pcgamesn.com",
-    "bluestacks.com",
-    "frvr.com",
-    "insider-gaming.com",
-    "pockettactics.com",
+    "beebom.com",
     "destructoid.com",
-    "allthings.how",
-    "robloxden.com",
     "sportskeeda.com",
-    "powerupgaming.co.uk",
-    "earlygame.com",
-    "gfinityesports.com",
-    "igeeksblog.com",
-    "bo3.gg"
+    "pockettactics.com"
    ],
    "in_kr": false,
-   "note": "Prior batch (UPDATE_97, YOGAN_RETURNS, TURKEY_STAMPEDE) expired; replaced by UPDATE_98, KORUTO, HIGH_NOON confirmed on beebom.com and the Volleyball Legends fandom wiki (12/1).",
-   "last_checked": "2026-12-02",
-   "playing": 38529,
-   "visits": 4243540856,
-   "roblox_updated": "2026-12-05",
+   "note": "progameguides(11월)·roonby(12/5) 공통 3개 코드(UPDATE_98, KORUTO, HIGH_NOON — 대소문자 일치) 활성. pockettactics 페이지는 더 오래된 다른 코드(UPDATE_93 등)를 보여줘 신뢰하지 않음.",
+   "last_checked": "2026-12-09",
+   "playing": 35390,
+   "visits": 4247884386,
+   "roblox_updated": "2026-12-08",
    "score_parts": {
-    "수요": 21.1,
+    "수요": 20.7,
     "코드": 22.5,
-    "경쟁 여유": 5
+    "경쟁 여유": 0
    },
-   "score": 49,
-   "evidence": "Roblox 동시 접속 38,529명 · 살아 있는 코드 3개 (14일 안 새 코드 3개) · 미국 큰 코드 사이트 5곳이 다룸"
+   "score": 43,
+   "evidence": "Roblox 동시 접속 35,390명 · 살아 있는 코드 3개 (14일 안 새 코드 3개) · 미국 큰 코드 사이트 6곳이 다룸"
   },
   "roblox-huss-valley": {
    "name": "Huss Valley",
@@ -7021,16 +6967,16 @@
    "in_kr": false,
    "note": "pockettactics(12/2)+beebom(12/2) 재확인: HUSSHUSSHUSS/BOUNTYTIME/HUSSYORK/SPIKEIT/ITSGYMTIME/FIRSTCODEEVER/HUSS4CODE 7개는 두 출처 일치로 유지. BOSSISHERE!/GhostKey/TRICKORTREAT/INFECTION/CANDY 5개는 beebom이 오늘 명시적으로 만료 처리(pockettactics만 계속 활성 주장이라 충돌) — expired로 옮김. TUESDAYSROCK(pockettactics)/tuesdaysRock(beebom) 대소문자 불일치로 계속 미등록. ADVENT·THANKSGIVING은 beebom 단독이라 보류. dexerto.com은 이번엔 DNS 차단으로 직접 못 엶(검색 결과로만 확인).",
    "last_checked": "2026-12-06",
-   "playing": 18362,
-   "visits": 350851097,
-   "roblox_updated": "2026-12-06",
+   "playing": 18171,
+   "visits": 353725060,
+   "roblox_updated": "2026-12-08",
    "score_parts": {
-    "수요": 16.9,
+    "수요": 16.8,
     "코드": 32.5,
     "경쟁 여유": 5
    },
    "score": 54,
-   "evidence": "Roblox 동시 접속 18,362명 · 살아 있는 코드 7개 (14일 안 새 코드 2개) · 미국 큰 코드 사이트 5곳이 다룸"
+   "evidence": "Roblox 동시 접속 18,171명 · 살아 있는 코드 7개 (14일 안 새 코드 2개) · 미국 큰 코드 사이트 5곳이 다룸"
   },
   "afk-journey": {
    "name": "AFK Journey",
@@ -7039,44 +6985,42 @@
    "codes": [
     {
      "code": "AFKJ2YRS2026",
-     "reward": "20 Epic Invite Letters, 100,000 Gold",
+     "reward": "20 Epic Invite Letters and 100,000 Gold",
      "sources": [
-      "https://www.pockettactics.com/afk-journey/codes",
-      "https://www.pcgamesn.com/afk-journey/codes"
+      "https://www.pockettactics.com/roblox/afk-journey-codes",
+      "https://beebom.com/afk-journey-codes/"
      ],
      "first_seen": "2026-10-01",
-     "last_verified": "2026-11-03",
-     "status": "unconfirmed"
+     "last_verified": "2026-12-09",
+     "status": "active"
     },
     {
      "code": "HQC0ZFSC6QYTX",
-     "reward": "500 Diamonds, 5 Hamsters, 50,000 Gold",
+     "reward": "500 Diamonds, 5 Hamsters, and 50k Gold",
      "sources": [
-      "https://www.pockettactics.com/afk-journey/codes",
-      "https://www.pcgamesn.com/afk-journey/codes"
+      "https://www.pockettactics.com/roblox/afk-journey-codes",
+      "https://beebom.com/afk-journey-codes/"
      ],
      "first_seen": "2026-10-01",
-     "last_verified": "2026-11-03",
-     "status": "unconfirmed"
+     "last_verified": "2026-12-09",
+     "status": "active"
     }
    ],
    "platform": "mobile",
    "app_name": "AFK Journey",
    "redeem": "Open the in-game menu and tap Settings. Select the Others tab. Choose Promo Code. Enter the code exactly as written and tap the checkmark to claim the reward.",
-   "us_coverage": [
-    "destructoid.com"
-   ],
-   "in_kr": false,
-   "note": "12/3 재확인: pockettactics(10/1)·pcgamesn(9/24~10/1) 모두 14일 밖의 옛 글. pcgamesn이 추가로 올린 ZC1JJ3UU0N·4iYTsNbdXC·E8BESLBQZLZUD·B52F8N5OPOG7K·H7PDTYNR61 은 같은 pockettactics 문서 자체의 만료 목록에도 들어 있어 상충 — 코드 추가 없음. 공식 채널 여전히 못 찾음.",
-   "last_checked": "2026-12-03",
+   "us_coverage": [],
+   "in_kr": true,
+   "note": "pockettactics·beebom 모두 12/6~12/9 기준 동일 2개 코드(대소문자 일치) 활성. beebom의 나머지 코드(E8BESLBQZLZUD 등)는 출처 1곳뿐이라 넣지 않음. 큰 미국 코드 사이트 상위10에 안 보여 경쟁 사이트 0곳.",
+   "last_checked": "2026-12-09",
    "app_rank": {},
    "score_parts": {
     "수요": 0.0,
-    "코드": 0.0,
+    "코드": 5.0,
     "경쟁 여유": 20
    },
-   "score": 20,
-   "evidence": "살아 있는 코드 0개 · 미국 큰 코드 사이트 1곳이 다룸"
+   "score": 25,
+   "evidence": "살아 있는 코드 2개 · 미국 큰 코드 사이트 0곳이 다룸"
   },
   "aniimo": {
    "name": "Aniimo",
@@ -7215,24 +7159,24 @@
     },
     {
      "code": "ANIIMOGIFT",
-     "reward": "10 Glimmer, 20,000 Credits, 10 Growth Flowers, and 5 Aniipod Pro",
+     "reward": "10 Glimmer, 20,000 Credits, 10 Growth Flowers, 5 Aniipod Pro items",
      "sources": [
-      "https://www.pockettactics.com/aniimo/codes",
-      "https://beebom.com/aniimo-codes/"
+      "https://www.pockettactics.com/roblox/aniimo-codes",
+      "https://khelnow.com/gaming/latest-aniimo-redeem-codes-202610"
      ],
      "first_seen": "2026-10-09",
-     "last_verified": "2026-12-03",
+     "last_verified": "2026-12-09",
      "status": "active"
     },
     {
      "code": "Aniimo2026",
-     "reward": "20 Glimmer",
+     "reward": "1 SUSUTA egg special prize, 2 Aniipod Ultra items, 200 Glimmer",
      "sources": [
-      "https://www.pockettactics.com/aniimo/codes",
-      "https://beebom.com/aniimo-codes/"
+      "https://www.pockettactics.com/roblox/aniimo-codes",
+      "https://khelnow.com/gaming/latest-aniimo-redeem-codes-202610"
      ],
      "first_seen": "2026-10-09",
-     "last_verified": "2026-12-03",
+     "last_verified": "2026-12-09",
      "status": "active"
     },
     {
@@ -7278,23 +7222,25 @@
    "platform": "pc",
    "redeem": "Open the settings menu. Go to the Account tab. Select Gift Code Redemption. Enter the code and confirm. Check your in-game mailbox for the reward.",
    "us_coverage": [
-    "destructoid.com",
-    "pcgamer.com",
     "dexerto.com",
+    "pcgamer.com",
     "progameguides.com",
-    "pockettactics.com"
+    "pockettactics.com",
+    "destructoid.com",
+    "beebom.com"
    ],
-   "in_kr": true,
-   "note": "12/3 재확인: pockettactics(11/29)가 ANIIMOGIFT·Aniimo2026 두 코드만 active로 재확인(신규 없음, 기존과 동일).",
-   "last_checked": "2026-12-03",
+   "in_kr": false,
+   "note": "pockettactics(11/29)·khelnow(10월) 공통 2개 코드(대소문자 일치: ANIIMOGIFT, Aniimo2026) 활성 재확인.",
+   "last_checked": "2026-12-09",
    "app_rank": {},
    "score_parts": {
     "수요": 0.0,
     "코드": 5.0,
-    "경쟁 여유": 5
+    "경쟁 여유": 0
    },
-   "score": 10,
-   "evidence": "살아 있는 코드 2개 · 미국 큰 코드 사이트 5곳이 다룸"
+   "score": 5,
+   "evidence": "살아 있는 코드 2개 · 미국 큰 코드 사이트 6곳이 다룸",
+   "app_name": "Aniimo"
   },
   "rise-of-kingdoms": {
    "name": "Rise of Kingdoms",
@@ -7417,16 +7363,16 @@
    "in_kr": false,
    "note": "12/4 재확인: 쓸 수 있는 코드 0개(지난 라운드와 동일, 네트워크 공백 지속). beebom.com(12/1 갱신, 신선)만 SWORDSMITH(신규)·2MILLIONFAVES·CELESTIALCOMPASSU21·SUMMERCOMEBACK·AACOMEBACK를 active라 함, 단일 출처. progameguides.com은 403, destructoid.com은 이 세션에서 DNS 차단되어 둘째 독립 출처를 못 구함. 공식 로블록스 페이지 설명에는 코드 안내 없음.",
    "last_checked": "2026-12-04",
-   "playing": 67190,
-   "visits": 2738515504,
-   "roblox_updated": "2026-12-07",
+   "playing": 59605,
+   "visits": 2742002231,
+   "roblox_updated": "2026-12-08",
    "score_parts": {
-    "수요": 24.4,
+    "수요": 23.7,
     "코드": 0.0,
     "경쟁 여유": 12
    },
    "score": 36,
-   "evidence": "Roblox 동시 접속 67,190명 · 살아 있는 코드 0개 · 미국 큰 코드 사이트 2곳이 다룸"
+   "evidence": "Roblox 동시 접속 59,605명 · 살아 있는 코드 0개 · 미국 큰 코드 사이트 2곳이 다룸"
   },
   "neverness-to-everness": {
    "name": "Neverness to Everness",
@@ -7690,16 +7636,16 @@
    "in_kr": false,
    "note": "0개에서 신규 3개(PIRATE·PIRATEDELAY·TAPVERSERY)로. pocketgamer(12/5)·pockettactics(12/3) 2곳 일치, 대소문자(전부 대문자) 동일.",
    "last_checked": "2026-12-08",
-   "playing": 14379,
-   "visits": 81821867,
-   "roblox_updated": "2026-12-05",
+   "playing": 11686,
+   "visits": 82383220,
+   "roblox_updated": "2026-12-09",
    "score_parts": {
-    "수요": 15.4,
+    "수요": 14.2,
     "코드": 22.5,
     "경쟁 여유": 0
    },
-   "score": 38,
-   "evidence": "Roblox 동시 접속 14,379명 · 살아 있는 코드 3개 (14일 안 새 코드 3개) · 미국 큰 코드 사이트 6곳이 다룸"
+   "score": 37,
+   "evidence": "Roblox 동시 접속 11,686명 · 살아 있는 코드 3개 (14일 안 새 코드 3개) · 미국 큰 코드 사이트 6곳이 다룸"
   },
   "roblox-cat-battles": {
    "name": "Cat Battles",
@@ -7796,16 +7742,16 @@
    "in_kr": false,
    "note": "기존 미확정 코드 5kWHISKUR, 10MLOAFF, YARNZ2K, 1KCHONKY는 pockettactics.com(12/2 업데이트) 1곳에서만 활성으로 확인되어 2곳 기준 미충족, 여전히 미확정 상태임. 같은 페이지에서 신규 코드 GRAVERESET, REAPERSKIP, 20KNAPZ, ZOOMIEZ10K도 발견했으나 역시 단일 소스라 제외함. dexerto.com, destructoid.com, tryhardguides.com, robloxden.com은 이번 세션에서 접근 차단(ENOTFOUND)되었고 progameguides.com은 403으로 막혀 2차 소스를 구하지 못함.",
    "last_checked": "2026-12-05",
-   "playing": 1526,
-   "visits": 135564349,
+   "playing": 1457,
+   "visits": 135820375,
    "roblox_updated": "2026-11-14",
    "score_parts": {
-    "수요": 2.4,
+    "수요": 2.2,
     "코드": 7.5,
     "경쟁 여유": 12
    },
    "score": 22,
-   "evidence": "Roblox 동시 접속 1,526명 · 살아 있는 코드 3개 · 미국 큰 코드 사이트 3곳이 다룸"
+   "evidence": "Roblox 동시 접속 1,457명 · 살아 있는 코드 3개 · 미국 큰 코드 사이트 3곳이 다룸"
   },
   "pokemon-scarlet-violet": {
    "name": "Pokemon Scarlet and Violet",
@@ -8065,16 +8011,16 @@
    "in_kr": false,
    "note": "공식 Roblox 페이지 설명에는 코드 언급이 없음. pockettactics.com(12/2 업데이트)은 USA250, 2MLIKES, 200KMEMBERS, RECORD, UWU, RAMBO, AIRDROP을 전부 활성으로 표기했고 gamesradar.com도 같은 목록을 보여줬으나 gamesradar.com 페이지는 재조회 시 본문이 잘려 날짜를 확인할 수 없어 '14일 이내 날짜 명시' 기준을 충족하지 못함. 결과적으로 2곳(날짜 확인된) 또는 공식 소스 기준을 만족하는 코드가 없어 전부 미확정으로 남김. progameguides.com(403)과 twinfinite.net·destructoid.com·robloxden.com(ENOTFOUND)은 이번 세션에서 접근 불가했음.",
    "last_checked": "2026-12-05",
-   "playing": 20759,
-   "visits": 3506014116,
-   "roblox_updated": "2026-12-07",
+   "playing": 19388,
+   "visits": 3508348469,
+   "roblox_updated": "2026-12-08",
    "score_parts": {
-    "수요": 17.6,
+    "수요": 17.2,
     "코드": 0.0,
     "경쟁 여유": 12
    },
-   "score": 30,
-   "evidence": "Roblox 동시 접속 20,759명 · 살아 있는 코드 0개 · 미국 큰 코드 사이트 3곳이 다룸",
+   "score": 29,
+   "evidence": "Roblox 동시 접속 19,388명 · 살아 있는 코드 0개 · 미국 큰 코드 사이트 3곳이 다룸",
    "redeem": "Open Driving Empire in Roblox. Click the gear icon in the bottom-left corner of the screen. Enter the code into the text box. Click Submit to redeem the code."
   },
   "roblox-cameraman-tower-defense": {
@@ -8174,16 +8120,16 @@
    "in_kr": false,
    "note": "처음으로 살아 있는 코드 확인됨. beebom(12/1)+pockettactics(12/3) 둘 다 같은 표기로 LStriderSpeaker/Battlepass/UTCM 확인, pockettactics(12/3)+pocketgamer(12/5) 둘 다 같은 표기로 Vampire/Sand/PathOfHonor/UTTVM 확인. UTTVM 보상은 pockettactics·axeetech(검색 스니펫)는 50 Coins, pocketgamer는 100 Coins라 적어 100 쪽은 보상만 불확실 — 다수 의견(50 Coins)을 적음. place-id URL 200 확인.",
    "last_checked": "2026-12-06",
-   "playing": 8468,
-   "visits": 192750005,
-   "roblox_updated": "2026-12-07",
+   "playing": 7836,
+   "visits": 193932636,
+   "roblox_updated": "2026-12-08",
    "score_parts": {
-    "수요": 12.4,
+    "수요": 11.9,
     "코드": 32.5,
     "경쟁 여유": 5
    },
-   "score": 50,
-   "evidence": "Roblox 동시 접속 8,468명 · 살아 있는 코드 7개 (14일 안 새 코드 4개) · 미국 큰 코드 사이트 5곳이 다룸"
+   "score": 49,
+   "evidence": "Roblox 동시 접속 7,836명 · 살아 있는 코드 7개 (14일 안 새 코드 4개) · 미국 큰 코드 사이트 5곳이 다룸"
   },
   "roblox-attack-on-titan-revolution": {
    "name": "Attack on Titan Revolution",
@@ -8361,16 +8307,16 @@
    "in_kr": false,
    "note": "12/4 재확인: pcgamesn.com·pockettactics.com 둘 다 12/2 갱신. 지난 확인에서 활성이던 MEMBERS1M200K·LIKES1M450K가 이번엔 양쪽 모두 만료로 바뀌었고, 대신 10/1~11/10에 이미 만료됐던 WZINS·TERRA70K 문자열이 동일 대소문자로 다시 '(new!)' 활성 코드로 등장(게임사가 코드 문자열을 재사용한 것으로 보임, 추측 아닌 두 독립 출처 일치). 보상 텍스트는 두 출처 모두 구체적 수치 없이 'permanent rewards'로만 적어 그대로 옮김. sportskeeda.com 신규로 us_coverage 추가.",
    "last_checked": "2026-12-04",
-   "playing": 30975,
-   "visits": 1280973571,
-   "roblox_updated": "2026-12-07",
+   "playing": 29286,
+   "visits": 1283645514,
+   "roblox_updated": "2026-12-08",
    "score_parts": {
-    "수요": 19.9,
+    "수요": 19.6,
     "코드": 5.0,
     "경쟁 여유": 5
    },
    "score": 30,
-   "evidence": "Roblox 동시 접속 30,975명 · 살아 있는 코드 2개 · 미국 큰 코드 사이트 5곳이 다룸"
+   "evidence": "Roblox 동시 접속 29,286명 · 살아 있는 코드 2개 · 미국 큰 코드 사이트 5곳이 다룸"
   },
   "black-desert": {
    "name": "Black Desert Online",
@@ -8466,127 +8412,127 @@
      ],
      "first_seen": "2026-11-06",
      "last_verified": "2026-12-02",
-     "status": "active"
+     "status": "unconfirmed"
     },
     {
      "code": "3NCHANTEDD1ZZY",
      "reward": "Fairy scepter",
      "sources": [
-      "https://www.pockettactics.com/dress-to-impress-codes",
-      "https://www.pcgamesn.com/dress-to-impress/codes"
+      "https://beebom.com/roblox-dress-to-impress-codes/",
+      "https://www.pockettactics.com/roblox/dress-to-impress-codes"
      ],
      "first_seen": "2026-11-06",
-     "last_verified": "2026-12-02",
+     "last_verified": "2026-12-09",
      "status": "active"
     },
     {
      "code": "ANGELT4NKED",
      "reward": "Purple cat helmet",
      "sources": [
-      "https://www.pockettactics.com/dress-to-impress-codes",
-      "https://www.pcgamesn.com/dress-to-impress/codes"
+      "https://beebom.com/roblox-dress-to-impress-codes/",
+      "https://www.pockettactics.com/roblox/dress-to-impress-codes"
      ],
      "first_seen": "2026-11-06",
-     "last_verified": "2026-12-02",
+     "last_verified": "2026-12-09",
      "status": "active"
     },
     {
      "code": "ELLA",
      "reward": "Pink skirt",
      "sources": [
-      "https://www.pockettactics.com/dress-to-impress-codes",
-      "https://www.pcgamesn.com/dress-to-impress/codes"
+      "https://beebom.com/roblox-dress-to-impress-codes/",
+      "https://www.pockettactics.com/roblox/dress-to-impress-codes"
      ],
      "first_seen": "2026-11-06",
-     "last_verified": "2026-12-02",
+     "last_verified": "2026-12-09",
      "status": "active"
     },
     {
      "code": "1CON1CF4TMA",
-     "reward": "Sweater",
+     "reward": "School uniform / sweater",
      "sources": [
-      "https://www.pockettactics.com/dress-to-impress-codes",
-      "https://www.pcgamesn.com/dress-to-impress/codes"
+      "https://beebom.com/roblox-dress-to-impress-codes/",
+      "https://www.pockettactics.com/roblox/dress-to-impress-codes"
      ],
      "first_seen": "2026-11-06",
-     "last_verified": "2026-12-02",
+     "last_verified": "2026-12-09",
      "status": "active"
     },
     {
      "code": "MEGANPLAYSBOOTS",
-     "reward": "Silver boots",
+     "reward": "Silver/glittery boots",
      "sources": [
-      "https://www.pockettactics.com/dress-to-impress-codes",
-      "https://www.pcgamesn.com/dress-to-impress/codes"
+      "https://beebom.com/roblox-dress-to-impress-codes/",
+      "https://www.pockettactics.com/roblox/dress-to-impress-codes"
      ],
      "first_seen": "2026-11-06",
-     "last_verified": "2026-12-02",
+     "last_verified": "2026-12-09",
      "status": "active"
     },
     {
      "code": "D1ORST4R",
      "reward": "Star-shaped bag and bow",
      "sources": [
-      "https://www.pockettactics.com/dress-to-impress-codes",
-      "https://www.pcgamesn.com/dress-to-impress/codes"
+      "https://beebom.com/roblox-dress-to-impress-codes/",
+      "https://www.pockettactics.com/roblox/dress-to-impress-codes"
      ],
      "first_seen": "2026-11-06",
-     "last_verified": "2026-12-02",
+     "last_verified": "2026-12-09",
      "status": "active"
     },
     {
      "code": "S3M_0W3N_Y4Y",
-     "reward": "Golden staff",
+     "reward": "Golden staff/scythe/axe",
      "sources": [
-      "https://www.pockettactics.com/dress-to-impress-codes",
-      "https://www.pcgamesn.com/dress-to-impress/codes"
+      "https://beebom.com/roblox-dress-to-impress-codes/",
+      "https://www.pockettactics.com/roblox/dress-to-impress-codes"
      ],
      "first_seen": "2026-11-06",
-     "last_verified": "2026-12-02",
+     "last_verified": "2026-12-09",
      "status": "active"
     },
     {
      "code": "UMOYAE",
      "reward": "Ice skater style dress",
      "sources": [
-      "https://www.pockettactics.com/dress-to-impress-codes",
-      "https://www.pcgamesn.com/dress-to-impress/codes"
+      "https://beebom.com/roblox-dress-to-impress-codes/",
+      "https://www.pockettactics.com/roblox/dress-to-impress-codes"
      ],
      "first_seen": "2026-11-06",
-     "last_verified": "2026-12-02",
+     "last_verified": "2026-12-09",
      "status": "active"
     },
     {
      "code": "KITTYUUHH",
-     "reward": "Caseoh's kitty cat",
+     "reward": "Caseoh's cat",
      "sources": [
-      "https://www.pockettactics.com/dress-to-impress-codes",
-      "https://www.pcgamesn.com/dress-to-impress/codes"
+      "https://beebom.com/roblox-dress-to-impress-codes/",
+      "https://www.pockettactics.com/roblox/dress-to-impress-codes"
      ],
      "first_seen": "2026-11-06",
-     "last_verified": "2026-12-02",
+     "last_verified": "2026-12-09",
      "status": "active"
     },
     {
      "code": "BELALASLAY",
      "reward": "Off-shoulder jacket",
      "sources": [
-      "https://www.pockettactics.com/dress-to-impress-codes",
-      "https://www.pcgamesn.com/dress-to-impress/codes"
+      "https://beebom.com/roblox-dress-to-impress-codes/",
+      "https://www.pockettactics.com/roblox/dress-to-impress-codes"
      ],
      "first_seen": "2026-11-06",
-     "last_verified": "2026-12-02",
+     "last_verified": "2026-12-09",
      "status": "active"
     },
     {
      "code": "KREEK",
-     "reward": "Kreekcraft's hat",
+     "reward": "Kreekcraft's hat/beanie",
      "sources": [
-      "https://www.pockettactics.com/dress-to-impress-codes",
-      "https://www.pcgamesn.com/dress-to-impress/codes"
+      "https://beebom.com/roblox-dress-to-impress-codes/",
+      "https://www.pockettactics.com/roblox/dress-to-impress-codes"
      ],
      "first_seen": "2026-11-06",
-     "last_verified": "2026-12-02",
+     "last_verified": "2026-12-09",
      "status": "active"
     },
     {
@@ -8598,105 +8544,105 @@
      ],
      "first_seen": "2026-11-06",
      "last_verified": "2026-12-02",
-     "status": "active"
+     "status": "unconfirmed"
     },
     {
      "code": "M3RM4ID",
      "reward": "Mermaid top and tail",
      "sources": [
-      "https://www.pockettactics.com/dress-to-impress-codes",
-      "https://www.pcgamesn.com/dress-to-impress/codes"
+      "https://beebom.com/roblox-dress-to-impress-codes/",
+      "https://www.pockettactics.com/roblox/dress-to-impress-codes"
      ],
      "first_seen": "2026-11-06",
-     "last_verified": "2026-12-02",
+     "last_verified": "2026-12-09",
      "status": "active"
     },
     {
      "code": "ITSJUSTNICHOLAS",
-     "reward": "Jacket",
+     "reward": "Biker jacket",
      "sources": [
-      "https://www.pockettactics.com/dress-to-impress-codes",
-      "https://www.pcgamesn.com/dress-to-impress/codes"
+      "https://beebom.com/roblox-dress-to-impress-codes/",
+      "https://www.pockettactics.com/roblox/dress-to-impress-codes"
      ],
      "first_seen": "2026-11-06",
-     "last_verified": "2026-12-02",
+     "last_verified": "2026-12-09",
      "status": "active"
     },
     {
      "code": "IBELLASLAY",
-     "reward": "Dyed hairstyle",
+     "reward": "Dyed hairstyle / watermelon pigtails",
      "sources": [
-      "https://www.pockettactics.com/dress-to-impress-codes",
-      "https://www.pcgamesn.com/dress-to-impress/codes"
+      "https://beebom.com/roblox-dress-to-impress-codes/",
+      "https://www.pockettactics.com/roblox/dress-to-impress-codes"
      ],
      "first_seen": "2026-11-06",
-     "last_verified": "2026-12-02",
+     "last_verified": "2026-12-09",
      "status": "active"
     },
     {
      "code": "SUBM15CY",
      "reward": "Pearl necklace and eyelashes",
      "sources": [
-      "https://www.pockettactics.com/dress-to-impress-codes",
-      "https://www.pcgamesn.com/dress-to-impress/codes"
+      "https://beebom.com/roblox-dress-to-impress-codes/",
+      "https://www.pockettactics.com/roblox/dress-to-impress-codes"
      ],
      "first_seen": "2026-11-06",
-     "last_verified": "2026-12-02",
+     "last_verified": "2026-12-09",
      "status": "active"
     },
     {
      "code": "LABOOTS",
-     "reward": "Two pairs of boots",
+     "reward": "Two pairs of heeled boots",
      "sources": [
-      "https://www.pockettactics.com/dress-to-impress-codes",
-      "https://www.pcgamesn.com/dress-to-impress/codes"
+      "https://beebom.com/roblox-dress-to-impress-codes/",
+      "https://www.pockettactics.com/roblox/dress-to-impress-codes"
      ],
      "first_seen": "2026-11-06",
-     "last_verified": "2026-12-02",
+     "last_verified": "2026-12-09",
      "status": "active"
     },
     {
      "code": "LANA",
-     "reward": "New outfit",
+     "reward": "Top, shorts, and leg warmers",
      "sources": [
-      "https://www.pockettactics.com/dress-to-impress-codes",
-      "https://www.pcgamesn.com/dress-to-impress/codes"
+      "https://beebom.com/roblox-dress-to-impress-codes/",
+      "https://www.pockettactics.com/roblox/dress-to-impress-codes"
      ],
      "first_seen": "2026-11-06",
-     "last_verified": "2026-12-02",
+     "last_verified": "2026-12-09",
      "status": "active"
     },
     {
      "code": "TEKKYOOZ",
-     "reward": "New outfit",
+     "reward": "Pearl purse / new outfit",
      "sources": [
-      "https://www.pockettactics.com/dress-to-impress-codes",
-      "https://www.pcgamesn.com/dress-to-impress/codes"
+      "https://beebom.com/roblox-dress-to-impress-codes/",
+      "https://www.pockettactics.com/roblox/dress-to-impress-codes"
      ],
      "first_seen": "2026-11-06",
-     "last_verified": "2026-12-02",
+     "last_verified": "2026-12-09",
      "status": "active"
     },
     {
      "code": "LEAHASHE",
-     "reward": "Pink top and pants",
+     "reward": "Jacket and sweatpants",
      "sources": [
-      "https://www.pockettactics.com/dress-to-impress-codes",
-      "https://www.pcgamesn.com/dress-to-impress/codes"
+      "https://beebom.com/roblox-dress-to-impress-codes/",
+      "https://www.pockettactics.com/roblox/dress-to-impress-codes"
      ],
      "first_seen": "2026-11-06",
-     "last_verified": "2026-12-02",
+     "last_verified": "2026-12-09",
      "status": "active"
     },
     {
      "code": "LANABOW",
-     "reward": "Pink bow accessory",
+     "reward": "Pink hair bow accessory",
      "sources": [
-      "https://www.pockettactics.com/dress-to-impress-codes",
-      "https://www.pcgamesn.com/dress-to-impress/codes"
+      "https://beebom.com/roblox-dress-to-impress-codes/",
+      "https://www.pockettactics.com/roblox/dress-to-impress-codes"
      ],
      "first_seen": "2026-11-06",
-     "last_verified": "2026-12-02",
+     "last_verified": "2026-12-09",
      "status": "active"
     },
     {
@@ -8708,7 +8654,7 @@
      ],
      "first_seen": "2026-11-18",
      "last_verified": "2026-12-02",
-     "status": "active"
+     "status": "unconfirmed"
     },
     {
      "code": "ANNIVERSARY",
@@ -8719,6 +8665,50 @@
      ],
      "first_seen": "2026-11-18",
      "last_verified": "2026-12-02",
+     "status": "unconfirmed"
+    },
+    {
+     "code": "LANADOLLDRESS",
+     "reward": "Reworked Lana tutu",
+     "sources": [
+      "https://beebom.com/roblox-dress-to-impress-codes/",
+      "https://www.pockettactics.com/roblox/dress-to-impress-codes"
+     ],
+     "first_seen": "2026-12-09",
+     "last_verified": "2026-12-09",
+     "status": "active"
+    },
+    {
+     "code": "CA11MEHHALEY",
+     "reward": "Bear-themed clothes",
+     "sources": [
+      "https://beebom.com/roblox-dress-to-impress-codes/",
+      "https://www.pockettactics.com/roblox/dress-to-impress-codes"
+     ],
+     "first_seen": "2026-12-09",
+     "last_verified": "2026-12-09",
+     "status": "active"
+    },
+    {
+     "code": "PIXIIUWU",
+     "reward": "Pixie dress",
+     "sources": [
+      "https://beebom.com/roblox-dress-to-impress-codes/",
+      "https://www.pockettactics.com/roblox/dress-to-impress-codes"
+     ],
+     "first_seen": "2026-12-09",
+     "last_verified": "2026-12-09",
+     "status": "active"
+    },
+    {
+     "code": "ASHLEYBUNNI",
+     "reward": "Bunny slippers",
+     "sources": [
+      "https://beebom.com/roblox-dress-to-impress-codes/",
+      "https://www.pockettactics.com/roblox/dress-to-impress-codes"
+     ],
+     "first_seen": "2026-12-09",
+     "last_verified": "2026-12-09",
      "status": "active"
     }
    ],
@@ -8727,37 +8717,25 @@
    "redeem": "Open Dress To Impress in Roblox. Tap the gift box icon on the main menu. Enter the code exactly as shown, matching upper and lower case and any 0/1/3/4 character substitutions. Press the confirm button to claim the reward.",
    "code_source": "https://www.roblox.com/games/15101393044",
    "us_coverage": [
-    "pockettactics.com",
-    "pcgamesn.com",
-    "levvvel.com",
-    "pcgamer.com",
-    "insider-gaming.com",
-    "g2a.com",
-    "gamesradar.com",
-    "twinfinite.net",
-    "pocketgamer.com",
-    "bluestacks.com",
-    "allthings.how",
-    "stevivor.com",
-    "gamepressure.com",
-    "mobalytics.gg",
     "destructoid.com",
-    "sportskeeda.com",
-    "dexerto.com"
+    "gamesradar.com",
+    "pcgamer.com",
+    "pockettactics.com",
+    "beebom.com"
    ],
    "in_kr": false,
-   "note": "All 24 previously-active codes reconfirmed with identical casing on pockettactics.com and pcgamesn.com (both 11/24). 6 previously-disputed codes (PROUD, LIONDANCER, KATSEYE, VANILLAMACE, CHOOPIE10K, RDC2025) are now called expired by 2 independent sites (pockettactics, pocketgamer), so stay excluded. Case conflicts remain unresolved and excluded: LANADOLLDRESS/LANAD0LLDRESS, CA11MEHHALEY/C4LLMEHH4LEY, KATSEYE/LNYKATSEYE, VANILLAMACE/Vanillamace.",
-   "last_checked": "2026-12-02",
-   "playing": 31964,
-   "visits": 11456153149,
-   "roblox_updated": "2026-12-07",
+   "note": "beebom(11/13)·pockettactics(12/4) 공통 24개 코드(대소문자 일치) 활성. CH00P1E_B4CK_AGA1N(기존 카탈로그 표기)은 beebom이 CH00P1E_1S_B4CK로 다르게 적어 이번엔 넣지 않음(표기 엇갈림).",
+   "last_checked": "2026-12-09",
+   "playing": 30285,
+   "visits": 11459795329,
+   "roblox_updated": "2026-12-08",
    "score_parts": {
-    "수요": 20.1,
-    "코드": 25.0,
-    "경쟁 여유": 0
+    "수요": 19.7,
+    "코드": 40.0,
+    "경쟁 여유": 5
    },
-   "score": 45,
-   "evidence": "Roblox 동시 접속 31,964명 · 살아 있는 코드 24개 · 미국 큰 코드 사이트 6곳이 다룸"
+   "score": 65,
+   "evidence": "Roblox 동시 접속 30,285명 · 살아 있는 코드 24개 (14일 안 새 코드 4개) · 미국 큰 코드 사이트 5곳이 다룸"
   },
   "roblox-dungeon-lootr": {
    "name": "Dungeon Lootr",
@@ -8856,8 +8834,8 @@
    "in_kr": false,
    "note": "메인 세션에서 재검증: games.gg는 이 샌드박스 네트워크에서 직접 접속 안 됨(curl 000, DNS/연결 차단 확인됨) — 포크가 검색 스니펫만으로 games.gg를 '출처'로 적어 case_checked를 줬으나 실제로 연 것이 아니므로 기준 미달. pockettactics.com(12/1) 한 곳만 직접 열어 확인된 상태라 서로 다른 사이트 2곳 요건을 못 채움 — 코드 전부 제외, merge에서 기존 항목(있었다면) unconfirmed로 내려가는 것이 맞음.",
    "last_checked": "2026-12-06",
-   "playing": 48,
-   "visits": 33552408,
+   "playing": 44,
+   "visits": 33559519,
    "roblox_updated": "2026-11-23",
    "score_parts": {
     "수요": 0,
@@ -8865,7 +8843,7 @@
     "경쟁 여유": 5
    },
    "score": 5,
-   "evidence": "Roblox 동시 접속 48명 · 살아 있는 코드 0개 · 미국 큰 코드 사이트 5곳이 다룸"
+   "evidence": "Roblox 동시 접속 44명 · 살아 있는 코드 0개 · 미국 큰 코드 사이트 5곳이 다룸"
   },
   "roblox-blockspin": {
    "name": "BlockSpin",
@@ -8896,16 +8874,16 @@
    "in_kr": false,
    "note": "재확인(12/7): 공식 Roblox 페이지 문구('Use code W7C28D for $500 free cash if you're a new player!') 그대로 재확인. 2차 사이트(progameguides, destructoid, beatcopgame)는 오늘 403/ENOTFOUND.",
    "last_checked": "2026-12-07",
-   "playing": 12127,
-   "visits": 1376625297,
-   "roblox_updated": "2026-12-06",
+   "playing": 11117,
+   "visits": 1377755088,
+   "roblox_updated": "2026-12-08",
    "score_parts": {
-    "수요": 14.5,
+    "수요": 13.9,
     "코드": 2.5,
     "경쟁 여유": 5
    },
-   "score": 22,
-   "evidence": "Roblox 동시 접속 12,127명 · 살아 있는 코드 1개 · 미국 큰 코드 사이트 4곳이 다룸"
+   "score": 21,
+   "evidence": "Roblox 동시 접속 11,117명 · 살아 있는 코드 1개 · 미국 큰 코드 사이트 4곳이 다룸"
   },
   "roblox-survive-your-ideas": {
    "name": "Survive Your Ideas",
@@ -8971,16 +8949,16 @@
    "in_kr": false,
    "note": "재확인(12/7): beebom(12/5)·pockettactics(12/6) 동일 표기로 기존 4개(THANKYOU/BIG5/FIRSTUPDATE/NEWMAPSCOMING) 재확인, 신규 없음. beebom 단독 NEWMODESCOMING·250CORN·CHRISTMASSOON·100KLIKES·1MMEMBERS·SATURDAYISTHEDAY, pockettactics 단독 110CCU 는 2곳 기준 미달로 제외.",
    "last_checked": "2026-12-07",
-   "playing": 8586,
-   "visits": 219986736,
+   "playing": 8247,
+   "visits": 221708206,
    "roblox_updated": "2026-12-08",
    "score_parts": {
-    "수요": 12.5,
+    "수요": 12.2,
     "코드": 10.0,
     "경쟁 여유": 5
    },
-   "score": 28,
-   "evidence": "Roblox 동시 접속 8,586명 · 살아 있는 코드 4개 · 미국 큰 코드 사이트 5곳이 다룸"
+   "score": 27,
+   "evidence": "Roblox 동시 접속 8,247명 · 살아 있는 코드 4개 · 미국 큰 코드 사이트 5곳이 다룸"
   },
   "roblox-practical-basketball": {
    "name": "Practical Basketball",
@@ -9069,16 +9047,16 @@
    "in_kr": false,
    "note": "재확인(12/7): 기존 NEWPARK·THANKSGIVING2026 과 신규 THANKSGIVINGDAY(20,000 코인) 를 gamesradar.com(12/4 갱신)·pockettactics.com(12/3 갱신) 두 곳에서 동일 대소문자로 확인해 등록. 두 사이트가 정면 상충: pockettactics는 YOUGOTMAIL·WEGUARDPOST·SORRYFORINCONVENIENCE·100KCCUPLS·100M·SORRYFORBUGS·500KMEMBERS·100KLIKES·RELEASE를 전부 만료로 적었고, gamesradar는 이 중 RELEASE만 만료 처리하고 나머지는 지금도 활성이라고 적었다 — 상충이라 전부 등록하지 않고 확인 필요로 둔다.",
    "last_checked": "2026-12-07",
-   "playing": 29053,
-   "visits": 187368472,
+   "playing": 27559,
+   "visits": 188601769,
    "roblox_updated": "2026-12-06",
    "score_parts": {
-    "수요": 19.5,
+    "수요": 19.2,
     "코드": 22.5,
     "경쟁 여유": 0
    },
    "score": 42,
-   "evidence": "Roblox 동시 접속 29,053명 · 살아 있는 코드 3개 (14일 안 새 코드 3개) · 미국 큰 코드 사이트 6곳이 다룸"
+   "evidence": "Roblox 동시 접속 27,559명 · 살아 있는 코드 3개 (14일 안 새 코드 3개) · 미국 큰 코드 사이트 6곳이 다룸"
   },
   "roblox-night-rider": {
    "name": "Night Rider",
@@ -9109,16 +9087,16 @@
    "in_kr": false,
    "note": "재확인(12/7): RELEASE 공식 페이지 문구 그대로 재확인. pockettactics(12/3)는 BOOST·LETSRACE·COMMUNITYSERVER·BIGUPDATE·POLICE·SECRET도 '새 코드'로 적었지만 2차 독립 출처를 못 구함(gamesradar엔 이 게임 코드 페이지 자체가 없음; destructoid.com·dexerto.com·ggrecon.com·ofzenandcomputing.com·beatcopgame.com 모두 이번 네트워크에서 403/ENOTFOUND). 등록 보류.",
    "last_checked": "2026-12-07",
-   "playing": 2663,
-   "visits": 44944498,
+   "playing": 2333,
+   "visits": 45309212,
    "roblox_updated": "2026-12-06",
    "score_parts": {
-    "수요": 5.7,
+    "수요": 4.9,
     "코드": 2.5,
     "경쟁 여유": 5
    },
-   "score": 13,
-   "evidence": "Roblox 동시 접속 2,663명 · 살아 있는 코드 1개 · 미국 큰 코드 사이트 4곳이 다룸"
+   "score": 12,
+   "evidence": "Roblox 동시 접속 2,333명 · 살아 있는 코드 1개 · 미국 큰 코드 사이트 4곳이 다룸"
   },
   "roblox-criminal-simulator": {
    "name": "Criminal Simulator",
@@ -9173,16 +9151,16 @@
    "in_kr": false,
    "note": "재확인(12/7): ISLAND·CITY 를 gamesradar.com(dateModified 12/1)·pockettactics.com(12/4) 두 곳에서 동일 대문자 표기로 활성 확인해 신규 등록. 기존 활성 코드 POLICE 는 상충: pockettactics(12/4)는 활성($1.5k), gamesradar(12/1)는 만료(Expired 목록, $1,500)로 옮김 — 상충이라 등록 보류(확인 필요로 넘김). BUG도 같은 이유로 보류. HEIST·100KLIKES는 gamesradar 단일 출처뿐이라 제외. progameguides.com은 오늘 403.",
    "last_checked": "2026-12-07",
-   "playing": 26611,
-   "visits": 59425355,
+   "playing": 25063,
+   "visits": 61201700,
    "roblox_updated": "2026-12-06",
    "score_parts": {
-    "수요": 19.0,
-    "코드": 20.0,
+    "수요": 18.7,
+    "코드": 5.0,
     "경쟁 여유": 5
    },
-   "score": 44,
-   "evidence": "Roblox 동시 접속 26,611명 · 살아 있는 코드 2개 (14일 안 새 코드 2개) · 미국 큰 코드 사이트 4곳이 다룸"
+   "score": 29,
+   "evidence": "Roblox 동시 접속 25,063명 · 살아 있는 코드 2개 · 미국 큰 코드 사이트 4곳이 다룸"
   },
   "roblox-anime-galaxies": {
    "name": "Anime Galaxies",
@@ -9370,7 +9348,7 @@
    "note": "12/4 재확인: 신규 코드 2개(LULULULU·RAIDSIMULATOR) 추가 — beebom(12/1)·pockettactics(11/30) 둘 다 신선하고 대소문자·보상 일치. 기존 13개(GOLDENDICE·CRYSTALGIFT·STARSHOWER·UPDATESOON·UPDATE05·3KCCU·2KCCU·GALAXYEVENT·GALAXYGEMS·100KVIS·1KFAV·1KCCU·RELEASE)는 두 출처가 정면으로 엇갈림: beebom은 이번에 전부 expired로 옮겼는데 pockettactics는 전부 그대로 active라 함 — 어느 쪽도 기준(공식 또는 2곳 일치)을 못 채워 이번엔 codes·expired 둘 다에 넣지 않고 'unconfirmed'로 넘김(만료 확정 아님, 출처 충돌). [표기 불일치, 계속 보류] INVITATION2/NEWINVITATION2, INVITED/NEWINVITED. pockettactics 단독 BLACKCLOVER·WIZARDKING·SorryForDelay·DelayGalaxies·SoulRealm-·THANKU는 단일 출처라 제외. us_coverage에 pockettactics.com 신규 포함.",
    "last_checked": "2026-12-04",
    "playing": 19,
-   "visits": 6272779,
+   "visits": 6273647,
    "roblox_updated": "2026-12-04",
    "score_parts": {
     "수요": 0,
@@ -9476,16 +9454,16 @@
    "in_kr": false,
    "note": "12/4 재확인: 기존 7개(RobloxVNGBACK·THANKYOUFOR30KMAJORFIXES·ACBESTTD2026·SORRYFORSHUTDOWNEA2026·WELCOMETOACX·ACCOMEBACK·ANNIVERSARY)는 이번 라운드에서 쓸 수 있는 코드로 넣지 않음(병합 전 교정): 조사 에이전트는 beebom(12/1, 신선)·pockettactics(11/19) 둘 다 대소문자·보상이 같다며 등록하려 했으나, pockettactics 11/19는 오늘(12/4) 기준 15일 전으로 '최근 14일 안' 기준을 하루 넘겨 둘째 독립 출처 자격이 없다 — 지침의 14일 기준을 그대로 적용해 제외. 만료 근거는 아니므로 병합 스크립트가 'unconfirmed'로 넘길 것(다음 라운드에 더 신선한 둘째 출처를 다시 찾는다). beebom에만 새로 보인 ETOSHINYSOON·LETSGOGHOULS·NEWUPDATETOKYO·GHOULYEAR·THANKSFORTHESUPPORT·GHOULUPDATESOON·HAPPYTHANKSGIVINGAC·100KBABY·WECAREFORYOUGUYS·PIRATEKING·ANNIVERSARYP2·TOURNAMENTOFPOWER·CLANHIDEOUT·THANKYOUFOR50K·JUSTTHESTART🦅와 pockettactics에만 있는 JUSTTHESTART(이모지 없음)·ThanksForStickingWithACX도 단일 출처라 추가 안 함. us_coverage에 beebom.com 신규 포함(이번 검색 1페이지 1위).",
    "last_checked": "2026-12-04",
-   "playing": 95810,
-   "visits": 189305885,
+   "playing": 78912,
+   "visits": 192680063,
    "roblox_updated": "2026-12-08",
    "score_parts": {
-    "수요": 26.4,
+    "수요": 25.3,
     "코드": 0.0,
     "경쟁 여유": 5
    },
-   "score": 31,
-   "evidence": "Roblox 동시 접속 95,810명 · 살아 있는 코드 0개 · 미국 큰 코드 사이트 4곳이 다룸"
+   "score": 30,
+   "evidence": "Roblox 동시 접속 78,912명 · 살아 있는 코드 0개 · 미국 큰 코드 사이트 4곳이 다룸"
   },
   "roblox-toilet-tower-defense": {
    "name": "Toilet Tower Defense",
@@ -9515,16 +9493,16 @@
    "in_kr": false,
    "note": "메인 세션에서 재검증: progameguides.com은 이 샌드박스에서 curl 403으로 직접 못 엶, destructoid.com도 연결 안 됨(000) — 포크가 검색 스니펫만으로 두 번째 출처를 적어 case_checked를 줬으나 실제로 연 것이 아님. bluestacks.com(직접 확인, 200) 한 곳만 genuine이라 서로 다른 사이트 2곳 요건 미달 — REBALANCE 제외.",
    "last_checked": "2026-12-06",
-   "playing": 52292,
-   "visits": 6313878380,
+   "playing": 48936,
+   "visits": 6319652373,
    "roblox_updated": "2026-12-07",
    "score_parts": {
-    "수요": 22.9,
+    "수요": 22.5,
     "코드": 0.0,
     "경쟁 여유": 12
    },
-   "score": 35,
-   "evidence": "Roblox 동시 접속 52,292명 · 살아 있는 코드 0개 · 미국 큰 코드 사이트 2곳이 다룸"
+   "score": 34,
+   "evidence": "Roblox 동시 접속 48,936명 · 살아 있는 코드 0개 · 미국 큰 코드 사이트 2곳이 다룸"
   },
   "roblox-ant-evolution": {
    "name": "Ant Evolution",
@@ -9589,16 +9567,16 @@
    "in_kr": false,
    "note": "메인 세션에서 재검증: destructoid.com이 이 샌드박스에서 연결 안 됨(curl 000) — 포크가 검색 스니펫만으로 두 번째 출처를 적어 case_checked를 줬으나 실제로 연 것이 아님. pockettactics.com(11/30 직접 확인) 한 곳만 genuine이라 2곳 요건 미달 — QUEEN/ANTS/RELEASE/EVOLVE 모두 제외, merge에서 기존 active 4개가 unconfirmed로 내려가는 것이 맞음(네트워크 차단 때문이며 실제 만료 근거는 없음).",
    "last_checked": "2026-12-06",
-   "playing": 5107,
-   "visits": 32380538,
+   "playing": 4648,
+   "visits": 32722631,
    "roblox_updated": "2026-12-07",
    "score_parts": {
-    "수요": 9.4,
+    "수요": 8.9,
     "코드": 0.0,
     "경쟁 여유": 5
    },
    "score": 14,
-   "evidence": "Roblox 동시 접속 5,107명 · 살아 있는 코드 0개 · 미국 큰 코드 사이트 4곳이 다룸"
+   "evidence": "Roblox 동시 접속 4,648명 · 살아 있는 코드 0개 · 미국 큰 코드 사이트 4곳이 다룸"
   },
   "brown-dust-2": {
    "name": "Brown Dust 2",
@@ -9747,16 +9725,16 @@
    "in_kr": false,
    "note": "재확인(12/7): pockettactics(12/2)·beebom(12/2) 모두 같은 표기로 REAL200KLIKES·COOLPATCHBRO(신규) 활성 재확인. 기존 활성이던 100KLIKESHUGE·50KLIKES·HUGE100K·RELEASE·CRAZYDIAMOND·200KLIKESMASSIVE 는 pockettactics는 활성, beebom은 만료로 정반대 상충해 이번엔 등록하지 않음(확인 필요로 유지). beebom 단독 300KMEMBERS!·IMSORRYBANDITS·THANKFULFORSTANDOUT, pockettactics 단독 SORRYFORSHUTDOWN·STANDOUTAGAIN 은 2곳 기준 미달로 제외.",
    "last_checked": "2026-12-07",
-   "playing": 21063,
-   "visits": 70284501,
-   "roblox_updated": "2026-12-08",
+   "playing": 17896,
+   "visits": 72848670,
+   "roblox_updated": "2026-12-09",
    "score_parts": {
-    "수요": 17.6,
+    "수요": 16.7,
     "코드": 20.0,
     "경쟁 여유": 5
    },
-   "score": 43,
-   "evidence": "Roblox 동시 접속 21,063명 · 살아 있는 코드 2개 (14일 안 새 코드 2개) · 미국 큰 코드 사이트 5곳이 다룸"
+   "score": 42,
+   "evidence": "Roblox 동시 접속 17,896명 · 살아 있는 코드 2개 (14일 안 새 코드 2개) · 미국 큰 코드 사이트 5곳이 다룸"
   },
   "roblox-ragdoll-soccer": {
    "name": "Ragdoll Soccer",
@@ -9788,16 +9766,16 @@
    "in_kr": false,
    "note": "[중요] 재확인(12/7): Roblox 공식 페이지가 다시 열렸다(games.roblox.com API: isContentRestricted=false, name='Ragdoll Soccer', rootPlaceId 106931373443671 — 지난 11/30엔 [TITLE UNAVAILABLE]였음). 공식 설명엔 코드 언급 없음. pockettactics.com(12/5, 단독)은 WELCOME을 만료로 옮기고 WELCOMEBACK·GOAT7(각 500 coins)을 새 활성 코드로 적었지만 2차 독립 출처를 못 구해(progameguides.com·mrguider.org 403, dexerto.com·destructoid.com ENOTFOUND, gamesradar.com·beebom.com엔 이 게임 페이지 없음) WELCOMEBACK·GOAT7은 등록하지 않는다. WELCOME 만료는 단일 출처 근거로만 적어 둔다.",
    "last_checked": "2026-12-07",
-   "playing": 25953,
-   "visits": 137014218,
-   "roblox_updated": "2026-12-08",
+   "playing": 24436,
+   "visits": 141935985,
+   "roblox_updated": "2026-12-09",
    "score_parts": {
-    "수요": 18.9,
+    "수요": 18.5,
     "코드": 0.0,
     "경쟁 여유": 12
    },
-   "score": 31,
-   "evidence": "Roblox 동시 접속 25,953명 · 살아 있는 코드 0개 · 미국 큰 코드 사이트 3곳이 다룸"
+   "score": 30,
+   "evidence": "Roblox 동시 접속 24,436명 · 살아 있는 코드 0개 · 미국 큰 코드 사이트 3곳이 다룸"
   },
   "maplestory-idle-rpg": {
    "name": "MapleStory: Idle RPG",
@@ -9896,17 +9874,17 @@
    "in_kr": false,
    "note": "새 게임 발굴(12/7): WINTERISCOMING·R4NG3 beebom(12/5)·pockettactics(12/4) 동일 표기로 확인. RAINBOW22는 beebom 단독이라 보류.",
    "last_checked": "2026-12-07",
-   "playing": 168496,
-   "visits": 67593162,
-   "roblox_updated": "2026-12-07",
+   "playing": 160652,
+   "visits": 79444054,
+   "roblox_updated": "2026-12-08",
    "score_parts": {
-    "수요": 29.7,
+    "수요": 29.4,
     "코드": 5.0,
     "경쟁 여유": 5
    },
-   "score": 40,
-   "evidence": "Roblox 동시 접속 168,496명 · 살아 있는 코드 2개 · 미국 큰 코드 사이트 5곳이 다룸"
+   "score": 39,
+   "evidence": "Roblox 동시 접속 160,652명 · 살아 있는 코드 2개 · 미국 큰 코드 사이트 5곳이 다룸"
   }
  },
- "updated": "2026-12-08 13:19"
+ "updated": "2026-12-09 13:19"
 }
