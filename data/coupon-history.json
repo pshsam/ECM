@@ -976,6 +976,13 @@
     "expireDate": "2026-09-30",
     "removed": "2026-10-01"
   },
+  "pokemon-go:POKEMONGOxCROCSxELECTRIFYING": {
+    "reward": "크록스 콜라보 아바타 아이템 (피카츄 클래식 클로그)",
+    "src": [
+      "https://pokemongo.com/news/pokemon-crocs-2026",
+      "https://www.pockettactics.com/pokemon/crocs"
+    ]
+  },
   "pokemon:NE0R0T0MC0VER": {
     "reward": "로트폼폰 케이스 '네오 키타카미' (스칼렛·바이올렛 공용)",
     "expireDate": "상시",
