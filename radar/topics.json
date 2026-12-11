@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-11 10:38",
+ "updated": "2026-12-11 10:41",
  "mode": "보충",
  "blogs": {
   "gamenews": [
@@ -169,7 +169,9 @@
     "guide": "제목 예시: PS5 컨트롤 센터 커스터마이즈하는 법, 자주 쓰는 아이콘 순서 바꾸기\n말투: 해요체, 친구 톤. 도입 \"PS 버튼 누르면 뜨는 그 화면, 순서가 마음에 안 드셨죠? 저도 그랬거든요\" → \"오늘은 컨트롤 센터 정리하는 법 알려드릴게요\"\n구성:\n1️⃣ 컨트롤 센터가 뭔가요 — PS 버튼으로 바로 여는 설정·알림 모음 화면\n2️⃣ 아이콘 위치 바꾸는 법 — 아이콘 선택 후 옵션 버튼 → 이동\n3️⃣ 숨길 수 있는 아이콘과 못 숨기는 아이콘 — 일부 필수 아이콘은 고정\n4️⃣ 자주 쓰는 기능 먼저 두면 좋은 이유\n5️⃣ ✨ 파티·음성대화·미디어 아이콘 위치만 바꿔도 훨씬 편해져요\n필수 포함: 공식 지원 페이지 기준 경로, 고정 아이콘 존재 여부\n이미지:\n- [공식 이미지: PS5 컨트롤 센터 화면 · 출처: PlayStation 공식 지원 페이지 · 받는 곳: https://www.playstation.com/ko-kr/support/games/customize-ps5-control-center/] → 2️⃣ 뒤\n- [여기에 AI 이미지를 생성하세요: 소파에서 컨트롤러 버튼을 누르는 손 클로즈업] → 5️⃣ 뒤\n주의: \"일부 아이콘은 시스템 소프트웨어 버전에 따라 숨김 가능 여부가 다를 수 있어 화면이 다르면 최신 업데이트 여부부터 확인\"",
     "evidence_date": "2026-12-11",
     "evidence_url": "https://www.playstation.com/ko-kr/support/games/customize-ps5-control-center/",
-    "created": "2026-12-11"
+    "created": "2026-12-11",
+    "blog_post_count": 925,
+    "est_click_total": 0
    },
    {
     "blog": "gamenews",
@@ -186,7 +188,9 @@
     "guide": "제목 예시: 닌텐도 스위치2 세이브 데이터 클라우드 백업하는 법, 복원 전 확인할 것\n말투: 해요체, 친구 톤. 도입 \"기기 바꾸거나 초기화할 때 세이브 날릴까 걱정되시죠? 저도 그랬거든요\" → \"오늘은 클라우드 백업하는 법 정리해드릴게요\"\n구성:\n1️⃣ 클라우드 백업이 뭔가요 — 닌텐도 스위치 온라인 멤버십 가입자용 세이브 저장 기능\n2️⃣ 백업하는 법 — 홈 화면에서 게임 아이콘 선택 → - 또는 + 버튼 → Save Data Cloud → 백업 실행\n3️⃣ 자동 백업 켜는 법 — 시스템 설정 > 데이터 관리에서 게임별로 켜고 끄기 가능\n4️⃣ 스위치1→스위치2 백업 공유 — 같은 닌텐도 계정이면 두 기기 간 공유 가능\n5️⃣ 복원할 때 꼭 확인할 것 — 복원하면 기기에 있던 기존 세이브가 덮어써지고 복구 불가\n6️⃣ ✨ 기기 바꾸기 전에는 미리 백업 상태부터 확인하기\n필수 포함: 멤버십 필요 여부, \"복원 시 기존 세이브 덮어쓰기·복구 불가\" 명시\n이미지:\n- [공식 이미지: 닌텐도 세이브 데이터 클라우드 안내 화면 · 출처: 닌텐도 공식 지원 · 받는 곳: https://en-americas-support.nintendo.com/app/answers/detail/a_id/41206] → 2️⃣ 뒤\n- [여기에 AI 이미지를 생성하세요: 구름 모양 아이콘과 게임기를 함께 그린 개념 이미지] → 6️⃣ 뒤\n주의: \"일부 소프트웨어는 클라우드 백업을 지원하지 않을 수 있어 게임 화면의 안내 문구로 확인\", \"복원 전 기존 세이브를 잃어도 되는지 꼭 확인\"",
     "evidence_date": "2026-12-11",
     "evidence_url": "https://en-americas-support.nintendo.com/app/answers/detail/a_id/41206",
-    "created": "2026-12-11"
+    "created": "2026-12-11",
+    "blog_post_count": 10827,
+    "est_click_total": 0
    }
   ],
   "patch": [],
@@ -396,7 +400,12 @@
     "guide": "제목 예시: 광복로 겨울빛 트리축제 2026 부산 중구, 내년 1월31일까지 운영시간·점등식 정리\n말투: 해요체, 어려운 걸 쉽게 풀어주는 친구 톤. 도입 \"부산 가는데 크리스마스 분위기 느낄 곳 찾으셨죠? 저도 찾아봤거든요\" → \"딱 핵심만 정리해드릴게요\"\n구성(질문형 소제목):\n언제까지 하나요? — 2026/12/4~2027/1/31 (부산 중구청 공식 공지 기준)\n몇 시부터 몇 시까지예요? — 17:30~22:30\n어디서 하나요? — 부산 중구 광복로·광복중앙로 일원\n입장료는요? — 무료\n뭘 볼 수 있나요? — 시민 참여 점등식, 부산 지역 뮤지션 버스킹 공연\n필수 포함: 기간, 운영시간, 장소, 무료 여부\n이미지:\n- [공식 이미지: 광복로 트리 점등 전경 · 출처: 부산광역시 공식 공지 · 받는 곳: https://www.busan.go.kr/news/totalnews01/view?dataNo=73640] → '뭘 볼 수 있나요' 뒤\n- [여기에 AI 이미지를 생성하세요: 거리를 따라 켜진 트리 조명과 사람들이 걷는 겨울밤 풍경] → 맨 뒤\nSEO: 메인 \"광복로 겨울빛 트리축제\" 제목 맨 앞, 서브 \"부산 크리스마스\", \"광복로 점등식\"\n주의: \"직접 다녀왔다면 사진과 실제 혼잡·주차 상황을 넣고 제목에 '후기'를, 아니면 '후기'라는 말 쓰지 않기\", \"세부 프로그램·주차는 중구청 공식 공지로 재확인(일정은 주최 측 사정으로 바뀔 수 있음)\"",
     "evidence_date": "2026-12-11",
     "evidence_url": "https://www.busan.go.kr/news/totalnews01/view?dataNo=73640",
-    "created": "2026-12-11"
+    "created": "2026-12-11",
+    "blog_post_count": 7967,
+    "search_volume_latest": 100,
+    "search_volume_trend": "상승",
+    "monthly_search_total": 8450,
+    "est_click_total": 0
    }
   ],
   "tech": [
@@ -602,7 +611,12 @@
     "guide": "제목 예시: 에어팟 프로3 vs 에어팟5, 19만9천원대로 충분한지 비교\n말투: 포티 말투. \"기준은 하나입니다. 노이즈 캔슬링이 꼭 필요한지부터 확인하세요.\"\n구성:\n1) 가격 차이 — 에어팟5 기본형 199,000원·무선충전케이스형 229,000원, 에어팟 프로3 369,000원(애플 공식 출시가 기준)\n2) 둘 다 ANC는 됩니다 — 에어팟5도 오픈형 ANC 지원(2026년 9월 발표), 다만 밀폐형인 프로3가 차단율은 더 높음\n3) 흔한 오해 하나 짚고 가겠습니다 — \"에어팟5는 노캔이 없다\"는 예전 모델(4세대) 기준입니다. 5세대부터는 ANC가 들어갔습니다\n4) 배터리 — 에어팟5 ANC 켠 상태 4~5시간, 프로3는 착용감·건강 기능(심박수 측정 등)에서 더 앞섬\n5) 그래서 누가 뭘 사야 하나 — 밀폐감·건강 기능이 필요하면 프로3, 가볍게 오픈형을 원하면 5\n필수 포함: 두 모델 가격, \"둘 다 ANC 지원\" 명시\n이미지:\n- [공식 이미지: 애플 뉴스룸 에어팟 제품 이미지 · 받는 곳: https://www.apple.com/kr/newsroom/] → 2) 뒤\n- [여기에 AI 이미지를 생성하세요: 이어폰 두 종류를 나란히 비교하는 개념 이미지] → 5) 뒤\n주의: \"실구매가는 쇼핑몰·통신사 할인에 따라 달라 애플 공식 가격 기준으로만 쓰고, 발행 전 다나와 등에서 최저가 재확인\"",
     "evidence_date": "2026-12-11",
     "evidence_url": "https://www.apple.com/kr/shop/buy-airpods/airpods-pro-3",
-    "created": "2026-12-11"
+    "created": "2026-12-11",
+    "blog_post_count": 217708,
+    "search_volume_latest": 28.36247,
+    "search_volume_trend": "하락",
+    "monthly_search_total": 106400,
+    "est_click_total": 1937
    }
   ],
   "roadpick": [
@@ -1058,6 +1072,30 @@
    "rank": 1
   },
   {
+   "blog": "tech",
+   "slot": 10,
+   "kind": "evergreen",
+   "category": "사야 할까",
+   "title": "에어팟 프로3 vs 에어팟5, 19만9천원대로 충분한지 비교",
+   "keywords": [
+    "에어팟 프로3",
+    "에어팟5 가격",
+    "에어팟 비교"
+   ],
+   "reason": "월간 검색량 106,400건",
+   "guide": "제목 예시: 에어팟 프로3 vs 에어팟5, 19만9천원대로 충분한지 비교\n말투: 포티 말투. \"기준은 하나입니다. 노이즈 캔슬링이 꼭 필요한지부터 확인하세요.\"\n구성:\n1) 가격 차이 — 에어팟5 기본형 199,000원·무선충전케이스형 229,000원, 에어팟 프로3 369,000원(애플 공식 출시가 기준)\n2) 둘 다 ANC는 됩니다 — 에어팟5도 오픈형 ANC 지원(2026년 9월 발표), 다만 밀폐형인 프로3가 차단율은 더 높음\n3) 흔한 오해 하나 짚고 가겠습니다 — \"에어팟5는 노캔이 없다\"는 예전 모델(4세대) 기준입니다. 5세대부터는 ANC가 들어갔습니다\n4) 배터리 — 에어팟5 ANC 켠 상태 4~5시간, 프로3는 착용감·건강 기능(심박수 측정 등)에서 더 앞섬\n5) 그래서 누가 뭘 사야 하나 — 밀폐감·건강 기능이 필요하면 프로3, 가볍게 오픈형을 원하면 5\n필수 포함: 두 모델 가격, \"둘 다 ANC 지원\" 명시\n이미지:\n- [공식 이미지: 애플 뉴스룸 에어팟 제품 이미지 · 받는 곳: https://www.apple.com/kr/newsroom/] → 2) 뒤\n- [여기에 AI 이미지를 생성하세요: 이어폰 두 종류를 나란히 비교하는 개념 이미지] → 5) 뒤\n주의: \"실구매가는 쇼핑몰·통신사 할인에 따라 달라 애플 공식 가격 기준으로만 쓰고, 발행 전 다나와 등에서 최저가 재확인\"",
+   "evidence_date": "2026-12-11",
+   "evidence_url": "https://www.apple.com/kr/shop/buy-airpods/airpods-pro-3",
+   "created": "2026-12-11",
+   "blog_post_count": 217708,
+   "search_volume_latest": 28.36247,
+   "search_volume_trend": "하락",
+   "monthly_search_total": 106400,
+   "est_click_total": 1937,
+   "blog_label": "포티",
+   "rank": 2
+  },
+  {
    "blog": "onesip",
    "slot": 3,
    "kind": "trend",
@@ -1079,7 +1117,7 @@
    "monthly_search_total": 94600,
    "est_click_total": 131,
    "blog_label": "세상 겉핥기",
-   "rank": 2
+   "rank": 3
   },
   {
    "blog": "onesip",
@@ -1103,7 +1141,7 @@
    "monthly_search_total": 46730,
    "est_click_total": 25,
    "blog_label": "세상 겉핥기",
-   "rank": 3
+   "rank": 4
   },
   {
    "blog": "roadpick",
@@ -1128,7 +1166,7 @@
    "monthly_search_total": 33200,
    "est_click_total": 266,
    "blog_label": "로드 픽",
-   "rank": 4
+   "rank": 5
   },
   {
    "blog": "onesip",
@@ -1150,7 +1188,7 @@
    "monthly_search_total": 28010,
    "est_click_total": 63,
    "blog_label": "세상 겉핥기",
-   "rank": 5
+   "rank": 6
   },
   {
    "blog": "roadpick",
@@ -1175,7 +1213,7 @@
    "monthly_search_total": 23730,
    "est_click_total": 181,
    "blog_label": "로드 픽",
-   "rank": 6
+   "rank": 7
   },
   {
    "blog": "onesip",
@@ -1199,7 +1237,7 @@
    "monthly_search_total": 13870,
    "est_click_total": 8,
    "blog_label": "세상 겉핥기",
-   "rank": 7
+   "rank": 8
   },
   {
    "blog": "onesip",
@@ -1221,59 +1259,58 @@
    "monthly_search_total": 10340,
    "est_click_total": 1,
    "blog_label": "세상 겉핥기",
-   "rank": 8
-  },
-  {
-   "blog": "tech",
-   "slot": 8,
-   "kind": "trend",
-   "category": "사야 할까",
-   "title": "에어팟 맥스2 vs 에어팟 맥스(USB-C), 뭐가 바뀌었는지 비교",
-   "keywords": [
-    "에어팟 맥스2",
-    "에어팟 맥스 비교",
-    "에어팟 맥스2 차이"
-   ],
-   "reason": "월간 검색량 8,070건",
-   "guide": "제목 예시: 에어팟 맥스2 vs 에어팟 맥스(USB-C), 뭐가 바뀌었는지 비교\n말투: 포티 말투\n구성:\n1) 가격은 같습니다 — 549달러/국내 84만9천원대\n2) H2칩으로 좋아진 점 — 노이즈캔슬링, AI 기능\n3) 흔한 오해 하나 짚고 가겠습니다 — USB-C 유선 무손실은 둘 다 지원됩니다. 맥스2만의 기능이 아닙니다\n4) 그래서 누가 바꿔야 하나요\n이미지:\n- [공식 이미지: 애플 뉴스룸 제품 이미지] → 2) 뒤\n- [여기에 AI 이미지를 생성하세요: 헤드폰 두 대를 나란히 비교하는 개념 이미지] → 4) 뒤\n주의: 최저가 숫자는 출처가 불명확해 넣지 않고 정가 기준으로만 씁니다",
-   "evidence_date": "2026-10-27",
-   "evidence_url": "https://www.itworld.co.kr/article/4146714/h2-칩-탑재한-에어팟-맥스-2유선-오디오·ai-기능-강화.html",
-   "created": "2026-12-11",
-   "blog_post_count": 73922,
-   "search_volume_latest": 32.13234,
-   "search_volume_trend": "하락",
-   "monthly_search_total": 8070,
-   "est_click_total": 79,
-   "blog_label": "포티",
    "rank": 9
   },
   {
-   "blog": "roadpick",
-   "slot": 12,
-   "kind": "evergreen",
-   "category": "생활·노하우·쇼핑",
-   "title": "보일러 외출모드 그만 누르세요, 난방비 아끼는 진짜 버튼",
+   "blog": "onesip",
+   "slot": 10,
+   "kind": "trend",
+   "category": "축제·행사",
+   "title": "광복로 겨울빛 트리축제 2026 부산 중구, 내년 1월31일까지 운영시간·점등식 정리",
    "keywords": [
-    "보일러 외출모드",
-    "난방비 절약법",
-    "개별난방 설정온도"
+    "광복로 겨울빛 트리축제",
+    "부산 크리스마스",
+    "광복로 점등식"
    ],
-   "reason": "월간 검색량 5,320건",
-   "guide": "제목 예시: 보일러 외출모드 그만 누르세요, 난방비 아끼는 진짜 버튼\n구성:\n흔한 오해 — 외출모드=절약이라는 생각, 사실은 동파 방지 목적\n몇 시간 외출이면 — 외출모드 대신 설정온도만 2도 낮추기(20→18도)가 유리\n지역난방은요 — 외출 시 2~3도만 낮추기\n외출모드는 언제 쓰나요 — 개별난방 1주 이상/지역난방 3일 이상 비울 때만\n✨ 제조사별 작동 방식이 달라 보일러 설명서로 최종 확인\n필수 포함: 한국에너지공단 매뉴얼 인용 표시\n이미지:\n- [여기에 AI 이미지를 생성하세요: 보일러 조작부 개념 이미지] 2개\n주의: 보일러 모델마다 외출모드 작동 방식이 달라 설명서로 재확인",
-   "fit": "생활·노하우·쇼핑 · 포티(생활 꿀팁)",
-   "evidence_date": "2026-12-05",
-   "evidence_url": "https://www.wikitree.co.kr/articles/1174101",
+   "reason": "월간 검색량 8,450건",
+   "guide": "제목 예시: 광복로 겨울빛 트리축제 2026 부산 중구, 내년 1월31일까지 운영시간·점등식 정리\n말투: 해요체, 어려운 걸 쉽게 풀어주는 친구 톤. 도입 \"부산 가는데 크리스마스 분위기 느낄 곳 찾으셨죠? 저도 찾아봤거든요\" → \"딱 핵심만 정리해드릴게요\"\n구성(질문형 소제목):\n언제까지 하나요? — 2026/12/4~2027/1/31 (부산 중구청 공식 공지 기준)\n몇 시부터 몇 시까지예요? — 17:30~22:30\n어디서 하나요? — 부산 중구 광복로·광복중앙로 일원\n입장료는요? — 무료\n뭘 볼 수 있나요? — 시민 참여 점등식, 부산 지역 뮤지션 버스킹 공연\n필수 포함: 기간, 운영시간, 장소, 무료 여부\n이미지:\n- [공식 이미지: 광복로 트리 점등 전경 · 출처: 부산광역시 공식 공지 · 받는 곳: https://www.busan.go.kr/news/totalnews01/view?dataNo=73640] → '뭘 볼 수 있나요' 뒤\n- [여기에 AI 이미지를 생성하세요: 거리를 따라 켜진 트리 조명과 사람들이 걷는 겨울밤 풍경] → 맨 뒤\nSEO: 메인 \"광복로 겨울빛 트리축제\" 제목 맨 앞, 서브 \"부산 크리스마스\", \"광복로 점등식\"\n주의: \"직접 다녀왔다면 사진과 실제 혼잡·주차 상황을 넣고 제목에 '후기'를, 아니면 '후기'라는 말 쓰지 않기\", \"세부 프로그램·주차는 중구청 공식 공지로 재확인(일정은 주최 측 사정으로 바뀔 수 있음)\"",
+   "evidence_date": "2026-12-11",
+   "evidence_url": "https://www.busan.go.kr/news/totalnews01/view?dataNo=73640",
    "created": "2026-12-11",
-   "blog_post_count": 66686,
-   "search_volume_latest": 14.60147,
+   "blog_post_count": 7967,
+   "search_volume_latest": 100,
    "search_volume_trend": "상승",
-   "monthly_search_total": 5320,
-   "est_click_total": 15,
-   "blog_label": "로드 픽",
+   "monthly_search_total": 8450,
+   "est_click_total": 0,
+   "blog_label": "세상 겉핥기",
    "rank": 10
   }
  ],
  "traffic_top": [
+  {
+   "blog": "tech",
+   "slot": 10,
+   "kind": "evergreen",
+   "category": "사야 할까",
+   "title": "에어팟 프로3 vs 에어팟5, 19만9천원대로 충분한지 비교",
+   "keywords": [
+    "에어팟 프로3",
+    "에어팟5 가격",
+    "에어팟 비교"
+   ],
+   "reason": "월평균 예상클릭 1,937건",
+   "guide": "제목 예시: 에어팟 프로3 vs 에어팟5, 19만9천원대로 충분한지 비교\n말투: 포티 말투. \"기준은 하나입니다. 노이즈 캔슬링이 꼭 필요한지부터 확인하세요.\"\n구성:\n1) 가격 차이 — 에어팟5 기본형 199,000원·무선충전케이스형 229,000원, 에어팟 프로3 369,000원(애플 공식 출시가 기준)\n2) 둘 다 ANC는 됩니다 — 에어팟5도 오픈형 ANC 지원(2026년 9월 발표), 다만 밀폐형인 프로3가 차단율은 더 높음\n3) 흔한 오해 하나 짚고 가겠습니다 — \"에어팟5는 노캔이 없다\"는 예전 모델(4세대) 기준입니다. 5세대부터는 ANC가 들어갔습니다\n4) 배터리 — 에어팟5 ANC 켠 상태 4~5시간, 프로3는 착용감·건강 기능(심박수 측정 등)에서 더 앞섬\n5) 그래서 누가 뭘 사야 하나 — 밀폐감·건강 기능이 필요하면 프로3, 가볍게 오픈형을 원하면 5\n필수 포함: 두 모델 가격, \"둘 다 ANC 지원\" 명시\n이미지:\n- [공식 이미지: 애플 뉴스룸 에어팟 제품 이미지 · 받는 곳: https://www.apple.com/kr/newsroom/] → 2) 뒤\n- [여기에 AI 이미지를 생성하세요: 이어폰 두 종류를 나란히 비교하는 개념 이미지] → 5) 뒤\n주의: \"실구매가는 쇼핑몰·통신사 할인에 따라 달라 애플 공식 가격 기준으로만 쓰고, 발행 전 다나와 등에서 최저가 재확인\"",
+   "evidence_date": "2026-12-11",
+   "evidence_url": "https://www.apple.com/kr/shop/buy-airpods/airpods-pro-3",
+   "created": "2026-12-11",
+   "blog_post_count": 217708,
+   "search_volume_latest": 28.36247,
+   "search_volume_trend": "하락",
+   "monthly_search_total": 106400,
+   "est_click_total": 1937,
+   "blog_label": "포티",
+   "rank": 1
+  },
   {
    "blog": "roadpick",
    "slot": 10,
@@ -1297,7 +1334,7 @@
    "monthly_search_total": 513000,
    "est_click_total": 374,
    "blog_label": "로드 픽",
-   "rank": 1
+   "rank": 2
   },
   {
    "blog": "roadpick",
@@ -1322,7 +1359,7 @@
    "monthly_search_total": 33200,
    "est_click_total": 266,
    "blog_label": "로드 픽",
-   "rank": 2
+   "rank": 3
   },
   {
    "blog": "roadpick",
@@ -1347,7 +1384,7 @@
    "monthly_search_total": 23730,
    "est_click_total": 181,
    "blog_label": "로드 픽",
-   "rank": 3
+   "rank": 4
   },
   {
    "blog": "onesip",
@@ -1371,7 +1408,7 @@
    "monthly_search_total": 94600,
    "est_click_total": 131,
    "blog_label": "세상 겉핥기",
-   "rank": 4
+   "rank": 5
   },
   {
    "blog": "tech",
@@ -1395,7 +1432,7 @@
    "monthly_search_total": 8070,
    "est_click_total": 79,
    "blog_label": "포티",
-   "rank": 5
+   "rank": 6
   },
   {
    "blog": "onesip",
@@ -1417,7 +1454,7 @@
    "monthly_search_total": 28010,
    "est_click_total": 63,
    "blog_label": "세상 겉핥기",
-   "rank": 6
+   "rank": 7
   },
   {
    "blog": "tech",
@@ -1441,7 +1478,7 @@
    "monthly_search_total": 4800,
    "est_click_total": 32,
    "blog_label": "포티",
-   "rank": 7
+   "rank": 8
   },
   {
    "blog": "onesip",
@@ -1465,7 +1502,7 @@
    "monthly_search_total": 46730,
    "est_click_total": 25,
    "blog_label": "세상 겉핥기",
-   "rank": 8
+   "rank": 9
   },
   {
    "blog": "roadpick",
@@ -1490,30 +1527,6 @@
    "monthly_search_total": 5320,
    "est_click_total": 15,
    "blog_label": "로드 픽",
-   "rank": 9
-  },
-  {
-   "blog": "onesip",
-   "slot": 5,
-   "kind": "evergreen",
-   "category": "일정·확인법",
-   "title": "2027년 최저임금 1만700원 1월1일부터 시행, 월급 환산액 확인하는 법",
-   "keywords": [
-    "2027 최저임금",
-    "최저임금 1월1일",
-    "최저임금 월급 환산"
-   ],
-   "reason": "월평균 예상클릭 8건",
-   "guide": "제목 예시: 2027년 최저임금 1만700원 1월1일부터 시행, 월급 환산액 확인하는 법\n말투: 해요체, 친구 톤\n구성:\n얼마로 올랐나요? — 시급 1만700원(올해 1만320원에서 380원↑, 3.7%)\n언제부터예요? — 2027-01-01, 모든 업종 동일 적용\n월급으로는 얼마예요? — 주40시간 기준(209시간) 223만6,300원\n어디서 확정했나요? — 고용노동부 8/5 고시\n✨ 체크포인트 — 사업장 규모별 적용 예외 없음\n이미지:\n- [공식 이미지: 고용노동부 보도자료 이미지 · 받는 곳: 고용노동부 공식 보도자료] → '어디서 확정했나요' 뒤\n- [여기에 AI 이미지를 생성하세요: 계산기와 달력이 놓인 책상 분위기] → 맨 뒤\n",
-   "evidence_date": "2026-08-05",
-   "evidence_url": "https://moel.go.kr/news/enews/report/enewsView.do?news_seq=19659",
-   "created": "2026-12-11",
-   "blog_post_count": 46509,
-   "search_volume_latest": 52.59282,
-   "search_volume_trend": "보합",
-   "monthly_search_total": 13870,
-   "est_click_total": 8,
-   "blog_label": "세상 겉핥기",
    "rank": 10
   }
  ]
