@@ -749,6 +749,26 @@
   "topics": [
    {
     "rank": 1,
+    "title": "PS5 디스크 신작 2028년부터 단종 예고, 디스크 에디션 지금 사도 될까",
+    "keywords": [
+     "PS5 디스크 에디션"
+    ],
+    "reason": "플레이스테이션 공식 PS5 페이지에 2028년 1월부터 신작은 디지털로만 판매된다는 안내가 올라와 있다. 디스크 드라이브·구매 판단 글은 이 블로그에서 가장 잘 읽힌 주제(디스크 드라이브 장착 191·사야 할까 191)라 같은 결의 신규 소식으로 연결한다.",
+    "outline": "PS5 디스크 단종 공지 요약(2028년부터) → 디스크 에디션 지금 사야 할지 판단 기준 → 대안(디지털 에디션)",
+    "score": 8.5,
+    "game_name": null,
+    "catalog_status": null,
+    "evidence_date": "2026-12-14",
+    "evidence_url": "https://www.playstation.com/ko-kr/ps5/",
+    "fact_check": "확인",
+    "blog_post_count": 10151,
+    "search_volume_latest": 32.29695,
+    "search_volume_trend": "보합",
+    "monthly_search_total": 3600,
+    "est_click_total": 73
+   },
+   {
+    "rank": 2,
     "title": "로스트아크 신들의 전쟁 사전등록·캐릭터명 선점 12월16일 마감, 참여 방법 정리",
     "keywords": [
      "로스트아크 신들의 전쟁",
@@ -769,60 +789,40 @@
     "est_click_total": 0
    },
    {
-    "rank": 2,
-    "title": "VCT 2027 퍼시픽 킥오프 1월11일 방콕 개막, 티켓 구매·한국 대표팀 일정",
+    "rank": 3,
+    "title": "실버 팰리스 오늘(12/14) 정식 출시, 첫날 접속 보상·초반 캐릭터 고르는 법",
     "keywords": [
-     "VCT 2027 킥오프"
+     "실버 팰리스 출시"
     ],
-    "reason": "발로란트 VCT 2027 퍼시픽 킥오프 본선이 1월11일부터 31일까지 방콕에서 열리고, 티켓 판매가 12월11일부터 시작돼 지금이 가장 검색이 몰리는 시점이다(공식 라이엇/발로란트 이스포츠 보도 다수). 한국은 12월 공개예선 플레이오프(서울)를 통해 본선 진출팀을 가렸다.",
-    "outline": "VCT 2027 퍼시픽 킥오프 개요 → 일정(1/11~31, 방콕) → 티켓 구매 경로 → 한국 대표팀 진출 경과",
-    "score": 4.8,
-    "game_name": null,
-    "catalog_status": null,
+    "reason": "실버 팰리스가 오늘(12/14) 정식 출시됐다(어제 레이더는 '내일 출시' 예고만 다뤘다). 출시 당일은 접속 보상·초반 공략처럼 '그래서 나는 어떻게 하나' 정보 수요가 가장 큰 시점이라 다른 각도로 이어간다. (카탈로그 없음 — 추가 필요)",
+    "outline": "실버 팰리스 오늘 출시 공지 → 첫날 접속 보상 → 초반 캐릭터 고르는 기준 → 추가 정보는 공식 공지로",
+    "score": 7.3,
+    "game_name": "실버 팰리스",
+    "catalog_status": "없음",
     "evidence_date": "2026-12-14",
-    "evidence_url": "https://www.thespike.gg/valorant/news/vct-pacific-2027-kickoff-tickets-sales/9392",
+    "evidence_url": "https://www.gamemeca.com/view.php?gid=1784346",
     "fact_check": "확인",
-    "blog_post_count": 143,
+    "blog_post_count": 1652,
     "search_volume_latest": 100,
-    "search_volume_trend": "보합",
-    "monthly_search_total": 20,
+    "search_volume_trend": "상승",
+    "monthly_search_total": 150,
     "est_click_total": 0
    },
    {
-    "rank": 3,
-    "title": "듀얼센스 엣지 스틱 모듈 교체하는 법, 고장났을 때 직접 바꾸는 순서",
-    "keywords": [
-     "듀얼센스 엣지 스틱 모듈 교체"
-    ],
-    "reason": "듀얼센스 엣지는 스틱이 고장 나면 별매 모듈로 직접 교체할 수 있는 게 특징인데(플레이스테이션 공식 지원 페이지), 이 교체법은 레이더 최근 14일 목록에 없던 틈새 주제다. 꾸준 주제로 매달 검색된다.",
-    "outline": "듀얼센스 엣지 스틱 고장 증상 → 공식 모듈 구매처 → 분해·교체 순서(공식 지원 문서 기준) → 보증 주의사항",
-    "score": 5.5,
-    "game_name": null,
-    "catalog_status": null,
-    "evidence_date": "2026-12-14",
-    "evidence_url": "https://www.playstation.com/ko-kr/support/hardware/edge-replace-stick/",
-    "fact_check": "확인",
-    "blog_post_count": 336,
-    "search_volume_latest": null,
-    "search_volume_trend": null,
-    "monthly_search_total": null,
-    "est_click_total": 1
-   },
-   {
     "rank": 4,
-    "title": "듀얼센스 엣지 vs 듀얼센스, 가격·기능 뭐가 다를까",
+    "title": "스위치2로 데이터 통째로 전송하는 법, 구버전 스위치에서 옮기기 전 확인할 것",
     "keywords": [
-     "듀얼센스 엣지 듀얼센스 차이"
+     "스위치2 데이터 전송"
     ],
-    "reason": "듀얼센스 엣지 비교 글이 최근 조사에서 조회수 113으로 잘 읽힌 전례가 있어(10/8~10/18 통계), 같은 공식으로 모델·패드 비교 꾸준 주제를 하나 더 채운다.",
-    "outline": "듀얼센스 엣지 vs 일반 듀얼센스 가격 비교 → 모듈 교체·트리거 스탑·프로필 저장 등 기능 차이 → 추천 대상",
-    "score": 6.0,
+    "reason": "스위치2로 기기를 바꾸는 이용자가 꾸준히 생기는 만큼 데이터 이전(통째로 전송) 방법은 상시 검색 수요가 있고, 닌텐도 공식 가이드 페이지로 뒷받침된다. 최근 14일 목록에 없던 각도다.",
+    "outline": "스위치2 데이터 이전 범위 → 공식 가이드 절차 → 구버전 스위치에서 옮기기 전 확인할 것(계정·세이브)",
+    "score": 6.5,
     "game_name": null,
     "catalog_status": null,
     "evidence_date": "2026-12-14",
-    "evidence_url": "https://www.playstation.com/ko-kr/accessories/dualsense-edge-wireless-controller/",
+    "evidence_url": "https://www.nintendo.com/kr/hardware/switch2/guide/index.html",
     "fact_check": "확인",
-    "blog_post_count": 1572,
+    "blog_post_count": 67187,
     "search_volume_latest": null,
     "search_volume_trend": null,
     "monthly_search_total": null,
@@ -850,23 +850,23 @@
    },
    {
     "rank": 6,
-    "title": "PS5 디스크 신작 2028년부터 단종 예고, 디스크 에디션 지금 사도 될까",
+    "title": "듀얼센스 엣지 vs 듀얼센스, 가격·기능 뭐가 다를까",
     "keywords": [
-     "PS5 디스크 에디션"
+     "듀얼센스 엣지 듀얼센스 차이"
     ],
-    "reason": "플레이스테이션 공식 PS5 페이지에 2028년 1월부터 신작은 디지털로만 판매된다는 안내가 올라와 있다. 디스크 드라이브·구매 판단 글은 이 블로그에서 가장 잘 읽힌 주제(디스크 드라이브 장착 191·사야 할까 191)라 같은 결의 신규 소식으로 연결한다.",
-    "outline": "PS5 디스크 단종 공지 요약(2028년부터) → 디스크 에디션 지금 사야 할지 판단 기준 → 대안(디지털 에디션)",
-    "score": 8.5,
+    "reason": "듀얼센스 엣지 비교 글이 최근 조사에서 조회수 113으로 잘 읽힌 전례가 있어(10/8~10/18 통계), 같은 공식으로 모델·패드 비교 꾸준 주제를 하나 더 채운다.",
+    "outline": "듀얼센스 엣지 vs 일반 듀얼센스 가격 비교 → 모듈 교체·트리거 스탑·프로필 저장 등 기능 차이 → 추천 대상",
+    "score": 6.0,
     "game_name": null,
     "catalog_status": null,
     "evidence_date": "2026-12-14",
-    "evidence_url": "https://www.playstation.com/ko-kr/ps5/",
+    "evidence_url": "https://www.playstation.com/ko-kr/accessories/dualsense-edge-wireless-controller/",
     "fact_check": "확인",
-    "blog_post_count": 10151,
-    "search_volume_latest": 32.29695,
-    "search_volume_trend": "보합",
-    "monthly_search_total": 3600,
-    "est_click_total": 73
+    "blog_post_count": 1572,
+    "search_volume_latest": null,
+    "search_volume_trend": null,
+    "monthly_search_total": null,
+    "est_click_total": 0
    },
    {
     "rank": 7,
@@ -890,46 +890,26 @@
    },
    {
     "rank": 8,
-    "title": "스위치2로 데이터 통째로 전송하는 법, 구버전 스위치에서 옮기기 전 확인할 것",
+    "title": "듀얼센스 엣지 스틱 모듈 교체하는 법, 고장났을 때 직접 바꾸는 순서",
     "keywords": [
-     "스위치2 데이터 전송"
+     "듀얼센스 엣지 스틱 모듈 교체"
     ],
-    "reason": "스위치2로 기기를 바꾸는 이용자가 꾸준히 생기는 만큼 데이터 이전(통째로 전송) 방법은 상시 검색 수요가 있고, 닌텐도 공식 가이드 페이지로 뒷받침된다. 최근 14일 목록에 없던 각도다.",
-    "outline": "스위치2 데이터 이전 범위 → 공식 가이드 절차 → 구버전 스위치에서 옮기기 전 확인할 것(계정·세이브)",
-    "score": 6.5,
+    "reason": "듀얼센스 엣지는 스틱이 고장 나면 별매 모듈로 직접 교체할 수 있는 게 특징인데(플레이스테이션 공식 지원 페이지), 이 교체법은 레이더 최근 14일 목록에 없던 틈새 주제다. 꾸준 주제로 매달 검색된다.",
+    "outline": "듀얼센스 엣지 스틱 고장 증상 → 공식 모듈 구매처 → 분해·교체 순서(공식 지원 문서 기준) → 보증 주의사항",
+    "score": 5.5,
     "game_name": null,
     "catalog_status": null,
     "evidence_date": "2026-12-14",
-    "evidence_url": "https://www.nintendo.com/kr/hardware/switch2/guide/index.html",
+    "evidence_url": "https://www.playstation.com/ko-kr/support/hardware/edge-replace-stick/",
     "fact_check": "확인",
-    "blog_post_count": 67187,
+    "blog_post_count": 336,
     "search_volume_latest": null,
     "search_volume_trend": null,
     "monthly_search_total": null,
-    "est_click_total": 0
+    "est_click_total": 1
    },
    {
     "rank": 9,
-    "title": "실버 팰리스 오늘(12/14) 정식 출시, 첫날 접속 보상·초반 캐릭터 고르는 법",
-    "keywords": [
-     "실버 팰리스 출시"
-    ],
-    "reason": "실버 팰리스가 오늘(12/14) 정식 출시됐다(어제 레이더는 '내일 출시' 예고만 다뤘다). 출시 당일은 접속 보상·초반 공략처럼 '그래서 나는 어떻게 하나' 정보 수요가 가장 큰 시점이라 다른 각도로 이어간다. (카탈로그 없음 — 추가 필요)",
-    "outline": "실버 팰리스 오늘 출시 공지 → 첫날 접속 보상 → 초반 캐릭터 고르는 기준 → 추가 정보는 공식 공지로",
-    "score": 7.3,
-    "game_name": "실버 팰리스",
-    "catalog_status": "없음",
-    "evidence_date": "2026-12-14",
-    "evidence_url": "https://www.gamemeca.com/view.php?gid=1784346",
-    "fact_check": "확인",
-    "blog_post_count": 1652,
-    "search_volume_latest": 100,
-    "search_volume_trend": "상승",
-    "monthly_search_total": 150,
-    "est_click_total": 0
-   },
-   {
-    "rank": 10,
     "title": "위메이드 네오펄스 매각 12월30일 거래 예정, 왜 불확실성이 커지나",
     "keywords": [
      "위메이드 네오펄스 매각"
@@ -946,6 +926,26 @@
     "search_volume_latest": null,
     "search_volume_trend": null,
     "monthly_search_total": null,
+    "est_click_total": 0
+   },
+   {
+    "rank": 10,
+    "title": "VCT 2027 퍼시픽 킥오프 1월11일 방콕 개막, 티켓 구매·한국 대표팀 일정",
+    "keywords": [
+     "VCT 2027 킥오프"
+    ],
+    "reason": "발로란트 VCT 2027 퍼시픽 킥오프 본선이 1월11일부터 31일까지 방콕에서 열리고, 티켓 판매가 12월11일부터 시작돼 지금이 가장 검색이 몰리는 시점이다(공식 라이엇/발로란트 이스포츠 보도 다수). 한국은 12월 공개예선 플레이오프(서울)를 통해 본선 진출팀을 가렸다.",
+    "outline": "VCT 2027 퍼시픽 킥오프 개요 → 일정(1/11~31, 방콕) → 티켓 구매 경로 → 한국 대표팀 진출 경과",
+    "score": 4.8,
+    "game_name": null,
+    "catalog_status": null,
+    "evidence_date": "2026-12-14",
+    "evidence_url": "https://www.thespike.gg/valorant/news/vct-pacific-2027-kickoff-tickets-sales/9392",
+    "fact_check": "확인",
+    "blog_post_count": 143,
+    "search_volume_latest": 100,
+    "search_volume_trend": "보합",
+    "monthly_search_total": 20,
     "est_click_total": 0
    }
   ]
