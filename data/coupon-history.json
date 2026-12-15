@@ -281,6 +281,20 @@
     ],
     "removed": "2026-10-31"
   },
+  "blackdesert:26DREAMFERRICA": {
+    "reward": "등록증: 환상 오르피스(수컷) (8세대 페리카 숙련도 100%)",
+    "expireDate": "2027-02-03",
+    "src": [
+      "https://www.kr.playblackdesert.com/News/Notice/Detail?groupContentNo=16667&countryType=ko-KR"
+    ]
+  },
+  "blackdesert:26FERRICAEMBLEM": {
+    "reward": "등록증: 8세대 페리카 (숙련도 100%)",
+    "expireDate": "2027-02-03",
+    "src": [
+      "https://www.kr.playblackdesert.com/News/Notice/Detail?groupContentNo=16667&countryType=ko-KR"
+    ]
+  },
   "blackdesert:BEYONDTHEJOURNEY": {
     "reward": "크론석 50,000개, 진귀한 망치 선택상자 5개, 발크스의 조언, 무기 교환권 상자",
     "expireDate": "2026-11-26",
@@ -296,6 +310,13 @@
       "https://www.kr.playblackdesert.com/News/Notice/Detail?groupContentNo=10748"
     ],
     "removed": "2026-12-09"
+  },
+  "blackdesert:RADIANTADVENTURE": {
+    "reward": "진귀한 망치 선택 상자 5개, 크론석 50,000개, 발크스의 조언(+450) 1개 외",
+    "expireDate": "2027-07-21",
+    "src": [
+      "https://www.kr.playblackdesert.com/News/Notice/Detail?groupContentNo=16667&countryType=ko-KR"
+    ]
   },
   "blackdesert:SHAREYOURREWARDS": {
     "reward": "감사한 마음의 프리미엄 의상 상자 1개",
