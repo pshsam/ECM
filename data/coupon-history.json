@@ -281,6 +281,13 @@
     ],
     "removed": "2026-10-31"
   },
+  "blackdesert:26CALPHEONSCROLL": {
+    "reward": "대모험의 두루마리 10개 (전투/스킬 경험치 및 아이템 드롭률 증가)",
+    "expireDate": "2027-07-21",
+    "src": [
+      "https://www.kr.playblackdesert.com/News/Notice/Detail?groupContentNo=16667&countryType=ko-KR"
+    ]
+  },
   "blackdesert:26DREAMFERRICA": {
     "reward": "등록증: 환상 오르피스(수컷) (8세대 페리카 숙련도 100%)",
     "expireDate": "2027-02-03",
@@ -291,6 +298,13 @@
   "blackdesert:26FERRICAEMBLEM": {
     "reward": "등록증: 8세대 페리카 (숙련도 100%)",
     "expireDate": "2027-02-03",
+    "src": [
+      "https://www.kr.playblackdesert.com/News/Notice/Detail?groupContentNo=16667&countryType=ko-KR"
+    ]
+  },
+  "blackdesert:26ULTIMATEHAMMER": {
+    "reward": "궁극의 강화 망치 선택 상자 5개 (태초/고대/인과의 망치 중 선택)",
+    "expireDate": "2027-07-21",
     "src": [
       "https://www.kr.playblackdesert.com/News/Notice/Detail?groupContentNo=16667&countryType=ko-KR"
     ]
