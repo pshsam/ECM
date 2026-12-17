@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-17 10:43",
+ "updated": "2026-12-17 16:43",
  "mode": "보충",
  "blogs": {
   "gamenews": [
@@ -185,6 +185,29 @@
     "evidence_url": "https://www.playstation.com/ko-kr/support/account/2sv-login/",
     "created": "2026-12-17",
     "blog_post_count": 1650,
+    "est_click_total": 0
+   },
+   {
+    "blog": "gamenews",
+    "slot": 10,
+    "kind": "trend",
+    "category": "쿠폰",
+    "title": "검은사막 PC 신규 쿠폰 2개, 대모험의 두루마리·강화 망치 받는 법",
+    "keywords": [
+     "검은사막 쿠폰",
+     "대모험의 두루마리",
+     "검은사막 강화 망치"
+    ],
+    "reason": "검은사막 PC 공식 공지(kr.playblackdesert.com)로 오늘(12/17) 신규 쿠폰 2개(대모험의 두루마리 10개·궁극의 강화 망치 선택상자 5개)가 올라왔고 ECM 쿠폰 페이지에도 바로 반영됨. 최근 14일 레이더에 검은사막 '업데이트·패치' 글은 여러 번 있었지만 '쿠폰' 단독 주제는 없었다.",
+    "guide": "제목 예시: 검은사막 PC 신규 쿠폰 2개, 대모험의 두루마리·강화 망치 받는 법\n말투: 해요체, 같이 게임하는 친구가 소식 전하는 목소리\n구성:\n1️⃣ 오늘 새 쿠폰 떴어요 — 12월17일 검은사막 PC 공식 공지로 쿠폰 2개가 추가됐다는 소식\n2️⃣ 뭘 주나요 — \"26CALPHEONSCROLL\"(대모험의 두루마리 10개, 전투·스킬 경험치 및 아이템 드롭률 증가), \"26ULTIMATEHAMMER\"(궁극의 강화 망치 선택 상자 5개, 태초·고대·인과의 망치 중 선택)\n3️⃣ 코드 넣는 법 — 검은사막 공식 홈페이지 쿠폰 등록 페이지 경로, 로그인 후 코드 입력 순서\n4️⃣ 언제까지 쓸 수 있나요 — 공식 공지 기준 유효기간(2027년7월21일)\n✨ 한 줄 정리 — 유효기간이 넉넉하지만 까먹기 전에 지금 바로 받아두세요\n필수 포함: 코드 2개 정확한 철자(대문자·숫자 그대로), 각 코드의 보상 내용, 유효기간(2027-07-21), 공식 공지 주소\n이미지:\n- [공식 이미지: 검은사막 — 공식 공지 쿠폰 배너·키 아트 · 출처: 검은사막 공식 홈페이지 공지 · 받는 곳: https://www.kr.playblackdesert.com/News/Notice/Detail?groupContentNo=16667&countryType=ko-KR] → 2️⃣ 뒤\n- [여기에 AI 이미지를 생성하세요: 검은사막풍 모험가가 두루마리와 망치를 들고 있는 판타지 일러스트, 로고 없이] → ✨ 뒤\nSEO: 메인 키워드 \"검은사막 쿠폰\" 제목 맨 앞, 서브 \"대모험의 두루마리\", \"검은사막 강화 망치\" 본문에 자연스럽게, 2,000~3,000자, 태그 10개 안팎\nECM 링크: https://ecm-coupon.com/game/blackdesert.html — 코드 넣는 법 단락 끝 · 앵커 문구: \"검은사막 PC 쿠폰 코드 최신 모음\"\n주의: 코드 철자는 복사해서 그대로 입력하라고 안내. 서버·캐릭터별 중복 사용 가능 여부 등 공식 공지에 없는 내용은 지어내지 않고 \"공식 공지 확인\"으로",
+    "ecm_link": "https://ecm-coupon.com/game/blackdesert.html",
+    "evidence_date": "2026-12-17",
+    "evidence_url": "https://www.kr.playblackdesert.com/News/Notice/Detail?groupContentNo=16667&countryType=ko-KR",
+    "created": "2026-12-17",
+    "blog_post_count": 7151,
+    "search_volume_latest": 71.42857,
+    "search_volume_trend": "하락",
+    "monthly_search_total": 620,
     "est_click_total": 0
    }
   ],
@@ -1240,6 +1263,31 @@
    "rank": 7
   },
   {
+   "blog": "gamenews",
+   "slot": 10,
+   "kind": "trend",
+   "category": "쿠폰",
+   "title": "검은사막 PC 신규 쿠폰 2개, 대모험의 두루마리·강화 망치 받는 법",
+   "keywords": [
+    "검은사막 쿠폰",
+    "대모험의 두루마리",
+    "검은사막 강화 망치"
+   ],
+   "reason": "월간 검색량 620건",
+   "guide": "제목 예시: 검은사막 PC 신규 쿠폰 2개, 대모험의 두루마리·강화 망치 받는 법\n말투: 해요체, 같이 게임하는 친구가 소식 전하는 목소리\n구성:\n1️⃣ 오늘 새 쿠폰 떴어요 — 12월17일 검은사막 PC 공식 공지로 쿠폰 2개가 추가됐다는 소식\n2️⃣ 뭘 주나요 — \"26CALPHEONSCROLL\"(대모험의 두루마리 10개, 전투·스킬 경험치 및 아이템 드롭률 증가), \"26ULTIMATEHAMMER\"(궁극의 강화 망치 선택 상자 5개, 태초·고대·인과의 망치 중 선택)\n3️⃣ 코드 넣는 법 — 검은사막 공식 홈페이지 쿠폰 등록 페이지 경로, 로그인 후 코드 입력 순서\n4️⃣ 언제까지 쓸 수 있나요 — 공식 공지 기준 유효기간(2027년7월21일)\n✨ 한 줄 정리 — 유효기간이 넉넉하지만 까먹기 전에 지금 바로 받아두세요\n필수 포함: 코드 2개 정확한 철자(대문자·숫자 그대로), 각 코드의 보상 내용, 유효기간(2027-07-21), 공식 공지 주소\n이미지:\n- [공식 이미지: 검은사막 — 공식 공지 쿠폰 배너·키 아트 · 출처: 검은사막 공식 홈페이지 공지 · 받는 곳: https://www.kr.playblackdesert.com/News/Notice/Detail?groupContentNo=16667&countryType=ko-KR] → 2️⃣ 뒤\n- [여기에 AI 이미지를 생성하세요: 검은사막풍 모험가가 두루마리와 망치를 들고 있는 판타지 일러스트, 로고 없이] → ✨ 뒤\nSEO: 메인 키워드 \"검은사막 쿠폰\" 제목 맨 앞, 서브 \"대모험의 두루마리\", \"검은사막 강화 망치\" 본문에 자연스럽게, 2,000~3,000자, 태그 10개 안팎\nECM 링크: https://ecm-coupon.com/game/blackdesert.html — 코드 넣는 법 단락 끝 · 앵커 문구: \"검은사막 PC 쿠폰 코드 최신 모음\"\n주의: 코드 철자는 복사해서 그대로 입력하라고 안내. 서버·캐릭터별 중복 사용 가능 여부 등 공식 공지에 없는 내용은 지어내지 않고 \"공식 공지 확인\"으로",
+   "ecm_link": "https://ecm-coupon.com/game/blackdesert.html",
+   "evidence_date": "2026-12-17",
+   "evidence_url": "https://www.kr.playblackdesert.com/News/Notice/Detail?groupContentNo=16667&countryType=ko-KR",
+   "created": "2026-12-17",
+   "blog_post_count": 7151,
+   "search_volume_latest": 71.42857,
+   "search_volume_trend": "하락",
+   "monthly_search_total": 620,
+   "est_click_total": 0,
+   "blog_label": "게임 뉴스",
+   "rank": 8
+  },
+  {
    "blog": "onesip",
    "slot": 6,
    "kind": "trend",
@@ -1261,7 +1309,7 @@
    "monthly_search_total": 560,
    "est_click_total": 0,
    "blog_label": "세상 겉핥기",
-   "rank": 8
+   "rank": 9
   },
   {
    "blog": "onesip",
@@ -1285,31 +1333,6 @@
    "monthly_search_total": 540,
    "est_click_total": 13,
    "blog_label": "세상 겉핥기",
-   "rank": 9
-  },
-  {
-   "blog": "roadpick",
-   "slot": 9,
-   "kind": "evergreen",
-   "category": "생활·노하우·쇼핑",
-   "title": "실손24 앱으로 지난 3년 실손보험금 한번에 청구하는 법",
-   "keywords": [
-    "실손24 보험금 청구",
-    "실손24 앱",
-    "실손보험금 한번에 청구"
-   ],
-   "reason": "월간 검색량 310건",
-   "guide": "제목 예시: 실손24 앱으로 지난 3년 실손보험금 한번에 청구하는 법\n말투: 해요체, 정보 전달형\n구성:\n1) 병원 다녀오고 청구 안 한 실손보험금 있으신가요? — 공감으로 시작\n2) 실손24가 뭔가요 — 정부(금융위) 공식 서비스 소개\n3) 청구 방법 — 앱 설치·본인인증·청구 절차\n4) 최근 3년치를 한 번에 — 여러 병원·여러 건을 한 번에 청구하는 법\n✨ 한 줄 정리: 연말 전에 실손24로 미청구 보험금 한 번에 정리하기\n필수 포함: 서비스명(실손24), 운영 기관(금융위), 청구 가능 기간(3년)\n이미지:\n- [공식 이미지: 실손24 — 앱 청구 화면 · 출처: 금융위원회 공식 보도자료/정책브리핑 · 받는 곳: https://www.korea.kr] → 3) 뒤\n- [여기에 AI 이미지를 생성하세요: 스마트폰으로 보험금을 청구하는 손, 병원 영수증과 함께 놓인 정물] → 1) 뒤\nSEO: 메인 키워드 \"실손24 보험금 청구\" 제목 맨 앞, 서브 \"실손24 앱\", \"실손보험금 한번에 청구\" 본문에 자연스럽게, 2,000~3,000자, 태그 10개 안팎\n주의: 청구 가능한 보험사 범위(전체인지 일부인지)는 공식 안내로 확인 후 쓰기",
-   "fit": "생활·노하우·쇼핑 · 세상 겉핥기도 가능",
-   "evidence_date": "2026-12-10",
-   "evidence_url": "https://www.korea.kr",
-   "created": "2026-12-17",
-   "blog_post_count": 63425,
-   "search_volume_latest": 75.86206,
-   "search_volume_trend": "보합",
-   "monthly_search_total": 310,
-   "est_click_total": 0,
-   "blog_label": "로드 픽",
    "rank": 10
   }
  ],
