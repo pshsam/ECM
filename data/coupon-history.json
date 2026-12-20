@@ -309,6 +309,13 @@
       "https://www.kr.playblackdesert.com/News/Notice/Detail?groupContentNo=16667&countryType=ko-KR"
     ]
   },
+  "blackdesert:AWAKENINGAGENT": {
+    "reward": "감사한 마음의 프리미엄 의상 상자 (가니쿠스가 남긴 흔적 ①)",
+    "expireDate": "2026-12-31",
+    "src": [
+      "https://www.kr.playblackdesert.com/News/Notice/Detail?groupContentNo=10748&countryType=ko-KR"
+    ]
+  },
   "blackdesert:BEYONDTHEJOURNEY": {
     "reward": "크론석 50,000개, 진귀한 망치 선택상자 5개, 발크스의 조언, 무기 교환권 상자",
     "expireDate": "2026-11-26",
@@ -317,6 +324,13 @@
     ],
     "removed": "2026-11-28"
   },
+  "blackdesert:BEYONDTHEVEIL": {
+    "reward": "카마실브의 축복(7일) (가니쿠스가 남긴 흔적 ③)",
+    "expireDate": "2026-12-31",
+    "src": [
+      "https://www.kr.playblackdesert.com/News/Notice/Detail?groupContentNo=10748&countryType=ko-KR"
+    ]
+  },
   "blackdesert:CHOOSEYOURREWARD": {
     "reward": "영롱한 강화 지원 선택 상자 1개",
     "expireDate": "2026-12-09",
@@ -324,6 +338,27 @@
       "https://www.kr.playblackdesert.com/News/Notice/Detail?groupContentNo=10748"
     ],
     "removed": "2026-12-09"
+  },
+  "blackdesert:FACEWHATREMAINS": {
+    "reward": "희미한 어둠 포식의 기원 5개 (가니쿠스가 남긴 흔적 ⑥)",
+    "expireDate": "2026-12-31",
+    "src": [
+      "https://www.kr.playblackdesert.com/News/Notice/Detail?groupContentNo=10748&countryType=ko-KR"
+    ]
+  },
+  "blackdesert:FINALCOUNTDOWN": {
+    "reward": "가방 슬롯 8칸 확장권 (가니쿠스가 남긴 흔적 ⑧)",
+    "expireDate": "2026-12-31",
+    "src": [
+      "https://www.kr.playblackdesert.com/News/Notice/Detail?groupContentNo=10748&countryType=ko-KR"
+    ]
+  },
+  "blackdesert:LOSTCHAPTER": {
+    "reward": "밸류 패키지(7일) (가니쿠스가 남긴 흔적 ②)",
+    "expireDate": "2026-12-31",
+    "src": [
+      "https://www.kr.playblackdesert.com/News/Notice/Detail?groupContentNo=10748&countryType=ko-KR"
+    ]
   },
   "blackdesert:RADIANTADVENTURE": {
     "reward": "진귀한 망치 선택 상자 5개, 크론석 50,000개, 발크스의 조언(+450) 1개 외",
@@ -340,6 +375,20 @@
     ],
     "removed": "2026-12-09"
   },
+  "blackdesert:THEBALLISCOMING": {
+    "reward": "엘리언의 은총 10개 (가니쿠스가 남긴 흔적 ⑦)",
+    "expireDate": "2026-12-31",
+    "src": [
+      "https://www.kr.playblackdesert.com/News/Notice/Detail?groupContentNo=10748&countryType=ko-KR"
+    ]
+  },
+  "blackdesert:TOMORROWUNFOLDS": {
+    "reward": "그믐달 비전서(7일) (가니쿠스가 남긴 흔적 ④)",
+    "expireDate": "2026-12-31",
+    "src": [
+      "https://www.kr.playblackdesert.com/News/Notice/Detail?groupContentNo=10748&countryType=ko-KR"
+    ]
+  },
   "blackdesert:TRADEWITHSHAKATU": {
     "reward": "샤카투의 눈부신 상자 1개",
     "expireDate": "2026-12-09",
@@ -355,6 +404,13 @@
       "https://www.kr.playblackdesert.com/News/Notice/Detail?groupContentNo=10748"
     ],
     "removed": "2026-11-28"
+  },
+  "blackdesert:WHISPERSWITHIN": {
+    "reward": "크론석의 축복(3일) (가니쿠스가 남긴 흔적 ⑤)",
+    "expireDate": "2026-12-31",
+    "src": [
+      "https://www.kr.playblackdesert.com/News/Notice/Detail?groupContentNo=10748&countryType=ko-KR"
+    ]
   },
   "blackdesert:금손들의스크린샷팬아트는월간사막": {
     "reward": "강화 지원 상자 III, 신기한 모험 상자 3개, 아이템 획득 증가 주문서 5개",
@@ -392,6 +448,13 @@
       "https://www.kr.playblackdesert.com/News/Notice/Detail?groupContentNo=10748"
     ],
     "removed": "2026-12-09"
+  },
+  "blackdesert:함께걸어온열두해감사합니다": {
+    "reward": "크론석 5,000개, 이벤트 케이크(달콤/상큼) 각 3개, 엘리언의 은총 10개, 영롱한 창고 선택 상자, 전투/생활 주문서 선택 상자 (12주년 감사 쿠폰)",
+    "expireDate": "2027-01-31",
+    "src": [
+      "https://www.kr.playblackdesert.com/News/Notice/Detail?groupContentNo=10748&countryType=ko-KR"
+    ]
   },
   "bluearchive:5YEARSWITHSENSEI": {
     "reward": "청휘석 600개, 아름다운 꽃다발 5개",
