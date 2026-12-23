@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-24 06:09",
+ "updated": "2026-12-24 06:23",
  "mode": "새 날",
  "blogs": {
   "gamenews": [
@@ -856,200 +856,210 @@
   ]
  },
  "ecm": {
-  "report_date": "2026-12-23",
+  "report_date": "2026-12-24",
   "topics": [
    {
     "rank": 1,
-    "title": "명조: 워더링 웨이브 4.0 업데이트, '뉴 페더레이션'·메카 시스템 뭐가 바뀌었나",
+    "title": "검은사막 PC '2026 칼페온 연회' 에이전트 각성 업데이트와 접속 보상 받는 법",
     "keywords": [
-     "명조 4.0 업데이트",
-     "워더링웨이브 뉴페더레이션",
-     "명조 메카 시스템"
+     "검은사막 칼페온 연회",
+     "검은사막 에이전트 각성"
     ],
-    "reason": "4.0 버전이 12/22 출시, 신규 지역 '뉴 페더레이션'과 메카 시스템 개편. mmobomb 등 해외 매체 보도(12/22) + 공식 X(@WW_KR_Official)로 프리뷰 방송 확인. 경쟁글 249건으로 틈새, 검색량지수 100·추세 보합 (네이버 검색량지수 100, 추세 보합, 경쟁글 249건)",
-    "outline": "1) 4.0 버전 출시일·적용 내용 2) 신규 지역 '뉴 페더레이션' 소개 3) 메카 시스템 개편 전후 비교 4) 프리뷰 방송 리딤코드는 12/14 만료 — 신규 코드는 공식 X로 안내 5) ECM 쿠폰 등록법 링크",
-    "score": 8.5,
-    "game_name": "명조: 워더링 웨이브",
-    "catalog_status": "있음_쿠폰없음",
-    "evidence_date": "2026-12-22",
-    "evidence_url": "https://www.mmobomb.com/news/wuthering-waves-version-4-0-takes-players-to-new-federation",
+    "reason": "펄어비스가 12월17일 글로벌 서버에 에이전트 각성을 적용했고, 쿠폰 입력과 35일 접속으로 받는 칼페온 연회 보상이 함께 진행 중이다. 검은사막 PC는 카탈로그에 살아있는 코드가 14개나 있어 바로 연결할 수 있다. (네이버 검색량지수 100, 추세 상승, 경쟁글 1340건)",
+    "outline": "에이전트 각성 콘텐츠 요약과 1월 최상위 사냥터 예고 + 칼페온 연회 쿠폰 입력·35일 접속 보상 받는 법 + 현재 살아있는 검은사막 쿠폰 코드 안내.",
+    "score": 8.3,
+    "game_name": "검은사막 PC",
+    "catalog_status": "있음_쿠폰있음",
+    "evidence_date": "2026-12-17",
+    "evidence_url": "https://www.gamemeca.com/view.php?gid=1785466",
     "fact_check": "확인",
-    "blog_post_count": 249,
+    "blog_post_count": 1340,
     "search_volume_latest": 100,
-    "search_volume_trend": "보합",
-    "monthly_search_total": 390,
+    "search_volume_trend": "상승",
+    "monthly_search_total": 430,
     "est_click_total": 0
    },
    {
     "rank": 2,
-    "title": "붕괴: 스타레일 4.8 업데이트, 젠레스 존 제로 콜라보 '엘렌·아스트라 야오'",
+    "title": "명조: 워더링 웨이브 '띵조 아지트 in 강남' 팝업, 기간과 참여 방법",
     "keywords": [
-     "붕괴 스타레일 4.8",
-     "스타레일 젠레스존제로 콜라보"
+     "띵조 아지트",
+     "명조 강남 팝업"
     ],
-    "reason": "4.8 버전이 12/23 출시(gematsu 12/22 보도로 확인), ZZZ 콜라보 캐릭터 등장. 추세 상승·검색량지수 100으로 수치가 가장 강함 (네이버 검색량지수 100, 추세 상승, 경쟁글 246건)",
-    "outline": "1) 4.8 버전 출시일 2) ZZZ 콜라보 캐릭터(엘렌·아스트라 야오) 소개 3) 과거 방송 리딤코드는 12/14 만료 — 신규 코드는 공식 공지로 확인 4) ECM 호요버스 교환 코드 가이드 링크",
+    "reason": "쿠로게임즈가 12월18일 공식 발표한 강남 오프라인 행사(12/24~1/10, 카페·연극 프로그램)로, 이번에 확보한 틈새 주제 중 네이버 월간 검색량(640)이 가장 높고 경쟁 글은 40건뿐이다. 아직 ECM 블로그가 다룬 적 없는 팝업 참여 가이드 각도다. (네이버 검색량지수 100, 추세 보합, 경쟁글 40건)",
+    "outline": "행사 장소(레드버튼 컬처 스테이지)·기간·예약 방법 + 카페·연극 '다녀올게' 프로그램 구성 + 명조 쿠폰 코드와 같이 챙기는 법.",
     "score": 8.2,
-    "game_name": "붕괴: 스타레일",
+    "game_name": "명조: 워더링 웨이브",
     "catalog_status": "있음_쿠폰없음",
-    "evidence_date": "2026-12-22",
-    "evidence_url": "https://www.gematsu.com/2026/12/honkai-star-rail-version-4-8-update-traveler-from-the-film-reel-launches-december-23",
+    "evidence_date": "2026-12-18",
+    "evidence_url": "https://www.invenglobal.com/articles/30174/wuthering-waves-comes-to-the-theater-as-wuwa-hideout-opens-dec-24",
     "fact_check": "확인",
-    "blog_post_count": 246,
+    "blog_post_count": 40,
     "search_volume_latest": 100,
-    "search_volume_trend": "상승",
-    "monthly_search_total": 100,
+    "search_volume_trend": "보합",
+    "monthly_search_total": 640,
     "est_click_total": 0
    },
    {
     "rank": 3,
-    "title": "로스트아크 2부 업데이트 '신들의 전쟁', 신규 클래스 트레이서·신대륙 세이크리아",
+    "title": "로스트아크 2026 윈터 쇼케이스 '전쟁의 신들' 업데이트 발표 정리",
     "keywords": [
-     "로스트아크 2부 업데이트",
-     "로스트아크 트레이서",
-     "로스트아크 세이크리아"
+     "로스트아크 윈터쇼케이스"
     ],
-    "reason": "12/23 2부 업데이트 적용, 신규 클래스 '트레이서'·신대륙 '세이크리아'·'동료 시스템' 공개. 인벤·테크M·디스이즈게임 등 다수 매체가 12/19~12/22 보도. 다음 레이드는 1/20 예정 (네이버 검색량지수 데이터 없음, 경쟁글 2456건)",
-    "outline": "1) 2부 업데이트 적용일·개요 2) 신규 클래스 트레이서 특징 3) 신대륙 세이크리아·신규 해역 소개 4) 동료 시스템 5) ECM 로스트아크 쿠폰 페이지 링크",
+    "reason": "스마일게이트가 12월19일 킨텍스에서 연 쇼케이스로 장비 파밍·슬롯 연마 중심의 전투·성장 체계 개편 방향을 공개했다. 로스트아크는 ECM이 꾸준히 다루는 운영자 게임이고 쿠폰 2개가 살아있어 바로 연결된다. (네이버 검색량지수 100, 추세 보합, 경쟁글 838건)",
+    "outline": "쇼케이스 발표 내용 요약 + 전투·성장 체계 변경점 + 현재 쓸 수 있는 로스트아크 쿠폰 코드 안내.",
     "score": 8.0,
     "game_name": "로스트아크",
+    "catalog_status": "있음_쿠폰있음",
+    "evidence_date": "2026-12-19",
+    "evidence_url": "https://www.invenglobal.com/articles/30247/from-female-hawkeye-tracer-to-god-raids-lost-ark-winter-showcase",
+    "fact_check": "확인",
+    "blog_post_count": 838,
+    "search_volume_latest": 100,
+    "search_volume_trend": "보합",
+    "monthly_search_total": 460,
+    "est_click_total": 0
+   },
+   {
+    "rank": 4,
+    "title": "도깨비의 세계 업데이트 쇼케이스 '도깨비전' 정리 — 일상초월 업데이트는 무엇을 바꾸나",
+    "keywords": [
+     "도깨비의세계 쇼케이스"
+    ],
+    "reason": "카카오게임즈가 12월18일 티저를 공개하고 12월24일 온라인 쇼케이스를 여는 대형 MMORPG 소식으로 화제성이 크다. 다만 카탈로그에는 게임이 아직 없어 쿠폰 연계는 당장 어렵다. (네이버 검색량지수 29.0, 추세 하락, 경쟁글 1545건) (카탈로그 없음 — 추가 필요)",
+    "outline": "쇼케이스 일정·시청 방법 + '일상초월' 테마 생활 콘텐츠(낚시·채집·요리) 예고 요약 + 향후 코드 등록 가능성 전망.",
+    "score": 7.0,
+    "game_name": "도깨비의 세계",
+    "catalog_status": "없음",
+    "evidence_date": "2026-12-18",
+    "evidence_url": "https://www.invenglobal.com/articles/30201/world-of-dokkaebi-unveils-update-showcase-teaser",
+    "fact_check": "확인",
+    "blog_post_count": 1545,
+    "search_volume_latest": 29.00552,
+    "search_volume_trend": "하락",
+    "monthly_search_total": 190,
+    "est_click_total": 0
+   },
+   {
+    "rank": 5,
+    "title": "원신 요코하마·삿포로 오프라인 콜라보, 스탬프 랠리로 받는 인게임 코드",
+    "keywords": [
+     "원신 요코하마 콜라보",
+     "원신 삿포로 콜라보"
+    ],
+    "reason": "호요버스가 삿포로 매장을 12월22일 새로 열어 요코하마와 함께 운영 중이며, 스탬프 랠리를 완주하면 게임 내 아이템 코드 카드를 준다. 경쟁 블로그가 68건으로 적어 선점 여지가 있다. (검색량 데이터 없음, 경쟁글 68건)",
+    "outline": "요코하마·삿포로 매장 정보와 운영 기간(~2027.1.16) + 스탬프 랠리 참여 방법 + 코드 카드 받는 법.",
+    "score": 6.5,
+    "game_name": "원신",
     "catalog_status": "있음_쿠폰없음",
     "evidence_date": "2026-12-22",
-    "evidence_url": "https://m.ruliweb.com/pc/board/300007/read/2316566",
+    "evidence_url": "https://matcha-jp.com/ko/28032",
     "fact_check": "확인",
-    "blog_post_count": 2456,
+    "blog_post_count": 68,
+    "search_volume_latest": null,
+    "search_volume_trend": null,
+    "monthly_search_total": null,
+    "est_click_total": null
+   },
+   {
+    "rank": 6,
+    "title": "이클립스: 더 어웨이크닝 출시 100일 업데이트와 'Path of Pride' 시즌1",
+    "keywords": [
+     "이클립스 더 어웨이크닝 100일"
+    ],
+    "reason": "스마일게이트가 12월16일 100일 기념 대형 업데이트(레이드·아르카나)를 공개했고, 시즌제 'Path of Pride' 1시즌이 12월23일 시작돼 지금 참여할 수 있다. 검색량은 아직 적지만 경쟁 글도 적어 선점 여지가 있다. (검색량 데이터 없음, 경쟁글 374건)",
+    "outline": "100일 기념 콘텐츠(레이드·아르카나) 소개 + Path of Pride 시즌1 참여 방법 + 1월13일까지 이어지는 기념 이벤트 미션 정리.",
+    "score": 6.2,
+    "game_name": "이클립스: 더 어웨이크닝",
+    "catalog_status": "있음_쿠폰없음",
+    "evidence_date": "2026-12-23",
+    "evidence_url": "https://www.invenglobal.com/articles/30064/smilegate-launches-100-day-anniversary-update-for-eclipse",
+    "fact_check": "확인",
+    "blog_post_count": 374,
     "search_volume_latest": null,
     "search_volume_trend": null,
     "monthly_search_total": 20,
     "est_click_total": 0
    },
    {
-    "rank": 4,
-    "title": "세븐나이츠 리버스 신규 영웅 '무극의 패왕 태오', 12월24일 업데이트 (카탈로그 없음 — 추가 필요)",
+    "rank": 7,
+    "title": "PS 스토어 윈터세일 기간 정리, 겨울 세일 때 같이 챙기면 좋은 게임 쿠폰",
     "keywords": [
-     "세븐나이츠 리버스 태오",
-     "세븐나이츠 리버스 업데이트"
+     "PS 스토어 윈터세일"
     ],
-    "reason": "넷마블이 12/24 업데이트로 첫 '혼돈형' 영웅 '무극의 패왕 태오'·신규 각성 '레이첼'을 추가한다고 인벤·게임뷰·경향게임스 등이 12/19~12/21 보도. 검색량지수 100·보합 (네이버 검색량지수 100, 추세 보합, 경쟁글 1058건) (카탈로그 없음 — 추가 필요)",
-    "outline": "1) 12/24 업데이트 핵심 2) 신규 영웅 태오·레이첼 소개 3) 시나리오 이벤트(돌아오지 못하는 자들을 위한 진혼곡) 4) 1/7 후속 업데이트 예고",
-    "score": 6.5,
-    "game_name": "세븐나이츠 리버스",
-    "catalog_status": "없음",
-    "evidence_date": "2026-12-21",
-    "evidence_url": "https://www.inven.co.kr/webzine/news/?news=324834",
-    "fact_check": "확인",
-    "blog_post_count": 1058,
-    "search_volume_latest": 100,
-    "search_volume_trend": "보합",
-    "monthly_search_total": 60,
-    "est_click_total": 0
-   },
-   {
-    "rank": 5,
-    "title": "아이온2 12월23일 업데이트, 신규 원정 '공허의 아르카니스'·서리바람 협곡",
-    "keywords": [
-     "아이온2 업데이트",
-     "아이온2 공허의 아르카니스"
-    ],
-    "reason": "공식 공지(인벤 게시판 경유)로 12/23 업데이트 확인. 경쟁글 16172건으로 혼잡하지만 월간 검색량 190으로 꾸준한 수요 (네이버 검색량지수 31.2, 추세 하락, 경쟁글 16172건)",
-    "outline": "1) 12/23 업데이트 적용 내용 2) 신규 원정 공허의 아르카니스 3) 서리바람 협곡 소개 4) ECM 아이온2 쿠폰 페이지 링크",
+    "reason": "소니가 12월21일부터 2027년1월20일까지 PS 스토어 윈터세일을 진행 중이라 지금 시의성이 있다. 할인 기간에 같이 챙길 수 있는 ECM 카탈로그 쿠폰을 묶어 안내하는 각도로 차별화할 수 있다. (검색량 데이터 없음, 경쟁글 69건)",
+    "outline": "세일 전체 기간과 1차·2차 할인 구분 설명 + 세일 대상 게임 중 ECM 카탈로그에 코드가 있는 게임 쿠폰 안내.",
     "score": 6.0,
-    "game_name": "아이온2",
-    "catalog_status": "있음_쿠폰없음",
-    "evidence_date": "2026-12-22",
-    "evidence_url": "https://www.inven.co.kr/board/aion2/6493/294",
+    "game_name": null,
+    "catalog_status": null,
+    "evidence_date": "2026-12-21",
+    "evidence_url": "https://9to5toys.com/2026/12/21/massive-playstation-holiday-sale-now-live/",
     "fact_check": "확인",
-    "blog_post_count": 16172,
-    "search_volume_latest": 31.23209,
-    "search_volume_trend": "하락",
-    "monthly_search_total": 190,
-    "est_click_total": 0
-   },
-   {
-    "rank": 6,
-    "title": "메이플스토리 12월 업데이트, 메카닉 리마스터·오버워치 콜라보 총정리",
-    "keywords": [
-     "메이플스토리 12월 업데이트",
-     "메이플스토리 메카닉 리마스터",
-     "메이플스토리 오버워치 콜라보"
-    ],
-    "reason": "12/17 점검 후 메카닉 리마스터·오버워치 콜라보·레벨 350 확장·신규 지역 적용을 넥슨 공식 업데이트 페이지로 확인(12/17 공식). 경쟁글 14976건으로 매우 혼잡해 틈새 각도 필요 (네이버 검색량 데이터 없음, 경쟁글 14976건)",
-    "outline": "1) 12/17 업데이트 핵심 2) 메카닉 리마스터 3) 오버워치 콜라보 4) 레벨 350 확장·신규 지역 울티마 폴리스 5) 겨울 이벤트 기간",
-    "score": 5.5,
-    "game_name": "메이플스토리",
-    "catalog_status": "있음_쿠폰없음",
-    "evidence_date": "2026-12-17",
-    "evidence_url": "https://maplestory.nexon.com/promotion/event/2026/20261217/intro",
-    "fact_check": "확인",
-    "blog_post_count": 14976,
+    "blog_post_count": 69,
     "search_volume_latest": null,
     "search_volume_trend": null,
     "monthly_search_total": null,
-    "est_click_total": 0
-   },
-   {
-    "rank": 7,
-    "title": "오딘: 발할라 라이징 12월 업데이트, 신규 전직 '듀얼 슈터'·무한의 탑 개편",
-    "keywords": [
-     "오딘 발할라라이징 업데이트",
-     "오딘 듀얼슈터",
-     "오딘 무한의탑"
-    ],
-    "reason": "12/21 공식 카페 공지로 업데이트 세부 내역 확인(신규 전직 '듀얼 슈터', 무한의 탑 전층 보스전 개편). 경쟁글 4573건으로 혼잡한 편 (네이버 검색량 데이터 없음, 경쟁글 4573건)",
-    "outline": "1) 12월 업데이트 핵심 2) 신규 전직 듀얼 슈터 3) 무한의 탑 개편(4인 협력 도전) 4) 12/23까지 진행 중인 출석·주사위 이벤트",
-    "score": 5.0,
-    "game_name": "오딘: 발할라 라이징",
-    "catalog_status": "있음_쿠폰없음",
-    "evidence_date": "2026-12-21",
-    "evidence_url": "https://m.cafe.daum.net/odin/DEH7/76",
-    "fact_check": "확인",
-    "blog_post_count": 4573,
-    "search_volume_latest": null,
-    "search_volume_trend": null,
-    "monthly_search_total": 10,
-    "est_click_total": 0
+    "est_click_total": null
    },
    {
     "rank": 8,
-    "title": "리니지W 크리스마스 이벤트, '아덴 눈꽃 정원'·시즌패스 '성탄의 밤' 정리",
+    "title": "메이플스토리 '챌린저스 월드' 업데이트, 신규·복귀 유저가 챙길 성장 혜택",
     "keywords": [
-     "리니지W 크리스마스 이벤트",
-     "리니지W 아덴눈꽃정원"
+     "메이플스토리 챌린저스 월드"
     ],
-    "reason": "12/16 인벤 보도로 편의성 개선·크리스마스 이벤트 던전·시즌패스 확인. 경쟁글 167건으로 틈새 (네이버 검색량 데이터 없음, 경쟁글 167건)",
-    "outline": "1) 크리스마스 이벤트 개요 2) '깜짝 선물 마요의 방문' 3) 이벤트 던전 '아덴 눈꽃 정원' 4) 시즌패스 '성탄의 밤' 보상",
-    "score": 4.5,
-    "game_name": "리니지W",
+    "reason": "넥슨이 12월17일 정기점검 후 챌린저스 월드·길드 아레나를 포함한 업데이트를 적용했다. 다만 경쟁 블로그가 3137건으로 많아 새 글로 상위 노출은 쉽지 않다. (검색량 데이터 없음, 경쟁글 3137건)",
+    "outline": "챌린저스 월드 참가 조건과 보상 + 길드 아레나 소개 + 메이플스토리 쿠폰 등록 방법 링크.",
+    "score": 5.0,
+    "game_name": "메이플스토리",
     "catalog_status": "있음_쿠폰없음",
-    "evidence_date": "2026-12-16",
-    "evidence_url": "https://www.inven.co.kr/webzine/news/?news=324638",
+    "evidence_date": "2026-12-17",
+    "evidence_url": "https://www.inven.co.kr/board/maple/2314/13261",
     "fact_check": "확인",
-    "blog_post_count": 167,
+    "blog_post_count": 3137,
     "search_volume_latest": null,
     "search_volume_trend": null,
-    "monthly_search_total": null,
+    "monthly_search_total": 30,
     "est_click_total": 0
    },
    {
     "rank": 9,
-    "title": "나 혼자만 레벨업: 어라이즈 12월23일 정기점검, 장비·영체·특성 프리셋 추가",
+    "title": "PUBG: 배틀그라운드 '펍지 유나이티드: 홈커밍' 연말 행사 일정과 참여 방법",
     "keywords": [
-     "나혼렙 어라이즈 프리셋",
-     "나혼렙 어라이즈 정기점검"
+     "펍지 유나이티드 홈커밍"
     ],
-    "reason": "넷마블 공식 포럼+인벤 게시판 교차 확인으로 12/23 정기점검에 프리셋 기능 추가 확인. 경쟁글 11건으로 매우 틈새 (네이버 검색량 데이터 없음, 경쟁글 11건)",
-    "outline": "1) 12/23 정기점검 내용 2) 프리셋 기능이란 3) 장비·영체·특성 세트 저장·전환법 4) 활용 팁",
-    "score": 4.0,
-    "game_name": "나 혼자만 레벨업: 어라이즈",
+    "reason": "크래프톤이 12월18일부터 2027년1월4일까지 서울 PUBG 성수에서 여는 팬 페스티벌로, 12월24·25일엔 크리스마스 특별 프로그램도 있다. 경쟁 글이 19건으로 가장 적어 선점 여지가 크지만 검색 수요는 아직 확인되지 않았다. (검색량 데이터 없음, 경쟁글 19건)",
+    "outline": "행사 장소·기간·프로그램(AI 치킨 챌린지, 크리스마스 쿠킹 클래스) 소개 + 같이 진행되는 인게임 이벤트·쿠폰 안내.",
+    "score": 4.8,
+    "game_name": "PUBG: 배틀그라운드",
     "catalog_status": "있음_쿠폰없음",
-    "evidence_date": "2026-12-22",
-    "evidence_url": "https://www.inven.co.kr/board/sol/6501/3495",
+    "evidence_date": "2026-12-18",
+    "evidence_url": "https://newstomato.com/ReadNews.aspx?no=1285236",
     "fact_check": "확인",
-    "blog_post_count": 11,
+    "blog_post_count": 19,
     "search_volume_latest": null,
     "search_volume_trend": null,
     "monthly_search_total": null,
-    "est_click_total": 0
+    "est_click_total": null
+   },
+   {
+    "rank": 10,
+    "title": "13Z: 십이지의 시련, PS5·스위치2 데모 전세계 공개와 1월14일 출시 소식",
+    "keywords": [
+     "13Z 십이지의 시련"
+    ],
+    "reason": "데모가 12월17일 전세계에 공개됐고 본편은 2027년1월14일 출시된다. 다만 콘솔 액션 로그라이크로 쿠폰 코드와는 거리가 멀고 카탈로그에도 없어 ECM 핵심 독자와는 결이 다르다. (검색량 데이터 없음, 경쟁글 7건) (카탈로그 없음 — 추가 필요)",
+    "outline": "데모 체험 방법과 플랫폼별 차이 + 출시일·가격 정보 + 한국어 자막 지원 여부 정리.",
+    "score": 4.3,
+    "game_name": "13Z: 십이지의 시련",
+    "catalog_status": "없음",
+    "evidence_date": "2026-12-17",
+    "evidence_url": "https://www.invenglobal.com/articles/30130/13z-the-zodiac-trials-demo-released-worldwide",
+    "fact_check": "확인",
+    "blog_post_count": 7,
+    "search_volume_latest": null,
+    "search_volume_trend": null,
+    "monthly_search_total": null,
+    "est_click_total": null
    }
   ]
  },
