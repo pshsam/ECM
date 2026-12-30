@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31 06:30",
+ "updated": "2026-12-31 06:34",
  "mode": "새 날",
  "blogs": {
   "gamenews": [
@@ -827,227 +827,139 @@
   ]
  },
  "ecm": {
-  "report_date": "2026-12-30",
+  "report_date": "2026-12-31",
   "topics": [
    {
     "rank": 1,
-    "title": "검은사막 쿠폰 등록 방법, 공식 홈페이지·인게임 두 가지 경로 정리",
+    "title": "아이온2 12/30 업데이트 총정리! 신규 PvP '어비스 아웃랜드' 핵심 (최대 100명 배틀로얄)",
     "keywords": [
-     "검은사막 쿠폰 등록",
-     "검은사막 쿠폰 사용법",
-     "검은사막 F11"
+     "아이온2 12월30일 업데이트",
+     "아이온2 어비스 아웃랜드",
+     "아이온2 배틀로얄 PvP"
     ],
-    "reason": "검은사막 쿠폰 등록 가이드가 ECM 블로그에 아직 없다(기존 '코드 기록' 분석 글은 있지만 등록 방법 글은 없음). 카탈로그에 지금 살아있는 코드가 16개로 가장 많아 등록법 수요가 크다. 공식 공지(인벤 재게시, 11월11일) 문구 '공식 홈페이지 [상점]-[쿠폰 사용] 또는 인게임 [ESC-모험가 지원센터(F11)-쿠폰 사용]에 등록 후 게임 내 편지(B)에서 받아주세요'를 그대로 인용해 확인. (네이버 검색량지수 100, 추세 보합, 경쟁글 1629건)",
-    "outline": "1) 등록 경로 2가지 — 공식 홈페이지 [상점]-[쿠폰 사용] / 인게임 [ESC-모험가 지원센터(F11)-쿠폰 사용] 2) 등록 후 받는 법 — 게임 내 편지(B)함에서 수령 3) 자주 틀리는 것 — 쿠폰 유효기간 지나면 등록 불가, 계정마다 다르게 작동할 수 있음 4) 지금 쓸 수 있는 코드 — ECM 검은사막 페이지 링크로 안내 5) 한 줄 정리 — 등록은 두 경로 다 가능하니 편한 쪽으로, 수령은 꼭 편지함 확인",
-    "score": 9.0,
-    "game_name": "검은사막 PC",
-    "catalog_status": "있음_쿠폰있음",
-    "evidence_date": "2026-11-11",
-    "evidence_url": "https://www.inven.co.kr/board/black/4123/17470",
-    "fact_check": "확인 (등록 절차 공지 인용문 기준, 절차 자체는 자주 안 바뀜 — 오늘 기준 유효 여부는 ECM 자체 카탈로그 쿠폰 16개로 재확인)",
-    "blog_post_count": 1629,
-    "search_volume_latest": 100,
-    "search_volume_trend": "보합",
-    "monthly_search_total": null,
-    "est_click_total": 0
-   },
-   {
-    "rank": 2,
-    "title": "로스트아크 12월30일 점검 전, 지금 쓸 수 있는 쿠폰 코드부터 입력하기",
-    "keywords": [
-     "로스트아크 쿠폰",
-     "로스트아크 12월30일 점검",
-     "로스트아크 쿠폰 등록"
-    ],
-    "reason": "로스트아크 공식 홈페이지 공지(13640번, 12월29일 게시)로 12/30(수) 06:00~10:00 정기 점검이 확정. 점검 전 쿠폰 입력을 챙기라는 수요가 있다. ECM 카탈로그에 지금 로스트아크 코드 2개가 살아있음. (네이버 검색량 800, 경쟁도 중간)",
-    "outline": "1) 점검 시간 — 12/30(수) 06:00~10:00 2) 점검 전 챙길 것 — 안전지역에서 접속 종료 3) 지금 쓸 수 있는 쿠폰 — ECM 로스트아크 페이지로 안내(코드 문자열은 여기 적지 않음) 4) 등록 방법 — 스토브 공식 홈페이지 쿠폰 등록 메뉴 5) 한 줄 정리 — 점검 들어가기 전에 쿠폰부터",
-    "score": 8.5,
-    "game_name": "로스트아크",
-    "catalog_status": "있음_쿠폰있음",
-    "evidence_date": "2026-12-29",
-    "evidence_url": "https://lostark.game.onstove.com/News/Notice/Views/13640",
-    "fact_check": "확인",
-    "blog_post_count": 11239,
-    "search_volume_latest": 100,
-    "search_volume_trend": "상승",
-    "monthly_search_total": 800,
-    "est_click_total": 0
-   },
-   {
-    "rank": 3,
-    "title": "니케 12월31일 레이드 러시 시작 전, 지금 받을 수 있는 코드부터 챙기기",
-    "keywords": [
-     "니케 코드",
-     "니케 레이드러시",
-     "승리의 여신 니케 쿠폰"
-    ],
-    "reason": "니케 디렉터 노트(11/23) 기반 게임메카·인벤글로벌 보도로 12/31부터 연 1회 '레이드 러시'가 시작되고 솔로·유니온 레이드가 중단된다는 점이 확인됨. 카탈로그에는 니케가 있지만 지금 살아있는 코드가 없어(있음_쿠폰없음) ECM이 코드를 새로 확보해야 하는 타이밍이기도 하다. (네이버 검색량 250, 추세 상승)",
-    "outline": "1) 레이드 러시가 뭔가요 — 12/31~1/27, 연 1회 솔로레이드 점수 합산 보상 2) 중단되는 것 — 솔로·유니온 레이드 신규 진행 3) 지금 코드가 있다면 — ECM 니케 페이지에서 확인(코드 문자열 미기재) 4) 한 줄 정리 — 점수 안 채운 사람은 31일 전에 한 번 더 체크",
-    "score": 7.0,
-    "game_name": "승리의 여신: 니케",
-    "catalog_status": "있음_쿠폰없음",
-    "evidence_date": "2026-12-23",
-    "evidence_url": "https://www.gamemeca.com/en/view.php?gid=1784026",
-    "fact_check": "확인",
-    "blog_post_count": 9385,
-    "search_volume_latest": 37.2315,
-    "search_volume_trend": "상승",
-    "monthly_search_total": 250,
-    "est_click_total": 1
-   },
-   {
-    "rank": 4,
-    "title": "명일방주 엔드필드 1주년 페스티벌 1월9~10일, 신규 코드 나올까",
-    "keywords": [
-     "엔드필드 코드",
-     "명일방주 엔드필드 1주년",
-     "엔드필드 킨텍스"
-    ],
-    "reason": "루리웹 보도(오늘 12/30 확인)로 2027년1월9~10일 일산 킨텍스에서 명일방주 엔드필드 1주년 오프라인 페스티벌이 열리는 것이 확인됨. 오프라인 행사는 보통 기념 코드 배포로 이어지는 경우가 많아 ECM 독자에게 미리 예고하기 좋은 주제. 카탈로그에 게임은 있으나 지금 살아있는 코드는 없음(있음_쿠폰없음). (네이버 검색량지수 100, 경쟁글 9883건)",
-    "outline": "1) 행사 언제 어디서 — 1월9~10일, 킨텍스 제2전시장 10A홀 2) 티켓 — 티켓링크 예매 3) 기념 코드 나올까 — 과거 유사 행사 사례상 가능성 언급(확정 아님, 추측 금지) 4) ECM 체크 — 코드 나오면 엔드필드 페이지에 바로 반영 예정 5) 한 줄 정리 — 행사 전후로 ECM 페이지 한 번 더 확인",
-    "score": 6.0,
-    "game_name": "명일방주: 엔드필드",
-    "catalog_status": "있음_쿠폰없음",
-    "evidence_date": "2026-12-30",
-    "evidence_url": "https://m.ruliweb.com/news/read/233194",
-    "fact_check": "확인",
-    "blog_post_count": 9883,
-    "search_volume_latest": 100,
-    "search_volume_trend": "보합",
-    "monthly_search_total": 10,
-    "est_click_total": 0
-   },
-   {
-    "rank": 5,
-    "title": "포켓몬GO 1월 커뮤니티데이 2회, 프로모 코드와 함께 챙기는 법",
-    "keywords": [
-     "포켓몬고 프로모코드",
-     "포켓몬GO 1월 커뮤니티데이",
-     "포켓몬고 코드 입력법"
-    ],
-    "reason": "포켓몬GO 공식 한국어 페이지 기준 2027년1월2일(복각 커뮤니티데이: 나무지기)·1월16일(정규 커뮤니티데이: 카르본) 일정이 확인됨. 두 일정 모두 공식 페이지 공지 그대로. 카탈로그에 포켓몬GO 코드가 2개 살아있어(있음_쿠폰있음) 기존 코드 입력법과 묶어 다루기 좋음. (네이버 검색량 데이터 없음)",
-    "outline": "1) 1월 일정 2개 — 1/2 나무지기(복각), 1/16 카르본(정규) 2) 프로모 코드 입력 경로 — 상점 > 프로모션 메뉴 3) 지금 코드 — ECM 포켓몬GO 페이지 안내(코드 문자열 미기재) 4) 한 줄 정리 — 커뮤니티데이 당일 보너스 챙기면서 코드도 같이",
-    "score": 6.5,
-    "game_name": "포켓몬 GO",
-    "catalog_status": "있음_쿠폰있음",
-    "evidence_date": "2026-12-30",
-    "evidence_url": "https://pokemongo.com/ko/news/communityday-january-2027-charcadet",
-    "fact_check": "확인",
-    "blog_post_count": 368,
-    "search_volume_latest": 100,
-    "search_volume_trend": "보합",
-    "monthly_search_total": null,
-    "est_click_total": 0
-   },
-   {
-    "rank": 6,
-    "title": "포켓몬스터 스칼렛·바이올렛 미스터리 기프트 코드 입력법",
-    "keywords": [
-     "포켓몬 스칼렛바이올렛 미스터리기프트",
-     "미스터리 기프트 코드",
-     "포켓몬 코드 입력법"
-    ],
-    "reason": "ECM 블로그에 호요버스·넥슨·카카오 등록법 가이드는 있지만 닌텐도(포켓몬) 계열 등록법 가이드가 없다. 닌텐도 공식 지원 페이지로 포켓 포털 > 미스터리 기프트 입력 절차를 확인. 카탈로그에 코드 4개가 살아있음(있음_쿠폰있음). (네이버 검색량 데이터 없음, 경쟁글 30건으로 틈새)",
-    "outline": "1) 입력 전 조건 — 로스 플라토스 첫 포켓몬센터 도달, 인터넷 연결 2) 입력 경로 — X버튼>포켓 포털>미스터리 기프트>코드/비밀번호 3) 받은 뒤 — 저장 필수, 포켓몬은 파티·박스로 4) 지금 코드 — ECM 포켓몬 페이지 안내 5) 한 줄 정리 — 처음 한 번만 조건 갖추면 다음부턴 금방",
-    "score": 6.0,
-    "game_name": "포켓몬스터 스칼렛·바이올렛",
-    "catalog_status": "있음_쿠폰있음",
-    "evidence_date": "2026-12-30",
-    "evidence_url": "https://en-americas-support.nintendo.com/app/answers/detail/a_id/60278",
-    "fact_check": "확인",
-    "blog_post_count": 30,
-    "search_volume_latest": null,
-    "search_volume_trend": null,
-    "monthly_search_total": null,
-    "est_click_total": 0
-   },
-   {
-    "rank": 7,
-    "title": "보더랜드 SHiFT 코드 입력 전, 플랫폼 계정 연동부터 확인하기",
-    "keywords": [
-     "보더랜드 SHiFT 코드",
-     "SHiFT 계정 연동",
-     "SHiFT 코드 입력법"
-    ],
-    "reason": "ECM에 보더랜드 SHiFT '코드 기록' 분석 글은 있지만 '계정 연동부터' 설명하는 등록 가이드는 없다. 2K 공식 지원 페이지(support.2k.com)로 SHiFT 계정에 플랫폼(Gaming Platforms) 연동이 먼저 필요하다는 점을 확인. 카탈로그에 코드 16개로 가장 많음(있음_쿠폰있음). (네이버 검색량 데이터 없음)",
-    "outline": "1) SHiFT가 뭔가요 — 보더랜드 전용 계정 시스템 2) 연동 먼저 — SHiFT 계정에서 Gaming Platforms 메뉴로 플랫폼 계정 연결 3) 코드 입력 — SHiFT 웹사이트 Rewards 탭 또는 게임 내 SHiFT 메뉴, 코드 1개당 SHiFT 계정 1회만 4) 지금 코드 — ECM 보더랜드 페이지 안내 5) 한 줄 정리 — 연동 안 해놓으면 코드 넣어도 안 들어올 수 있음",
-    "score": 6.0,
-    "game_name": "보더랜드 (SHiFT)",
-    "catalog_status": "있음_쿠폰있음",
-    "evidence_date": "2026-12-30",
-    "evidence_url": "https://support.2k.com/hc/en-us/articles/35081743451795-SHiFT-Account-What-is-SHiFT",
-    "fact_check": "확인",
-    "blog_post_count": 127,
-    "search_volume_latest": null,
-    "search_volume_trend": null,
-    "monthly_search_total": null,
-    "est_click_total": 0
-   },
-   {
-    "rank": 8,
-    "title": "검은사막 12월30일 PvE 밸런스 패치, 쿠폰 입력 전 확인할 변경점",
-    "keywords": [
-     "검은사막 밸런스패치",
-     "검은사막 단련 상한",
-     "검은사막 12월30일"
-    ],
-    "reason": "2026 칼페온 연회 발표 내용을 인벤 등 복수 매체가 보도: 12/30부터 PvE 밸런스 조정과 단련 최대 레벨 50→70 확장이 적용된다. 쿠폰 등록 가이드(#1)와 함께 보면 좋은 당일 업데이트 소식. (검색량 데이터 없음, 경쟁글 1236건)",
-    "outline": "1) 적용일 — 12/30부터 순차 적용 2) 핵심 — 단련 최대 레벨 50→70 3) 밸런스 방향 — 에다니아 파트2 사냥터 지표 기준, 구체 수치는 공식 패치노트 공개 후 보강 4) 쿠폰도 같이 — ECM 검은사막 페이지 링크 5) 한 줄 정리 — 패치 적용 후 공식 패치노트로 직업별 수치 재확인",
-    "score": 5.5,
-    "game_name": "검은사막 PC",
-    "catalog_status": "있음_쿠폰있음",
-    "evidence_date": "2026-12-29",
-    "evidence_url": "https://www.inven.co.kr/webzine/news/?news=324525",
-    "fact_check": "확인",
-    "blog_post_count": 1236,
-    "search_volume_latest": null,
-    "search_volume_trend": null,
-    "monthly_search_total": null,
-    "est_click_total": 0
-   },
-   {
-    "rank": 9,
-    "title": "아이온2 크리스마스 이벤트, 12월30일 점검 전 재화 삭제 전 받는 법",
-    "keywords": [
-     "아이온2 크리스마스",
-     "아이온2 12월30일 점검",
-     "아이온2 이벤트"
-    ],
-    "reason": "인벤 게시물 기준 아이온2 크리스마스 이벤트(출석부 '행복한 크리스마스', 명예 산타, 성탄의 춤)가 12/16 점검 후~12/30 점검 전까지 진행되고, 징글벨·눈꽃 결정 같은 이벤트 재화가 12/30 05시에 삭제된다는 점이 확인됨 — 오늘이 마감일이라 긴급성이 있다. 카탈로그에 아이온2는 있으나 코드 없음(있음_쿠폰없음). (네이버 검색량지수 100, 경쟁글 2422건)",
-    "outline": "1) 마감 임박 — 이벤트 재화 12/30 05시 삭제 2) 받을 수 있는 것 — 출석 보상, 명예 산타 칭호 등(공식 확인 범위만) 3) 지금 코드 있나요 — ECM 아이온2 페이지에서 확인(코드 문자열 미기재) 4) 한 줄 정리 — 오늘 점검 전에 재화부터 소진",
-    "score": 5.0,
+    "reason": "12월 30일(수) 정기점검으로 최대 100명이 겨루는 솔로 배틀로얄 PvP 콘텐츠 '어비스 아웃랜드'가 열렸다. 입장 전 스킬·스티그마를 고른 뒤 아이템을 모으고 적을 처치해 최후까지 생존하는 방식이며, 오전 11시~오후1시30분·오후8시~11시30분 두 시간대에 열린다. 근거: 인벤글로벌(아이온2 12/23 업데이트 기사의 향후 일정표)·u4n.com 공략 가이드. (네이버 검색량지수 58.31, 추세 보합, 경쟁글 120872건)",
+    "outline": "1) 적용 날짜·패치 핵심 2) 신규 콘텐츠·캐릭터 상세 3) 코드/쿠폰 안내는 공식 확인된 것만 4) ECM 쿠폰 페이지 링크(있으면)",
+    "score": 10,
     "game_name": "아이온2",
     "catalog_status": "있음_쿠폰없음",
     "evidence_date": "2026-12-30",
-    "evidence_url": "https://www.inven.co.kr/board/aion2/6493/297",
+    "evidence_url": "https://www.u4n.com/ko/news/aion-2-abyss-outland-guide-battle-royale-survival.html",
     "fact_check": "확인",
-    "blog_post_count": 2422,
-    "search_volume_latest": 100,
+    "blog_post_count": 120872,
+    "search_volume_latest": 58.31,
     "search_volume_trend": "보합",
-    "monthly_search_total": 130,
-    "est_click_total": 0
+    "monthly_search_total": 224300,
+    "est_click_total": 28
    },
    {
-    "rank": 10,
-    "title": "게임 쿠폰 코드 등록 방법 비교, 공식 홈페이지 vs 게임 내 메뉴 뭐가 더 빠를까",
+    "rank": 2,
+    "title": "브라운더스트2 12/31 업데이트 총정리! 신규 캐릭터 라피나·레클리스 등장 (윈터 이벤트 포함)",
     "keywords": [
-     "게임 쿠폰 등록 방법",
-     "쿠폰 등록 빠른 법",
-     "게임 코드 입력 비교"
+     "브라운더스트2 12월31일 업데이트",
+     "브라운더스트2 라피나",
+     "브라운더스트2 레클리스"
     ],
-    "reason": "ECM 블로그의 기존 등록 가이드는 전부 퍼블리셔 1곳씩(호요버스·넥슨·넷마블·스토브·카카오하이브) 다뤄서, 여러 게임을 동시에 하는 독자가 '어디가 더 빠른지' 비교한 글은 없다. 이번 리포트의 검은사막(인게임 F11)·로스트아크(홈페이지)·보더랜드(SHiFT 웹)·니케(인게임) 등록 경로를 모아 비교하는 새 각도. (검색량 데이터 없음, 경쟁글 91292건으로 경쟁 큼 — 일반 키워드라 당연함)",
-    "outline": "1) 공식 홈페이지형 — 로스트아크·검은사막(웹 경로) 2) 인게임 메뉴형 — 검은사막(F11)·니케 3) 별도 계정 사이트형 — 보더랜드 SHiFT, 가장 손이 많이 감 4) 결론 — 평소 하는 게임 기준으로 등록 경로부터 북마크해두기 5) 한 줄 정리 — 매번 헷갈리면 ECM 게임별 페이지에서 등록법 링크로 바로 이동",
-    "score": 4.5,
-    "game_name": null,
-    "catalog_status": null,
+    "reason": "12월 31일부터 신규 캐릭터 팩 '패트롤 기어 라피나'와 '아머드 솔 레클리스'가 등장하고, 3.5주년 겨울 이벤트 팩 'Operation Christmas'가 함께 진행된다. 같은 날 시즌 이벤트(유스티아·발제 등)도 3차로 열린다. 근거: 게임메카 기사(네오위즈 관련 보도)·공식 발표를 인용한 복수 매체 보도. (네이버 검색량지수 데이터없음, 추세 데이터없음, 경쟁글 33759건)",
+    "outline": "1) 적용 날짜·패치 핵심 2) 신규 콘텐츠·캐릭터 상세 3) 코드/쿠폰 안내는 공식 확인된 것만 4) ECM 쿠폰 페이지 링크(있으면)",
+    "score": 5.1,
+    "game_name": "브라운더스트2",
+    "catalog_status": "있음_쿠폰없음",
     "evidence_date": "2026-12-30",
-    "evidence_url": null,
-    "fact_check": "확인 (여러 공식 지원 페이지를 비교 정리, 개별 근거는 위 1~7번 topic과 동일 소스)",
-    "blog_post_count": 91292,
+    "evidence_url": "https://www.gamemeca.com/view.php?gid=1784389",
+    "fact_check": "확인",
+    "blog_post_count": 33759,
     "search_volume_latest": null,
     "search_volume_trend": null,
-    "monthly_search_total": null,
-    "est_click_total": 0
+    "monthly_search_total": 15470,
+    "est_click_total": 45
+   },
+   {
+    "rank": 3,
+    "title": "젠레스 존 제로 1/1 업데이트 총정리! 붕괴 스타레일 콜라보 카프카·로빈 등장 핵심",
+    "keywords": [
+     "젠레스 존 제로 카프카",
+     "젠존제 로빈 콜라보",
+     "젠레스 존제로 붕괴스타레일"
+    ],
+    "reason": "1월 1일 낮 12시(서버시간) '붕괴: 스타레일' 콜라보 캐릭터 카프카(한정 시그널 서치)와 로빈(무료 S랭크 로그인 보상)이 함께 합류한다. 로그인 이벤트로 7일간 폴리크롬 1,600개도 지급된다. 근거: 인벤글로벌 '신년 배너 12개 게임 일정' 기사(호요랩 공식 공지 인용)·dotesports 등 복수 매체. (네이버 검색량지수 87.87, 추세 보합, 경쟁글 18545건)",
+    "outline": "1) 적용 날짜·패치 핵심 2) 신규 콘텐츠·캐릭터 상세 3) 코드/쿠폰 안내는 공식 확인된 것만 4) ECM 쿠폰 페이지 링크(있으면)",
+    "score": 1.4,
+    "game_name": "젠레스 존 제로",
+    "catalog_status": "있음_쿠폰없음",
+    "evidence_date": "2026-12-30",
+    "evidence_url": "https://www.invenglobal.com/articles/30517/nikke-and-zenless-zone-zero-lead-the-new-years-banner-schedule",
+    "fact_check": "확인",
+    "blog_post_count": 18545,
+    "search_volume_latest": 87.87,
+    "search_volume_trend": "보합",
+    "monthly_search_total": 9110,
+    "est_click_total": 10
+   },
+   {
+    "rank": 4,
+    "title": "트릭컬 리바이브 12/31 업데이트 총정리! 사도 스킬 15레벨 확장 핵심 3가지 (클론 팩토리 교체 포함)",
+    "keywords": [
+     "트릭컬 리바이브 12월31일 업데이트",
+     "트릭컬 사도 스킬레벨 확장",
+     "트릭컬 클론팩토리"
+    ],
+    "reason": "12월 31일(목) 업데이트로 사도의 스킬 최대 레벨이 13→15로 확장되고 슈가 프리 던전도 12→15단계로 늘어난다. 같은 날 10:59에 클론 팩토리 보상 사도 증명서 목록이 바뀌고, 예술의 쩐당 '에피카의 인형극장' 이벤트도 종료된다(보상 수령은 1/4까지). 근거: 루리웹에 올라온 트릭컬 공식 12월 개발자 노트 및 12/24 업데이트 예정 내역 공지(운영진 발표 인용). (네이버 검색량지수 57.95, 추세 하락, 경쟁글 8042건)",
+    "outline": "1) 적용 날짜·패치 핵심 2) 신규 콘텐츠·캐릭터 상세 3) 코드/쿠폰 안내는 공식 확인된 것만 4) ECM 쿠폰 페이지 링크(있으면)",
+    "score": 4.8,
+    "game_name": "트릭컬 리바이브",
+    "catalog_status": "있음_쿠폰있음",
+    "evidence_date": "2026-12-30",
+    "evidence_url": "https://m.ruliweb.com/mobile/board/320108/read/2298879",
+    "fact_check": "확인",
+    "blog_post_count": 8042,
+    "search_volume_latest": 57.95,
+    "search_volume_trend": "하락",
+    "monthly_search_total": 8420,
+    "est_click_total": 45
+   },
+   {
+    "rank": 5,
+    "title": "라스트오리진 12/30 정기점검 총정리! 챕터2 사이드 스토리·총력전 핵심 (점검 보상 포함)",
+    "keywords": [
+     "라스트오리진 12월30일 점검",
+     "라스트오리진 총력전",
+     "라스트오리진 챕터2 사이드스토리"
+    ],
+    "reason": "12월 30일 11:00~16:00 정기점검으로 시나리오 챕터2 사이드 스토리와 총력전(12/30 점검 후~1/14 점검 전)이 열리고 '꿈꾸는 인어의 섬'이 상시 콘텐츠로 추가됐다. 점검 보상으로 전 자원 5,000개가 지급되며 수령 기한은 12/31까지다. 근거: 루리웹에 올라온 공식 패치노트·정기점검 공지(2026.12.30). (네이버 검색량지수 91.12, 추세 보합, 경쟁글 30193건) (카탈로그 없음 — 추가 필요)",
+    "outline": "1) 적용 날짜·패치 핵심 2) 신규 콘텐츠·캐릭터 상세 3) 코드/쿠폰 안내는 공식 확인된 것만 4) ECM 쿠폰 페이지 링크(있으면)",
+    "score": 0.7,
+    "game_name": "라스트오리진",
+    "catalog_status": "없음",
+    "evidence_date": "2026-12-30",
+    "evidence_url": "https://m.ruliweb.com/mobile/board/320108/read/2299096",
+    "fact_check": "확인",
+    "blog_post_count": 30193,
+    "search_volume_latest": 91.12,
+    "search_volume_trend": "보합",
+    "monthly_search_total": 2340,
+    "est_click_total": 11
+   },
+   {
+    "rank": 6,
+    "title": "일곱 개의 대죄: 오리진 12/30 업데이트 총정리! 어설트 멜리오다스 등장 핵심 3가지 (액트19·케인즈 마을 포함)",
+    "keywords": [
+     "일곱개의대죄 오리진 12월30일 업데이트",
+     "어설트 멜리오다스",
+     "칠대죄 오리진 케인즈 마을"
+    ],
+    "reason": "넷마블이 12월 30일(수) 대규모 업데이트로 신규 영웅 '어설트 모드 멜리오다스', 메인스토리 액트19 '뜻밖의 만남', 신규 지역 '케인즈 마을', 랭킹보스 '마수 하우렉스', 성장 콘텐츠 '몽환의 틈'을 추가했다. 근거: 게임메카·인벤글로벌 기사(넷마블 공식 발표 인용), 오늘(12/31) 기준 어제 적용. (네이버 검색량지수 80.21, 추세 하락, 경쟁글 3600건) (카탈로그 없음 — 추가 필요)",
+    "outline": "1) 적용 날짜·패치 핵심 2) 신규 콘텐츠·캐릭터 상세 3) 코드/쿠폰 안내는 공식 확인된 것만 4) ECM 쿠폰 페이지 링크(있으면)",
+    "score": 0,
+    "game_name": "일곱 개의 대죄: 오리진",
+    "catalog_status": "없음",
+    "evidence_date": "2026-12-30",
+    "evidence_url": "https://www.gamemeca.com/view.php?gid=1786284",
+    "fact_check": "확인",
+    "blog_post_count": 3600,
+    "search_volume_latest": 80.21,
+    "search_volume_trend": "하락",
+    "monthly_search_total": 1110,
+    "est_click_total": 1
    }
   ]
  },
