@@ -1105,6 +1105,7 @@
   },
   "pokemon-go:POKEMONGOxCROCSxELECTRIFYING": {
     "reward": "크록스 콜라보 아바타 아이템 (피카츄 클래식 클로그)",
+    "expireDate": "2027-12-31",
     "src": [
       "https://pokemongo.com/news/pokemon-crocs-2026",
       "https://www.pockettactics.com/pokemon/crocs"
