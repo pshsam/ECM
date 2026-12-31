@@ -328,16 +328,16 @@
    "in_kr": false,
    "note": "kittgaming/Kittgaming, fudd10_v2/Fudd10_v2 는 오늘도 출처끼리 대소문자가 갈려(pockettactics 소문자 vs pcgamesn 대문자) 넣지 않음(확인 필요로 둠). LIGHTNINGABUSE 는 두 출처 모두 다시 '활성'으로 썼지만 이미 만료 확정(12/06)이라 되돌리지 않음.",
    "last_checked": "2026-12-27",
-   "playing": 906747,
-   "visits": 66675784300,
+   "playing": 804483,
+   "visits": 66727544756,
    "roblox_updated": "2026-12-28",
    "score_parts": {
-    "수요": 39.4,
+    "수요": 38.7,
     "코드": 25.0,
     "경쟁 여유": 0
    },
    "score": 64,
-   "evidence": "Roblox 동시 접속 906,747명 · 살아 있는 코드 17개 · 미국 큰 코드 사이트 7곳이 다룸",
+   "evidence": "Roblox 동시 접속 804,483명 · 살아 있는 코드 17개 · 미국 큰 코드 사이트 7곳이 다룸",
    "code_source": "https://www.roblox.com/games/2753915549",
    "place_id": 2753915549,
    "redeem_sources": [
@@ -545,16 +545,16 @@
    "in_kr": false,
    "note": "재확인(12/30): 기존 활성 13개 beebom(12/1)+pockettactics(12/21) 공통 재확인. SERPENT는 beebom=만료/pockettactics=사용가능으로 여전히 엇갈려 보류. SNOWMANSPINS는 pockettactics에만 있어 보류.",
    "last_checked": "2026-12-30",
-   "playing": 16301,
-   "visits": 6620603729,
-   "roblox_updated": "2026-12-25",
+   "playing": 16333,
+   "visits": 6622636469,
+   "roblox_updated": "2026-12-30",
    "score_parts": {
     "수요": 16.2,
     "코드": 25.0,
     "경쟁 여유": 5
    },
    "score": 46,
-   "evidence": "Roblox 동시 접속 16,301명 · 살아 있는 코드 13개 · 미국 큰 코드 사이트 5곳이 다룸",
+   "evidence": "Roblox 동시 접속 16,333명 · 살아 있는 코드 13개 · 미국 큰 코드 사이트 5곳이 다룸",
    "code_source": "https://www.roblox.com/games/13772394625",
    "place_id": 13772394625
   },
@@ -863,8 +863,8 @@
    "in_kr": true,
    "note": "동시 접속 569명(2026-12-15 기준)으로 여전히 낮음. 14일 안 신뢰 가능한 코드 확인 안 됨. launch_exclude 유지",
    "last_checked": "2026-12-24",
-   "playing": 415,
-   "visits": 2113598894,
+   "playing": 367,
+   "visits": 2113615911,
    "roblox_updated": "2026-12-15",
    "score_parts": {
     "수요": 0,
@@ -872,7 +872,7 @@
     "경쟁 여유": 0
    },
    "score": 0,
-   "evidence": "Roblox 동시 접속 415명 · 살아 있는 코드 0개 · 미국 큰 코드 사이트 7곳이 다룸",
+   "evidence": "Roblox 동시 접속 367명 · 살아 있는 코드 0개 · 미국 큰 코드 사이트 7곳이 다룸",
    "code_source": "https://www.roblox.com/games/16146832113/Vanguards-Embers-of-Justice",
    "place_id": 16146832113,
    "launch_exclude": {
@@ -1060,16 +1060,16 @@
    "in_kr": true,
    "note": "BopMaster/Bopmaster 대소문자 표기가 출처마다 달라 넣지 않음(공식 출처 없음)",
    "last_checked": "2026-12-24",
-   "playing": 212673,
-   "visits": 4892023902,
-   "roblox_updated": "2026-12-28",
+   "playing": 208973,
+   "visits": 4898372180,
+   "roblox_updated": "2026-12-31",
    "score_parts": {
-    "수요": 31.0,
+    "수요": 30.9,
     "코드": 22.5,
     "경쟁 여유": 0
    },
-   "score": 54,
-   "evidence": "Roblox 동시 접속 212,673명 · 살아 있는 코드 9개 · 미국 큰 코드 사이트 6곳이 다룸",
+   "score": 53,
+   "evidence": "Roblox 동시 접속 208,973명 · 살아 있는 코드 9개 · 미국 큰 코드 사이트 6곳이 다룸",
    "code_source": "https://www.roblox.com/games/1537690962/Bee-Swarm-Simulator",
    "place_id": 1537690962
   },
@@ -1293,16 +1293,16 @@
    "in_kr": true,
    "note": "카탈로그의 활성 코드 3개가 두 출처 모두에서 만료로 확인돼 새 코드 3개로 교체",
    "last_checked": "2026-12-24",
-   "playing": 13414,
-   "visits": 5103441332,
+   "playing": 13818,
+   "visits": 5104863906,
    "roblox_updated": "2026-12-26",
    "score_parts": {
-    "수요": 15.0,
+    "수요": 15.2,
     "코드": 22.5,
     "경쟁 여유": 5
    },
-   "score": 42,
-   "evidence": "Roblox 동시 접속 13,414명 · 살아 있는 코드 3개 (14일 안 새 코드 3개) · 미국 큰 코드 사이트 4곳이 다룸",
+   "score": 43,
+   "evidence": "Roblox 동시 접속 13,818명 · 살아 있는 코드 3개 (14일 안 새 코드 3개) · 미국 큰 코드 사이트 4곳이 다룸",
    "code_source": "https://www.roblox.com/games/18668065416/Blue-Lock-Rivals"
   },
   "roblox-fisch": {
@@ -1496,16 +1496,16 @@
    "in_kr": false,
    "note": "scarlet 는 출처끼리 상태가 갈려(beebom 활성 vs pockettactics 만료) 넣지 않음(확인 필요로 둠).",
    "last_checked": "2026-12-27",
-   "playing": 175833,
-   "visits": 5451820644,
-   "roblox_updated": "2026-12-26",
+   "playing": 163980,
+   "visits": 5460669424,
+   "roblox_updated": "2026-12-31",
    "score_parts": {
-    "수요": 29.9,
+    "수요": 29.5,
     "코드": 22.5,
     "경쟁 여유": 0
    },
    "score": 52,
-   "evidence": "Roblox 동시 접속 175,833명 · 살아 있는 코드 3개 (14일 안 새 코드 2개) · 미국 큰 코드 사이트 6곳이 다룸"
+   "evidence": "Roblox 동시 접속 163,980명 · 살아 있는 코드 3개 (14일 안 새 코드 2개) · 미국 큰 코드 사이트 6곳이 다룸"
   },
   "kingshot": {
    "name": "Kingshot",
@@ -1969,16 +1969,16 @@
    "in_kr": false,
    "note": "재확인(12/29): 접근 가능한 pockettactics(12/11)·beebom(12/1) 모두 14일 밖. pcgamesn 404, progameguides 자체 WAF(403)로 열람 불가. 신선한 교차 확인을 못 구해 기존 2개 코드 모두 '확인 필요'로 넘어감 (만료 근거도 없어 그대로 둠). 신규 코드 없음.",
    "last_checked": "2026-12-29",
-   "playing": 92161,
-   "visits": 8345872221,
+   "playing": 93873,
+   "visits": 8354848932,
    "roblox_updated": "2026-12-28",
    "score_parts": {
-    "수요": 26.2,
+    "수요": 26.3,
     "코드": 0.0,
     "경쟁 여유": 5
    },
    "score": 31,
-   "evidence": "Roblox 동시 접속 92,161명 · 살아 있는 코드 0개 · 미국 큰 코드 사이트 4곳이 다룸",
+   "evidence": "Roblox 동시 접속 93,873명 · 살아 있는 코드 0개 · 미국 큰 코드 사이트 4곳이 다룸",
    "code_source": "https://www.roblox.com/games/9391468976",
    "place_id": 9391468976,
    "launch_exclude": {
@@ -2343,16 +2343,16 @@
    "in_kr": false,
    "note": "재확인(12/29): pockettactics(12/17, 신선)가 '이전 코드 전부 만료, 현재 활성 코드 없음'이라 재확인, 12/18 윈터 이벤트로 신규 코드 가능성 언급했으나 아직 없음. pcgamesn(11/23, 14일 밖)은 UPDATE1REFORGE 등 12개를 여전히 활성으로 적어 상충 - 더 신선하고 열람 가능한 pockettactics를 따름(기존 결정과 동일). 활성 코드 0개 유지.",
    "last_checked": "2026-12-29",
-   "playing": 3275,
-   "visits": 174559485,
-   "roblox_updated": "2026-12-29",
+   "playing": 2880,
+   "visits": 174722061,
+   "roblox_updated": "2026-12-31",
    "score_parts": {
-    "수요": 6.9,
+    "수요": 6.1,
     "코드": 0.0,
     "경쟁 여유": 5
    },
-   "score": 12,
-   "evidence": "Roblox 동시 접속 3,275명 · 살아 있는 코드 0개 · 미국 큰 코드 사이트 4곳이 다룸",
+   "score": 11,
+   "evidence": "Roblox 동시 접속 2,880명 · 살아 있는 코드 0개 · 미국 큰 코드 사이트 4곳이 다룸",
    "code_source": "https://www.roblox.com/games/16205713724"
   },
   "roblox-sols-rng": {
@@ -2529,16 +2529,16 @@
    "in_kr": false,
    "note": "재확인(12/29): pocketgamer(12/27)와 beebom(12/26) 둘 다 신선, 기존 7개 코드 표기·보상 일치로 재확인. 신규 WinterUPD도 두 곳 표기·보상(20 Potion Chests, 5 Rare Potion Chests) 일치로 추가. 신규 XMAS2026은 코드 표기는 일치하나 보상이 beebom '20 Potion Chests, 5 Rare Potion Chests' vs pocketgamer '2,000 Snowflakes'로 상충해 보류. UPD20261017은 두 곳 모두 만료 목록에 있어 만료 처리(기존 카탈로그엔 이미 만료 상태).",
    "last_checked": "2026-12-29",
-   "playing": 35725,
-   "visits": 2395123146,
-   "roblox_updated": "2026-12-28",
+   "playing": 34076,
+   "visits": 2396905496,
+   "roblox_updated": "2026-12-30",
    "score_parts": {
-    "수요": 20.7,
+    "수요": 20.4,
     "코드": 35.0,
     "경쟁 여유": 12
    },
-   "score": 68,
-   "evidence": "Roblox 동시 접속 35,725명 · 살아 있는 코드 8개 (14일 안 새 코드 1개) · 미국 큰 코드 사이트 3곳이 다룸",
+   "score": 67,
+   "evidence": "Roblox 동시 접속 34,076명 · 살아 있는 코드 8개 (14일 안 새 코드 1개) · 미국 큰 코드 사이트 3곳이 다룸",
    "place_id": 15532962292
   },
   "roblox-tower-defense-simulator": {
@@ -2584,8 +2584,8 @@
    "in_kr": false,
    "note": "재확인(12/29): 접근 가능한 pockettactics(8/21)·pcgamesn(404)·gamesradar(404)·progameguides(403, 자체 WAF)·sportskeeda(403) 모두 열람 불가하거나 14일 밖. pocketgamer.com은 완전히 다른(훨씬 긴) 코드 이력을 보여주고 2MILLION·1MILCOMMUNITY는 아예 언급이 없어 비교 불가, 날짜도 12/5로 14일 밖. 2개 코드 모두 '확인 필요' 유지, 신규 없음.",
    "last_checked": "2026-12-29",
-   "playing": 19792,
-   "visits": 5165387407,
+   "playing": 19684,
+   "visits": 5167871951,
    "roblox_updated": "2026-12-25",
    "score_parts": {
     "수요": 17.3,
@@ -2593,7 +2593,7 @@
     "경쟁 여유": 12
    },
    "score": 29,
-   "evidence": "Roblox 동시 접속 19,792명 · 살아 있는 코드 0개 · 미국 큰 코드 사이트 2곳이 다룸"
+   "evidence": "Roblox 동시 접속 19,684명 · 살아 있는 코드 0개 · 미국 큰 코드 사이트 2곳이 다룸"
   },
   "roblox-99-nights-in-the-forest": {
    "name": "99 Nights in the Forest",
@@ -2704,16 +2704,16 @@
    "in_kr": false,
    "note": "",
    "last_checked": "2026-12-27",
-   "playing": 193278,
-   "visits": 31240037750,
+   "playing": 191112,
+   "visits": 31257893661,
    "roblox_updated": "2026-12-25",
    "score_parts": {
-    "수요": 30.5,
+    "수요": 30.4,
     "코드": 7.5,
     "경쟁 여유": 0
    },
    "score": 38,
-   "evidence": "Roblox 동시 접속 193,278명 · 살아 있는 코드 3개 · 미국 큰 코드 사이트 7곳이 다룸"
+   "evidence": "Roblox 동시 접속 191,112명 · 살아 있는 코드 3개 · 미국 큰 코드 사이트 7곳이 다룸"
   },
   "roblox-fish-it": {
    "name": "Fish It!",
@@ -2834,16 +2834,16 @@
    "in_kr": false,
    "note": "pockettactics(12/22)만 YEEHAW·1M_GOAL·500K_GOAL_FXCB·EASTER2026·DIVING 를 다시 '활성'으로 썼지만 beebom 은 같은 코드를 만료로 쓰고 카탈로그도 이미 만료 확정(10/20)이라 되돌리지 않음.",
    "last_checked": "2026-12-27",
-   "playing": 97720,
-   "visits": 4895601610,
+   "playing": 96159,
+   "visits": 4897201995,
    "roblox_updated": "2026-12-29",
    "score_parts": {
-    "수요": 26.5,
+    "수요": 26.4,
     "코드": 7.5,
     "경쟁 여유": 0
    },
    "score": 34,
-   "evidence": "Roblox 동시 접속 97,720명 · 살아 있는 코드 3개 · 미국 큰 코드 사이트 6곳이 다룸"
+   "evidence": "Roblox 동시 접속 96,159명 · 살아 있는 코드 3개 · 미국 큰 코드 사이트 6곳이 다룸"
   },
   "roblox-dandys-world": {
    "name": "Dandy's World",
@@ -2900,16 +2900,16 @@
    "in_kr": true,
    "note": "새 코드 AD2026 추가 확인(beebom·pockettactics 둘 다 active). launch_exclude 유지",
    "last_checked": "2026-12-24",
-   "playing": 108434,
-   "visits": 8447921310,
+   "playing": 106148,
+   "visits": 8458523108,
    "roblox_updated": "2026-12-28",
    "score_parts": {
-    "수요": 27.1,
+    "수요": 27.0,
     "코드": 20.0,
     "경쟁 여유": 5
    },
    "score": 52,
-   "evidence": "Roblox 동시 접속 108,434명 · 살아 있는 코드 2개 (14일 안 새 코드 1개) · 미국 큰 코드 사이트 5곳이 다룸",
+   "evidence": "Roblox 동시 접속 106,148명 · 살아 있는 코드 2개 (14일 안 새 코드 1개) · 미국 큰 코드 사이트 5곳이 다룸",
    "launch_exclude": {
     "decided": "2026-10-10",
     "reason": "사용자 결정: 10/10 기준 쓸 수 있는 코드 1개뿐(얇은 페이지 우려) — 첫 공개 목록에서 뺌"
@@ -2988,16 +2988,16 @@
    "in_kr": false,
    "note": "이건 적립형 코드가 아니라 Robux 로 사는 Kill Sound 기능의 숫자 사운드 ID로 보인다(여러 출처가 '프로모 코드 아님'이라고 명시). 14일 안 재확인 출처 없음. 코드 제도로 볼지 사용자 판단 필요. launch_exclude 유지",
    "last_checked": "2026-12-24",
-   "playing": 96360,
-   "visits": 19983545837,
+   "playing": 96161,
+   "visits": 19994691571,
    "roblox_updated": "2026-12-30",
    "score_parts": {
-    "수요": 26.5,
+    "수요": 26.4,
     "코드": 0.0,
     "경쟁 여유": 12
    },
    "score": 38,
-   "evidence": "Roblox 동시 접속 96,360명 · 살아 있는 코드 0개 · 미국 큰 코드 사이트 3곳이 다룸",
+   "evidence": "Roblox 동시 접속 96,161명 · 살아 있는 코드 0개 · 미국 큰 코드 사이트 3곳이 다룸",
    "launch_exclude": {
     "decided": "2026-10-10",
     "reason": "사용자 결정: 10/10 기준 쓸 수 있는 코드 0개 — 첫 공개 목록에서 뺌"
@@ -3692,8 +3692,8 @@
    "in_kr": false,
    "note": "LEAFTOWER(출처 엇갈림)·JpCoooooode·sorry4delay(출처 1곳)는 안 넣음",
    "last_checked": "2026-12-24",
-   "playing": 720,
-   "visits": 188342991,
+   "playing": 642,
+   "visits": 188387608,
    "roblox_updated": "2026-12-21",
    "score_parts": {
     "수요": 0,
@@ -3701,7 +3701,7 @@
     "경쟁 여유": 5
    },
    "score": 30,
-   "evidence": "Roblox 동시 접속 720명 · 살아 있는 코드 23개 · 미국 큰 코드 사이트 5곳이 다룸"
+   "evidence": "Roblox 동시 접속 642명 · 살아 있는 코드 23개 · 미국 큰 코드 사이트 5곳이 다룸"
   },
   "honkai-star-rail": {
    "name": "Honkai: Star Rail",
@@ -4238,32 +4238,34 @@
    "code_source": "https://www.roblox.com/games/109983668079237/Steal-a-Brainrot",
    "us_coverage": [
     "pocketgamer.com",
-    "progameguides.com",
-    "games.gg",
-    "techwiser.com",
-    "allthings.how",
-    "insider-gaming.com",
     "destructoid.com",
-    "supercheats.com",
-    "dexerto.com",
-    "beebom.com",
-    "bluestacks.com",
     "gamesradar.com",
-    "joytify.com"
+    "dexerto.com",
+    "twinfinite.net",
+    "beebom.com",
+    "fossbytes.com",
+    "games.gg",
+    "bluestacks.com",
+    "insider-gaming.com",
+    "allthings.how",
+    "techwiser.com",
+    "rosenberryrooms.com",
+    "supercheats.com",
+    "propelrc.com"
    ],
    "in_kr": false,
-   "note": "pocketgamer.com(12/19, 14일 이내)가 '모든 코드 만료'로 명시, BESTBRAINROTEVER 포함 22개를 만료로 적어 반영. beebom(10/4)·bluestacks(12/1)는 14일 밖이라 불인정(bluestacks는 '코드 입력 기능 자체가 없다'고도 적음). 활성 코드 0개.",
-   "last_checked": "2026-12-22",
-   "playing": 101946,
-   "visits": 75101347633,
+   "note": "pocketgamer.com(2026-12-27 체크, 'All the codes have expired')과 pcgamesn 계열 다수 출처가 '현재 활성 코드 없음'으로 일치. 프랑스어 사이트(next-stage.fr)의 BLINGBLINGBLING은 접근 불가 도메인이자 단일 출처라 제외. 0개 활성 코드 상태 유지.",
+   "last_checked": "2026-12-31",
+   "playing": 126756,
+   "visits": 75117767347,
    "roblox_updated": "2026-12-28",
    "score_parts": {
-    "수요": 26.8,
+    "수요": 28.0,
     "코드": 0.0,
     "경쟁 여유": 5
    },
-   "score": 32,
-   "evidence": "Roblox 동시 접속 101,946명 · 살아 있는 코드 0개 · 미국 큰 코드 사이트 5곳이 다룸",
+   "score": 33,
+   "evidence": "Roblox 동시 접속 126,756명 · 살아 있는 코드 0개 · 미국 큰 코드 사이트 4곳이 다룸",
    "launch_exclude": {
     "decided": "2026-10-10",
     "reason": "사용자 결정: 10/10 기준 쓸 수 있는 코드 1개뿐(얇은 페이지 우려) — 첫 공개 목록에서 뺌"
@@ -4678,16 +4680,16 @@
    "in_kr": false,
    "note": "재확인(12/30): BONUS·BOOST·roblox_rtc·COMMUNITY29 beebom(12/12)+pockettactics(12/21) 공통 재확인. FREE209(beebom)/FREE210(pockettactics)는 번호가 달라 같은 코드가 아니라고 보고 둘 다 제외(한 곳씩만 확인됨).",
    "last_checked": "2026-12-30",
-   "playing": 161899,
-   "visits": 20164606814,
+   "playing": 165669,
+   "visits": 20187242218,
    "roblox_updated": "2026-12-27",
    "score_parts": {
-    "수요": 29.5,
+    "수요": 29.6,
     "코드": 25.0,
     "경쟁 여유": 12
    },
-   "score": 66,
-   "evidence": "Roblox 동시 접속 161,899명 · 살아 있는 코드 4개 (14일 안 새 코드 1개) · 미국 큰 코드 사이트 2곳이 다룸"
+   "score": 67,
+   "evidence": "Roblox 동시 접속 165,669명 · 살아 있는 코드 4개 (14일 안 새 코드 1개) · 미국 큰 코드 사이트 2곳이 다룸"
   },
   "roblox-shindo-life": {
    "name": "Shindo Life",
@@ -5126,16 +5128,16 @@
    "in_kr": false,
    "note": "재확인(12/30): 기존 활성 37개 beebom(12/1)+pockettactics(12/16) 공통 재확인. ThankYouForPatience250Patch!는 pockettactics에만 있어(beebom은 249Patch!만 표기) 계속 확인 필요로 둠. 12/23 이후 새 코드는 양쪽 다 없음.",
    "last_checked": "2026-12-30",
-   "playing": 1666,
-   "visits": 2744049791,
+   "playing": 1572,
+   "visits": 2744151167,
    "roblox_updated": "2026-11-29",
    "score_parts": {
-    "수요": 3.0,
+    "수요": 2.6,
     "코드": 40.0,
     "경쟁 여유": 5
    },
    "score": 48,
-   "evidence": "Roblox 동시 접속 1,666명 · 살아 있는 코드 37개 (14일 안 새 코드 24개) · 미국 큰 코드 사이트 4곳이 다룸"
+   "evidence": "Roblox 동시 접속 1,572명 · 살아 있는 코드 37개 (14일 안 새 코드 24개) · 미국 큰 코드 사이트 4곳이 다룸"
   },
   "roblox-king-legacy": {
    "name": "King Legacy",
@@ -5338,15 +5340,15 @@
    "note": "재확인(12/29): pockettactics(12/11)·beebom(12/1)·pcgamesn(12/11)·bluestacks(2025/11, 너무 오래됨) 모두 14일 밖. pockettactics는 SKGames·DragonColorRefund·WELCOMETOKINGLEGACY 등 9개를 활성으로, beebom은 같은 9개를 만료로 적어 상충 지속(추가 안 함). RainbowDragon은 pockettactics 자체 페이지 안에서도 활성·만료 둘 다 나와 신뢰 불가. 기존 7개 활성 코드 포함 전부 '확인 필요'로 넘어감.",
    "last_checked": "2026-12-29",
    "score_parts": {
-    "수요": 12.1,
+    "수요": 12.7,
     "코드": 0.0,
     "경쟁 여유": 5
    },
-   "score": 17,
-   "evidence": "Roblox 동시 접속 8,112명 · 살아 있는 코드 0개 · 미국 큰 코드 사이트 4곳이 다룸",
-   "playing": 8112,
-   "visits": 4161950310,
-   "roblox_updated": "2026-11-24"
+   "score": 18,
+   "evidence": "Roblox 동시 접속 8,889명 · 살아 있는 코드 0개 · 미국 큰 코드 사이트 4곳이 다룸",
+   "playing": 8889,
+   "visits": 4162494510,
+   "roblox_updated": "2026-12-30"
   },
   "roblox-anime-zero": {
    "name": "Anime Zero",
@@ -5864,8 +5866,8 @@
    "in_kr": false,
    "note": "재확인(12/30): 기존 활성 37개 + 신규 HAPPYHOLIDAYS·WELCOMEBACK beebom(12/24)+pockettactics(12/23) 공통 확인. BIGTYPO·HYPE·FIRSTUPDATE·UPDATE1·UPDATE2·UPDATETHREE는 이번에도 pockettactics 한 곳만 있어 확인 필요로 둠(beebom에는 없음).",
    "last_checked": "2026-12-30",
-   "playing": 194,
-   "visits": 62590851,
+   "playing": 188,
+   "visits": 62617111,
    "roblox_updated": "2026-12-25",
    "score_parts": {
     "수요": 0,
@@ -5873,7 +5875,7 @@
     "경쟁 여유": 5
    },
    "score": 45,
-   "evidence": "Roblox 동시 접속 194명 · 살아 있는 코드 38개 (14일 안 새 코드 2개) · 미국 큰 코드 사이트 4곳이 다룸"
+   "evidence": "Roblox 동시 접속 188명 · 살아 있는 코드 38개 (14일 안 새 코드 2개) · 미국 큰 코드 사이트 4곳이 다룸"
   },
   "roblox-grow-a-garden": {
    "name": "Grow a Garden",
@@ -5916,16 +5918,16 @@
    "in_kr": true,
    "note": "RDCAward, BEANORLEAVE10가 여러 사이트에 계속 나타나지만 가장 최근 업데이트일이 2026-12-01(beebom)이어서 14일 기준(2026-12-11 이후)을 충족하는 2개 출처를 찾지 못해 여전히 활성 코드 0개로 유지함.",
    "last_checked": "2026-12-25",
-   "playing": 54571,
-   "visits": 36090258209,
+   "playing": 62791,
+   "visits": 36092078290,
    "roblox_updated": "2026-12-30",
    "score_parts": {
-    "수요": 23.2,
+    "수요": 24.0,
     "코드": 0.0,
     "경쟁 여유": 5
    },
-   "score": 28,
-   "evidence": "Roblox 동시 접속 54,571명 · 살아 있는 코드 0개 · 미국 큰 코드 사이트 4곳이 다룸"
+   "score": 29,
+   "evidence": "Roblox 동시 접속 62,791명 · 살아 있는 코드 0개 · 미국 큰 코드 사이트 4곳이 다룸"
   },
   "roblox-basketball-zero": {
    "name": "Basketball Zero",
@@ -6031,8 +6033,8 @@
    "in_kr": true,
    "note": "pocketgamer.com(12/19 업데이트)이 기존 활성 코드 LUH·15LUH를 만료로 표시하고 신규 코드 WINTERFEST/15WINTERFEST를 제시했으나 2번째 독립 출처(14일 이내)를 찾지 못해 미등록. 활성 코드 0개로 변경.",
    "last_checked": "2026-12-25",
-   "playing": 4707,
-   "visits": 1193931057,
+   "playing": 4697,
+   "visits": 1194386200,
    "roblox_updated": "2026-12-29",
    "score_parts": {
     "수요": 9.0,
@@ -6040,7 +6042,7 @@
     "경쟁 여유": 12
    },
    "score": 21,
-   "evidence": "Roblox 동시 접속 4,707명 · 살아 있는 코드 0개 · 미국 큰 코드 사이트 2곳이 다룸"
+   "evidence": "Roblox 동시 접속 4,697명 · 살아 있는 코드 0개 · 미국 큰 코드 사이트 2곳이 다룸"
   },
   "roblox-da-hood": {
    "name": "Da Hood",
@@ -6207,16 +6209,16 @@
    "in_kr": true,
    "note": "12/26 재확인: TURKEY!·MACRO!·ETERNAL·HALLOWEEN26 넷 다 pocketgamer(12/19)·pockettactics(12/10) 둘 다 같은 표기·보상으로 활성 — MACRO!·ETERNAL은 지난 회차 출처 불일치로 뺐던 것, HALLOWEEN26도 지난 회차엔 보류였으나 이번엔 두 출처가 일치해 등록. BUILD!는 pocketgamer만 신규로 적어(pockettactics엔 느낌표 없는 BUILD만 만료로 있음) 출처 1곳뿐이라 보류. theclick.gg·game.guide·vgtimes·rosenberryrooms·destructoid.com·gamesradar.com(da-hood 페이지)·beebom.com(da-hood 페이지)은 이번 세션에서 DNS 차단 또는 404라 열람 못함. 첫 공개 제외(launch_exclude) 유지.",
    "last_checked": "2026-12-26",
-   "playing": 4745,
-   "visits": 2980357953,
+   "playing": 4612,
+   "visits": 2980819783,
    "roblox_updated": "2026-12-29",
    "score_parts": {
-    "수요": 9.0,
+    "수요": 8.9,
     "코드": 25.0,
     "경쟁 여유": 12
    },
    "score": 46,
-   "evidence": "Roblox 동시 접속 4,745명 · 살아 있는 코드 4개 (14일 안 새 코드 1개) · 미국 큰 코드 사이트 2곳이 다룸",
+   "evidence": "Roblox 동시 접속 4,612명 · 살아 있는 코드 4개 (14일 안 새 코드 1개) · 미국 큰 코드 사이트 2곳이 다룸",
    "launch_exclude": {
     "decided": "2026-10-10",
     "reason": "사용자 결정: 로블록스 공개 정보에서 제목이 'TITLE UNAVAILABLE'로 나옴(연령 제한 게임으로 보임) — 첫 공개 목록에서 뺌"
@@ -6372,14 +6374,14 @@
    "note": "기존 10개 중 50MVISITS·GUNNY·HALLOWEEN·1MVISITS는 destructoid(12/20)에서 만료로 확인되어 제외, 새 코드 COUNTDOWN 확인. 5MVISITS·MAYHEM·GORILLA·25MVISITS는 14일 내 2개 출처 재확인 못해 확인 필요로 전환됨. XMAS·THANKSGIVING은 여전히 단일 출처뿐이라 미등록.",
    "last_checked": "2026-12-25",
    "score_parts": {
-    "수요": 0.9,
+    "수요": 0.3,
     "코드": 22.5,
     "경쟁 여유": 5
    },
    "score": 28,
-   "evidence": "Roblox 동시 접속 1,171명 · 살아 있는 코드 3개 (14일 안 새 코드 1개) · 미국 큰 코드 사이트 5곳이 다룸",
-   "playing": 1171,
-   "visits": 78256746,
+   "evidence": "Roblox 동시 접속 1,062명 · 살아 있는 코드 3개 (14일 안 새 코드 1개) · 미국 큰 코드 사이트 5곳이 다룸",
+   "playing": 1062,
+   "visits": 78343324,
    "roblox_updated": "2026-12-25"
   },
   "roblox-sniper-arena": {
@@ -6440,15 +6442,15 @@
    "note": "주요 코드 추적 사이트 다수가 네트워크 차단(ENOTFOUND)되거나 403이라, 직접 확인 가능했던 pockettactics 11/24자뿐이고 14일 기준을 벗어나 활성 코드 없음으로 유지. 공식 Roblox 그룹 shout도 비어 있음.",
    "last_checked": "2026-12-25",
    "score_parts": {
-    "수요": 12.6,
+    "수요": 12.4,
     "코드": 0.0,
     "경쟁 여유": 5
    },
-   "score": 18,
-   "evidence": "Roblox 동시 접속 8,768명 · 살아 있는 코드 0개 · 미국 큰 코드 사이트 5곳이 다룸",
-   "playing": 8768,
-   "visits": 409830662,
-   "roblox_updated": "2026-12-30"
+   "score": 17,
+   "evidence": "Roblox 동시 접속 8,576명 · 살아 있는 코드 0개 · 미국 큰 코드 사이트 5곳이 다룸",
+   "playing": 8576,
+   "visits": 410819505,
+   "roblox_updated": "2026-12-31"
   },
   "roblox-evade": {
    "name": "Evade",
@@ -6536,16 +6538,16 @@
    "in_kr": false,
    "note": "pockettactics(12/10 fetch) 확인: 지금 쓸 수 있는 코드 0개.",
    "last_checked": "2026-12-27",
-   "playing": 62389,
-   "visits": 9734599584,
-   "roblox_updated": "2026-12-29",
+   "playing": 63915,
+   "visits": 9742070345,
+   "roblox_updated": "2026-12-30",
    "score_parts": {
-    "수요": 23.9,
+    "수요": 24.1,
     "코드": 0.0,
     "경쟁 여유": 0
    },
    "score": 24,
-   "evidence": "Roblox 동시 접속 62,389명 · 살아 있는 코드 0개 · 미국 큰 코드 사이트 6곳이 다룸"
+   "evidence": "Roblox 동시 접속 63,915명 · 살아 있는 코드 0개 · 미국 큰 코드 사이트 6곳이 다룸"
   },
   "roblox-nfl-universe-football": {
    "name": "NFL Universe Football",
@@ -7074,16 +7076,16 @@
    "in_kr": false,
    "note": "beebom만 본 새 코드(COLDSNAP·SNOWFLAKES·WEEK13)는 2번째 출처 없어 제외.",
    "last_checked": "2026-12-27",
-   "playing": 22692,
-   "visits": 1058456940,
+   "playing": 21364,
+   "visits": 1059403175,
    "roblox_updated": "2026-12-28",
    "score_parts": {
-    "수요": 18.1,
+    "수요": 17.7,
     "코드": 25.0,
     "경쟁 여유": 5
    },
    "score": 48,
-   "evidence": "Roblox 동시 접속 22,692명 · 살아 있는 코드 42개 · 미국 큰 코드 사이트 5곳이 다룸"
+   "evidence": "Roblox 동시 접속 21,364명 · 살아 있는 코드 42개 · 미국 큰 코드 사이트 5곳이 다룸"
   },
   "nba-2k27": {
    "name": "NBA 2K27",
@@ -7134,21 +7136,33 @@
    "redeem": "Open NBA 2K27 and go to MyTEAM. Select Market. Choose Locker Codes. Enter the code exactly as shown. Confirm to claim the reward.",
    "code_source": "https://x.com/NBA2KMyTEAM",
    "us_coverage": [
+    "cheatcc.com",
+    "insider-gaming.com",
+    "getdroidtips.com",
+    "egamersworld.com",
     "gamesradar.com",
     "destructoid.com",
-    "progameguides.com"
+    "clutchpoints.com",
+    "progameguides.com",
+    "fossbytes.com",
+    "bo3.gg",
+    "beebom.com",
+    "stevivor.com",
+    "pockettactics.com",
+    "dexerto.com",
+    "realsport101.com"
    ],
    "in_kr": false,
-   "note": "재확인(12/23): 살아 있는 코드 없음. beebom(12/8)은 MYTEAM-THANKSGIVING을 '마지막으로 확인된 코드'로, pockettactics는 같은 코드를 만료로 적어 엇갈림 — 넣지 않음.",
-   "last_checked": "2026-12-23",
+   "note": "확인된 활성 코드 없음(유지). cheatcc만 2K27-XMAS-SHOWDOWN(12/25)을 단독 보도, 2차 독립 출처나 공식 채널 확인이 없어 미등록.",
+   "last_checked": "2026-12-31",
    "app_rank": {},
    "score_parts": {
     "수요": 0.0,
     "코드": 0.0,
-    "경쟁 여유": 12
+    "경쟁 여유": 0
    },
-   "score": 12,
-   "evidence": "살아 있는 코드 0개 · 미국 큰 코드 사이트 3곳이 다룸"
+   "score": 0,
+   "evidence": "살아 있는 코드 0개 · 미국 큰 코드 사이트 6곳이 다룸"
   },
   "infinity-nikki": {
    "name": "Infinity Nikki",
@@ -7580,16 +7594,16 @@
    "in_kr": false,
    "note": "최신 정보를 가진 사이트 다수가 네트워크 차단되어 직접 열람 불가. 직접 열람 가능했던 pcgamesn(10월)·pocketgamer(6월)는 오래된 데이터라 기존 UPDATE_100·TSH_IS_BACK·CLANS를 재검증하지 못해 활성 코드를 비워둠(확인 필요로 전환됨).",
    "last_checked": "2026-12-25",
-   "playing": 104093,
-   "visits": 4395072113,
-   "roblox_updated": "2026-12-29",
+   "playing": 90743,
+   "visits": 4406063864,
+   "roblox_updated": "2026-12-31",
    "score_parts": {
-    "수요": 26.9,
+    "수요": 26.1,
     "코드": 0.0,
     "경쟁 여유": 5
    },
-   "score": 32,
-   "evidence": "Roblox 동시 접속 104,093명 · 살아 있는 코드 0개 · 미국 큰 코드 사이트 4곳이 다룸"
+   "score": 31,
+   "evidence": "Roblox 동시 접속 90,743명 · 살아 있는 코드 0개 · 미국 큰 코드 사이트 4곳이 다룸"
   },
   "roblox-huss-valley": {
    "name": "Huss Valley",
@@ -7817,16 +7831,16 @@
    "in_kr": false,
    "note": "12/28 재확인: 대소문자 수정 tuesdaysRock -> TUESDAYSROCK (pockettactics+pcgamesn 2곳 대문자 일치, beebom 만 다름). ITSCHRISTMAS/ADVENT 새 코드 추가.",
    "last_checked": "2026-12-28",
-   "playing": 32003,
-   "visits": 453342016,
+   "playing": 29963,
+   "visits": 457906713,
    "roblox_updated": "2026-12-29",
    "score_parts": {
-    "수요": 20.1,
+    "수요": 19.7,
     "코드": 40.0,
     "경쟁 여유": 5
    },
    "score": 65,
-   "evidence": "Roblox 동시 접속 32,003명 · 살아 있는 코드 10개 (14일 안 새 코드 4개) · 미국 큰 코드 사이트 4곳이 다룸"
+   "evidence": "Roblox 동시 접속 29,963명 · 살아 있는 코드 10개 (14일 안 새 코드 4개) · 미국 큰 코드 사이트 4곳이 다룸"
   },
   "afk-journey": {
    "name": "AFK Journey",
@@ -7842,7 +7856,7 @@
      ],
      "first_seen": "2026-10-01",
      "last_verified": "2026-12-23",
-     "status": "active"
+     "status": "unconfirmed"
     },
     {
      "code": "HQC0ZFSC6QYTX",
@@ -7853,28 +7867,47 @@
      ],
      "first_seen": "2026-10-01",
      "last_verified": "2026-12-23",
-     "status": "active"
+     "status": "expired",
+     "expired_on": "2026-12-20",
+     "expired_source": "https://www.pocketgamer.com/afk-journey/codes"
     }
    ],
    "platform": "mobile",
    "app_name": "AFK Journey",
-   "redeem": "Open the in-game menu and tap Settings. Select the Others tab. Choose Promo Code. Enter the code exactly as written and tap the checkmark to claim the reward.",
+   "redeem": "Open the in-game menu. Tap Settings. Select the Others tab. Choose Promo Code. Enter the code exactly as written. Tap the checkmark to claim the reward.",
    "us_coverage": [
-    "progameguides.com",
-    "destructoid.com",
-    "sportskeeda.com"
+    "pocketgamer.com",
+    "bluestacks.com",
+    "pcgamesn.com",
+    "thegamer.com",
+    "rosenberryrooms.com",
+    "game.guide",
+    "giga.de",
+    "propelrc.com",
+    "roonby.com",
+    "vgtimes.com",
+    "frvr.com",
+    "mobi.gg",
+    "fossbytes.com",
+    "memuplay.com",
+    "nerdschalk.com",
+    "gamespot.com",
+    "shacknews.com",
+    "esports.gg",
+    "droidgamers.com",
+    "mrguider.org"
    ],
-   "in_kr": true,
-   "note": "재확인(12/23): 지난번 재확인 못했던 AFKJ2YRS2026·HQC0ZFSC6QYTX 를 이번엔 beebom·pockettactics 둘 다에서 '사용 가능'으로 확인(pockettactics는 E8BESLBQZLZUD 등 나머지 beebom 코드는 전부 만료로 적음). us_coverage 는 검색 1페이지에서 progameguides·destructoid·sportskeeda 확인(이전 0곳은 검색어 차이).",
-   "last_checked": "2026-12-23",
+   "in_kr": false,
+   "note": "pocketgamer.com(2026-12-20 체크, 가장 최신)이 HQC0ZFSC6QYTX를 만료 코드로 표기(대소문자는 'hqC0Zfsc6QYtX'로 카탈로그 표기와 불일치 - [대소문자 불일치] HQC0ZFSC6QYTX / hqC0Zfsc6QYtX (https://www.pocketgamer.com/afk-journey/codes)). AFKJ2YRS2026은 해당 출처에 아예 언급이 없어 만료 근거 불충분, 활성 재확인도 불가하여 양쪽 목록에서 제외. JOURNEY2YRS, AFKJMOONLIGHT, SANTAJOURNEY 등 신규 코드들은 pocketgamer 단일 출처에만 존재하고 창 내 2번째 독립 출처(pcgamesn/thegamer/bluestacks는 모두 창 밖의 과거 페이지)를 찾지 못해 활성 코드 0건으로 처리. 공식 X 계정은 네트워크 접근 불가(402)로 확인 못함.",
+   "last_checked": "2026-12-31",
    "app_rank": {},
    "score_parts": {
     "수요": 0.0,
-    "코드": 5.0,
-    "경쟁 여유": 12
+    "코드": 0.0,
+    "경쟁 여유": 20
    },
-   "score": 17,
-   "evidence": "살아 있는 코드 2개 · 미국 큰 코드 사이트 3곳이 다룸"
+   "score": 20,
+   "evidence": "살아 있는 코드 0개 · 미국 큰 코드 사이트 0곳이 다룸"
   },
   "aniimo": {
    "name": "Aniimo",
@@ -8013,24 +8046,24 @@
     },
     {
      "code": "ANIIMOGIFT",
-     "reward": "10 Glimmer, 20,000 Credits, 10 Growth Flowers, 5 Aniipod Pro Copy",
+     "reward": "10 Glimmer, 20,000 Credits, 10 Growth Flowers, 5 Aniipod Pro",
      "sources": [
-      "https://www.pockettactics.com/aniimo/codes",
-      "https://beebom.com/aniimo-codes/"
+      "https://www.pocketgamer.com/aniimo/codes/",
+      "https://www.pockettactics.com/aniimo/codes"
      ],
      "first_seen": "2026-10-09",
-     "last_verified": "2026-12-23",
+     "last_verified": "2026-12-31",
      "status": "active"
     },
     {
      "code": "Aniimo2026",
-     "reward": "20 Glimmer Copy",
+     "reward": "20 Glimmer",
      "sources": [
-      "https://www.pockettactics.com/aniimo/codes",
-      "https://beebom.com/aniimo-codes/"
+      "https://www.pocketgamer.com/aniimo/codes/",
+      "https://www.pockettactics.com/aniimo/codes"
      ],
      "first_seen": "2026-10-09",
-     "last_verified": "2026-12-23",
+     "last_verified": "2026-12-31",
      "status": "active"
     },
     {
@@ -8071,29 +8104,53 @@
      "status": "expired",
      "expired_on": "2026-11-07",
      "expired_source": "https://www.pockettactics.com/aniimo/codes"
+    },
+    {
+     "code": "aniimoseason2",
+     "reward": "200 Glimmer, 2 Vein Essence, 4 Tumbler",
+     "sources": [
+      "https://www.pocketgamer.com/aniimo/codes/",
+      "https://www.pockettactics.com/aniimo/codes"
+     ],
+     "first_seen": "2026-12-27",
+     "last_verified": "2026-12-31",
+     "status": "active"
     }
    ],
    "platform": "pc",
-   "redeem": "Open the settings menu. Go to the Account tab. Select Gift Code Redemption. Enter the code and confirm. Check your in-game mailbox for the reward. The mailbox unlocks after completing the game's early story missions.",
+   "redeem": "Open the settings menu. Go to the Account tab. Select Gift Code Redemption. Enter the code. Confirm the redemption. Check your in-game mailbox for the reward. The mailbox unlocks after completing the game's early story missions.",
    "us_coverage": [
-    "beebom.com",
-    "progameguides.com",
+    "pocketgamer.com",
     "pockettactics.com",
     "gamesradar.com",
+    "gamsgo.com",
+    "memuplay.com",
+    "screenhype.co.uk",
     "dexerto.com",
-    "pcgamer.com"
+    "pcgamer.com",
+    "mobalytics.gg",
+    "giga.de",
+    "mrguider.org",
+    "insider-gaming.com",
+    "videogameschronicle.com",
+    "powerupgaming.co.uk",
+    "techwiser.com",
+    "allthings.how",
+    "progameguides.com",
+    "primagames.com",
+    "mein-mmo.de"
    ],
    "in_kr": false,
-   "note": "재확인(12/23): ANIIMOGIFT·Aniimo2026 재확인(beebom 12/8·pockettactics 12/18 일치). aniimoseason2 는 pockettactics에만 있어 보류.",
-   "last_checked": "2026-12-23",
+   "note": "신규 코드 aniimoseason2 발견 - pocketgamer.com(2026-12-27)과 pockettactics.com(2026-12-18) 두 독립 출처에서 대소문자 'aniimoseason2'(소문자)로 일치 확인. 기존 ANIIMOGIFT, Aniimo2026도 동일 2개 출처에서 재확인(대소문자 일치). Aniimo2026의 보상 문구는 pockettactics가 'SUSUTA egg + aniipod ultra'로 다르게 적었으나 pocketgamer와 gamesradar(창 밖, 11/5)가 '20 Glimmer'로 일치해 이를 채택.",
+   "last_checked": "2026-12-31",
    "app_rank": {},
    "score_parts": {
     "수요": 0.0,
-    "코드": 5.0,
-    "경쟁 여유": 0
+    "코드": 22.5,
+    "경쟁 여유": 5
    },
-   "score": 5,
-   "evidence": "살아 있는 코드 2개 · 미국 큰 코드 사이트 6곳이 다룸",
+   "score": 28,
+   "evidence": "살아 있는 코드 3개 (14일 안 새 코드 1개) · 미국 큰 코드 사이트 5곳이 다룸",
    "app_name": "Aniimo"
   },
   "rise-of-kingdoms": {
@@ -8271,16 +8328,16 @@
    "in_kr": false,
    "note": "12/26 재확인: 8개 코드 beebom(12/26)·pockettactics(12/18) 대소문자 일치로 유지. 2MILLIONFAVES는 beebom(12/26)은 활성, pockettactics(12/18)는 만료로 엇갈려 이번엔 빼고 확인 필요로 전환(둘 중 더 최신인 beebom이 활성이라고 보지만 단독 출처라 보수적으로 보류). 신규 CHRISTMAS26(beebom만, 12/26)은 출처 1곳뿐이라 보류.",
    "last_checked": "2026-12-26",
-   "playing": 54894,
-   "visits": 2818910258,
-   "roblox_updated": "2026-12-27",
+   "playing": 53336,
+   "visits": 2821639480,
+   "roblox_updated": "2026-12-31",
    "score_parts": {
-    "수요": 23.2,
+    "수요": 23.0,
     "코드": 35.0,
     "경쟁 여유": 12
    },
    "score": 70,
-   "evidence": "Roblox 동시 접속 54,894명 · 살아 있는 코드 8개 (14일 안 새 코드 2개) · 미국 큰 코드 사이트 2곳이 다룸"
+   "evidence": "Roblox 동시 접속 53,336명 · 살아 있는 코드 8개 (14일 안 새 코드 2개) · 미국 큰 코드 사이트 2곳이 다룸"
   },
   "neverness-to-everness": {
    "name": "Neverness to Everness",
@@ -8542,16 +8599,16 @@
    "in_kr": false,
    "note": "네트워크 제한으로 서로 다른 두 사이트를 직접 열어 비교하지 못해 오늘은 코드 갱신 없음(기존 PIRATE/PIRATEDELAY는 unconfirmed로 넘어감)",
    "last_checked": "2026-12-24",
-   "playing": 2244,
-   "visits": 90034637,
+   "playing": 2123,
+   "visits": 90178341,
    "roblox_updated": "2026-12-24",
    "score_parts": {
-    "수요": 4.7,
+    "수요": 4.4,
     "코드": 0.0,
     "경쟁 여유": 12
    },
-   "score": 17,
-   "evidence": "Roblox 동시 접속 2,244명 · 살아 있는 코드 0개 · 미국 큰 코드 사이트 3곳이 다룸"
+   "score": 16,
+   "evidence": "Roblox 동시 접속 2,123명 · 살아 있는 코드 0개 · 미국 큰 코드 사이트 3곳이 다룸"
   },
   "roblox-cat-battles": {
    "name": "Cat Battles",
@@ -8694,16 +8751,16 @@
    "in_kr": false,
    "note": "12/26 재확인: pockettactics·pcgamesn(둘 다 12/7, 같은 날 갱신) 표기가 완전히 일치해 GRAVERESET·REAPERSKIP·20KNAPZ·ZOOMIEZ10K(신규)와 5kWHISKUR·YARNZ2K·1KCHONKY(지난 회차 보류분)를 모두 등록. SPOOKYGRAVE는 두 출처 모두 만료로 적어 만료 처리.",
    "last_checked": "2026-12-26",
-   "playing": 2505,
-   "visits": 144792173,
+   "playing": 2377,
+   "visits": 145201190,
    "roblox_updated": "2026-12-26",
    "score_parts": {
-    "수요": 5.3,
+    "수요": 5.0,
     "코드": 40.0,
     "경쟁 여유": 5
    },
    "score": 50,
-   "evidence": "Roblox 동시 접속 2,505명 · 살아 있는 코드 11개 (14일 안 새 코드 4개) · 미국 큰 코드 사이트 4곳이 다룸"
+   "evidence": "Roblox 동시 접속 2,377명 · 살아 있는 코드 11개 (14일 안 새 코드 4개) · 미국 큰 코드 사이트 4곳이 다룸"
   },
   "pokemon-scarlet-violet": {
    "name": "Pokemon Scarlet and Violet",
@@ -8997,8 +9054,8 @@
    "in_kr": false,
    "note": "12/26 재확인: USA250·RECORD·UWU·2MLIKES·200KMEMBERS는 pockettactics(12/10)·beebom(9/19, 오래됐지만 표기·보상 변화 없음) 둘 다 활성 — UWU·2MLIKES·200KMEMBERS는 지난 회차 보류분을 이번엔 등록. RAMBO·AIRDROP은 pockettactics(12/10)에만 있고 beebom엔 없어(출시 전) 2번째 출처를 못 찾아 보류(다음 회차 확인 필요로 전환됨). gamesradar.com(driving-empire-codes) 페이지는 본문이 너무 길어 못 읽었고 joytify.com은 DNS 차단.",
    "last_checked": "2026-12-26",
-   "playing": 25853,
-   "visits": 3598145493,
+   "playing": 25592,
+   "visits": 3601472279,
    "roblox_updated": "2026-12-23",
    "score_parts": {
     "수요": 18.8,
@@ -9006,7 +9063,7 @@
     "경쟁 여유": 12
    },
    "score": 43,
-   "evidence": "Roblox 동시 접속 25,853명 · 살아 있는 코드 5개 · 미국 큰 코드 사이트 3곳이 다룸",
+   "evidence": "Roblox 동시 접속 25,592명 · 살아 있는 코드 5개 · 미국 큰 코드 사이트 3곳이 다룸",
    "redeem": "Open Driving Empire in Roblox. Click the Settings/gear icon. Enter the code exactly as written in the code box. Press Submit or Redeem to claim the reward. Codes are case-sensitive and single-use per account."
   },
   "roblox-cameraman-tower-defense": {
@@ -9123,16 +9180,16 @@
    "in_kr": false,
    "note": "12/28 재확인: TreeGift 새 코드 추가. LStriderSpeaker/Battlepass/UTCM 은 pocketgamer 12/27 기준 만료.",
    "last_checked": "2026-12-28",
-   "playing": 5455,
-   "visits": 198114811,
-   "roblox_updated": "2026-12-29",
+   "playing": 5112,
+   "visits": 199081520,
+   "roblox_updated": "2026-12-30",
    "score_parts": {
-    "수요": 9.8,
+    "수요": 9.4,
     "코드": 27.5,
     "경쟁 여유": 5
    },
    "score": 42,
-   "evidence": "Roblox 동시 접속 5,455명 · 살아 있는 코드 5개 (14일 안 새 코드 1개) · 미국 큰 코드 사이트 5곳이 다룸"
+   "evidence": "Roblox 동시 접속 5,112명 · 살아 있는 코드 5개 (14일 안 새 코드 1개) · 미국 큰 코드 사이트 5곳이 다룸"
   },
   "roblox-attack-on-titan-revolution": {
    "name": "Attack on Titan Revolution",
@@ -9312,16 +9369,16 @@
    "in_kr": false,
    "note": "12/26 재확인: WZINS·TERRA70K 두 코드 pockettactics(12/21)·pcgamesn(12/7) 둘 다 활성, 대소문자 변화 없음. pockettactics 단독 신규 CHRISTMAS2026·LIKES1M500K는 2번째 출처를 못 찾아 보류(pcgamesn은 이 둘을 아예 언급 안 함). destructoid.com·dexerto.com은 이번 세션에서 DNS 차단(ENOTFOUND)이라 직접 열람은 못했지만 검색 결과 1페이지에는 나와 us_coverage에 반영.",
    "last_checked": "2026-12-26",
-   "playing": 25585,
-   "visits": 1332257070,
+   "playing": 25142,
+   "visits": 1334310359,
    "roblox_updated": "2026-12-20",
    "score_parts": {
-    "수요": 18.8,
+    "수요": 18.7,
     "코드": 5.0,
     "경쟁 여유": 5
    },
    "score": 29,
-   "evidence": "Roblox 동시 접속 25,585명 · 살아 있는 코드 2개 · 미국 큰 코드 사이트 4곳이 다룸"
+   "evidence": "Roblox 동시 접속 25,142명 · 살아 있는 코드 2개 · 미국 큰 코드 사이트 4곳이 다룸"
   },
   "black-desert": {
    "name": "Black Desert Online",
@@ -9801,16 +9858,16 @@
    "in_kr": false,
    "note": "CH00P1E_B4CK_AGA1N/CH00P1E_1S_B4CK, Vanillamace/VANILLAMACE 는 출처끼리 엇갈려(대소문자 또는 active/expired 반대) 넣지 않음",
    "last_checked": "2026-12-24",
-   "playing": 56329,
-   "visits": 11595315993,
-   "roblox_updated": "2026-12-29",
+   "playing": 49552,
+   "visits": 11601043240,
+   "roblox_updated": "2026-12-31",
    "score_parts": {
-    "수요": 23.3,
+    "수요": 22.6,
     "코드": 40.0,
     "경쟁 여유": 0
    },
    "score": 63,
-   "evidence": "Roblox 동시 접속 56,329명 · 살아 있는 코드 25개 (14일 안 새 코드 1개) · 미국 큰 코드 사이트 6곳이 다룸"
+   "evidence": "Roblox 동시 접속 49,552명 · 살아 있는 코드 25개 (14일 안 새 코드 1개) · 미국 큰 코드 사이트 6곳이 다룸"
   },
   "roblox-dungeon-lootr": {
    "name": "Dungeon Lootr",
@@ -9989,8 +10046,8 @@
    "in_kr": false,
    "note": "재확인(12/29): pockettactics(12/23, 신선)와 pcgamesn(11/29)가 기존 14개 코드 전부 표기·보상 일치로 재확인. pockettactics만 새로 올린 MOONWITCH·NECROMANCER·PAYLOAD·TORUS·UPDATE2·UPDATE2_5·HAWK·SLAYER는 2차 출처 없어 보류. SorryForDelay(pcgamesn) vs SorryForDelay-(pockettactics, 하이픈) 대소문자/표기 충돌 지속, 미추가. beebom(12/1)은 UPDATE55를 'UPDAT55'(E 누락 오타)로 적어 단독 불일치, 다른 2곳 일치로 영향 없음.",
    "last_checked": "2026-12-29",
-   "playing": 66,
-   "visits": 33716861,
+   "playing": 62,
+   "visits": 33726489,
    "roblox_updated": "2026-12-28",
    "score_parts": {
     "수요": 0,
@@ -9998,7 +10055,7 @@
     "경쟁 여유": 0
    },
    "score": 40,
-   "evidence": "Roblox 동시 접속 66명 · 살아 있는 코드 14개 (14일 안 새 코드 5개) · 미국 큰 코드 사이트 6곳이 다룸"
+   "evidence": "Roblox 동시 접속 62명 · 살아 있는 코드 14개 (14일 안 새 코드 5개) · 미국 큰 코드 사이트 6곳이 다룸"
   },
   "roblox-blockspin": {
    "name": "BlockSpin",
@@ -10032,16 +10089,16 @@
    "in_kr": false,
    "note": "재확인(12/29): BlockSpin 코드는 플레이어마다 다른 추천 코드(1회성)라 '공용 쿠폰'이 아님. 가장 최신이라는 November 2026 목록(roonby)도 이 세션에서 열람 불가, 열람 가능한 pockettactics(6/19)·beebom(2/28) 모두 14일 밖. 기존 W7C28D '확인 필요' 상태 유지, 추가 없음.",
    "last_checked": "2026-12-29",
-   "playing": 25795,
-   "visits": 1405293237,
+   "playing": 28618,
+   "visits": 1407205606,
    "roblox_updated": "2026-12-30",
    "score_parts": {
-    "수요": 18.8,
+    "수요": 19.4,
     "코드": 0.0,
     "경쟁 여유": 5
    },
    "score": 24,
-   "evidence": "Roblox 동시 접속 25,795명 · 살아 있는 코드 0개 · 미국 큰 코드 사이트 5곳이 다룸"
+   "evidence": "Roblox 동시 접속 28,618명 · 살아 있는 코드 0개 · 미국 큰 코드 사이트 5곳이 다룸"
   },
   "roblox-survive-your-ideas": {
    "name": "Survive Your Ideas",
@@ -10176,8 +10233,8 @@
    "in_kr": false,
    "note": "재확인(12/29): pocketgamer(12/27, 신선)와 beebom(12/5)가 10개 코드 표기·보상 일치로 확인(100KCCU 보상은 beebom '20 Spins' vs pocketgamer '10 Lucky Spins' 불일치 - 더 신선한 pocketgamer 표기 채택). beebom에만 있는 250CORN은 2차 출처 없어 보류. pockettactics(12/6)의 '110CCU'는 100KCCU와 표기가 달라 불일치, 미반영. 0개→10개로 대폭 개선.",
    "last_checked": "2026-12-29",
-   "playing": 5009,
-   "visits": 244066086,
+   "playing": 4948,
+   "visits": 244921239,
    "roblox_updated": "2026-12-28",
    "score_parts": {
     "수요": 9.3,
@@ -10185,7 +10242,7 @@
     "경쟁 여유": 5
    },
    "score": 54,
-   "evidence": "Roblox 동시 접속 5,009명 · 살아 있는 코드 10개 (14일 안 새 코드 6개) · 미국 큰 코드 사이트 4곳이 다룸"
+   "evidence": "Roblox 동시 접속 4,948명 · 살아 있는 코드 10개 (14일 안 새 코드 6개) · 미국 큰 코드 사이트 4곳이 다룸"
   },
   "roblox-practical-basketball": {
    "name": "Practical Basketball",
@@ -10331,16 +10388,16 @@
    "in_kr": false,
    "note": "beebom(12/29)+pockettactics(12/27) 둘 다 XMAS2026·XMASUPDATE·CHRISTMAS2026 신규 확인(대소문자 일치). XMASUPDATE·CHRISTMAS2026 보상이 beebom='Free Rewards'/pockettactics='15k coins'로 갈려 pockettactics 쪽 수치를 씀. QUICKUPDATE는 이번에 beebom 목록에서 빠지고 pockettactics도 신규 표로만 적어 재확인 못해 '확인 필요'로 둠.",
    "last_checked": "2026-12-30",
-   "playing": 68620,
-   "visits": 238636650,
+   "playing": 65587,
+   "visits": 241343140,
    "roblox_updated": "2026-12-20",
    "score_parts": {
-    "수요": 24.5,
+    "수요": 24.2,
     "코드": 22.5,
     "경쟁 여유": 0
    },
    "score": 47,
-   "evidence": "Roblox 동시 접속 68,620명 · 살아 있는 코드 3개 (14일 안 새 코드 3개) · 미국 큰 코드 사이트 6곳이 다룸"
+   "evidence": "Roblox 동시 접속 65,587명 · 살아 있는 코드 3개 (14일 안 새 코드 3개) · 미국 큰 코드 사이트 6곳이 다룸"
   },
   "roblox-night-rider": {
    "name": "Night Rider",
@@ -10441,16 +10498,16 @@
    "in_kr": false,
    "note": "beebom(12/24)+pockettactics(12/17) 공통 6개 확인(WINTERWEEKFOUR는 beebom에만 있어 제외). 공식 Roblox 페이지 설명은 아직 'CODE RELEASE FOR +$5K'를 그대로 보여주지만(developer 설명 미갱신으로 추정), 독립된 두 출처가 모두 RELEASE를 만료로 적어 만료 처리.",
    "last_checked": "2026-12-30",
-   "playing": 2450,
-   "visits": 53716256,
+   "playing": 2321,
+   "visits": 54055294,
    "roblox_updated": "2026-12-29",
    "score_parts": {
-    "수요": 5.2,
+    "수요": 4.9,
     "코드": 30.0,
     "경쟁 여유": 12
    },
    "score": 47,
-   "evidence": "Roblox 동시 접속 2,450명 · 살아 있는 코드 6개 (14일 안 새 코드 6개) · 미국 큰 코드 사이트 3곳이 다룸"
+   "evidence": "Roblox 동시 접속 2,321명 · 살아 있는 코드 6개 (14일 안 새 코드 6개) · 미국 큰 코드 사이트 3곳이 다룸"
   },
   "roblox-criminal-simulator": {
    "name": "Criminal Simulator",
@@ -10475,66 +10532,66 @@
      "code": "ISLAND",
      "reward": "$1,000 Cash",
      "sources": [
-      "https://beebom.com/criminal-simulator-codes/",
-      "https://www.gamesradar.com/games/simulation/criminal-simulator-codes/"
+      "https://www.gamesradar.com/games/simulation/criminal-simulator-codes/",
+      "https://beebom.com/criminal-simulator-codes/"
      ],
      "first_seen": "2026-11-24",
-     "last_verified": "2026-12-22",
+     "last_verified": "2026-12-31",
      "status": "active"
     },
     {
      "code": "CITY",
      "reward": "$1,000 Cash",
      "sources": [
-      "https://beebom.com/criminal-simulator-codes/",
-      "https://www.gamesradar.com/games/simulation/criminal-simulator-codes/"
+      "https://www.gamesradar.com/games/simulation/criminal-simulator-codes/",
+      "https://beebom.com/criminal-simulator-codes/"
      ],
      "first_seen": "2026-11-24",
-     "last_verified": "2026-12-22",
+     "last_verified": "2026-12-31",
      "status": "active"
     },
     {
      "code": "RAIN",
      "reward": "+1 Level",
      "sources": [
-      "https://beebom.com/criminal-simulator-codes/",
-      "https://www.gamesradar.com/games/simulation/criminal-simulator-codes/"
+      "https://www.gamesradar.com/games/simulation/criminal-simulator-codes/",
+      "https://beebom.com/criminal-simulator-codes/"
      ],
      "first_seen": "2026-12-22",
-     "last_verified": "2026-12-22",
+     "last_verified": "2026-12-31",
      "status": "active"
     },
     {
      "code": "HEIST",
      "reward": "$1,250 Cash",
      "sources": [
-      "https://beebom.com/criminal-simulator-codes/",
-      "https://www.gamesradar.com/games/simulation/criminal-simulator-codes/"
+      "https://www.gamesradar.com/games/simulation/criminal-simulator-codes/",
+      "https://beebom.com/criminal-simulator-codes/"
      ],
      "first_seen": "2026-12-22",
-     "last_verified": "2026-12-22",
+     "last_verified": "2026-12-31",
      "status": "active"
     },
     {
      "code": "500KMEMBERS",
      "reward": "3 free God Mode uses",
      "sources": [
-      "https://beebom.com/criminal-simulator-codes/",
-      "https://www.gamesradar.com/games/simulation/criminal-simulator-codes/"
+      "https://www.gamesradar.com/games/simulation/criminal-simulator-codes/",
+      "https://beebom.com/criminal-simulator-codes/"
      ],
      "first_seen": "2026-12-22",
-     "last_verified": "2026-12-22",
+     "last_verified": "2026-12-31",
      "status": "active"
     },
     {
      "code": "CHRISTMAS",
      "reward": "1 free God Mode use",
      "sources": [
-      "https://beebom.com/criminal-simulator-codes/",
-      "https://www.gamesradar.com/games/simulation/criminal-simulator-codes/"
+      "https://www.gamesradar.com/games/simulation/criminal-simulator-codes/",
+      "https://beebom.com/criminal-simulator-codes/"
      ],
      "first_seen": "2026-12-22",
-     "last_verified": "2026-12-22",
+     "last_verified": "2026-12-31",
      "status": "active"
     }
    ],
@@ -10543,31 +10600,38 @@
    "redeem": "Open Criminal Simulator on Roblox. Click the Codes button in the top-right corner. Enter the code in the text box. Click Redeem.",
    "code_source": "https://www.roblox.com/games/83048653078891/Criminal-Simulator",
    "us_coverage": [
-    "pockettactics.com",
     "progameguides.com",
-    "gamesradar.com",
-    "destructoid.com",
     "beebom.com",
-    "mrguider.org",
-    "supercheats.com",
-    "timesaver.gg",
+    "destructoid.com",
+    "gamesradar.com",
+    "pockettactics.com",
+    "pcgamesn.com",
+    "pocketgamer.com",
+    "ggrecon.com",
+    "roonby.com",
     "ofzenandcomputing.com",
     "beatcopgame.com",
-    "robloxden.com"
+    "gamertweak.com",
+    "mrguider.org",
+    "timesaver.gg",
+    "rosenberryrooms.com",
+    "robloxden.com",
+    "supercheats.com",
+    "games.gg"
    ],
    "in_kr": false,
-   "note": "code_source 301 확인되어 universe API로 canonical URL 재도출 후 200 확인. ISLAND·CITY 재확인, 신규 RAIN·HEIST·500KMEMBERS·CHRISTMAS beebom(12/19)+gamesradar(12/18) 2곳 일치로 추가. POLICE·70MILLION은 gamesradar가 만료 표시(beebom은 활성 유지로 상충) - gamesradar 근거로 expired 등록.",
-   "last_checked": "2026-12-22",
-   "playing": 14440,
-   "visits": 87871291,
-   "roblox_updated": "2026-12-29",
+   "note": "기존 6개 코드(ISLAND, CITY, RAIN, HEIST, 500KMEMBERS, CHRISTMAS) 모두 gamesradar.com(2026-12-18 업데이트)과 beebom.com(2026-12-27 업데이트) 두 독립 출처에서 동일 대소문자로 재확인됨. ADMIN, POLICE, 70MILLION, BUG, MINING 등은 출처 간 활성/만료 불일치(특히 ADMIN은 beebom 자체 내에서도 활성/만료 양쪽에 등장) 또는 단일 출처만 존재하여 제외함. code_source는 200 OK로 정상.",
+   "last_checked": "2026-12-31",
+   "playing": 13496,
+   "visits": 88644722,
+   "roblox_updated": "2026-12-30",
    "score_parts": {
-    "수요": 15.5,
+    "수요": 15.1,
     "코드": 30.0,
     "경쟁 여유": 5
    },
    "score": 50,
-   "evidence": "Roblox 동시 접속 14,440명 · 살아 있는 코드 6개 (14일 안 새 코드 4개) · 미국 큰 코드 사이트 5곳이 다룸"
+   "evidence": "Roblox 동시 접속 13,496명 · 살아 있는 코드 6개 (14일 안 새 코드 4개) · 미국 큰 코드 사이트 5곳이 다룸"
   },
   "roblox-anime-galaxies": {
    "name": "Anime Galaxies",
@@ -10785,7 +10849,7 @@
    "note": "12/26 재확인: beebom(날짜 라벨 12/1, 변화 없어 보임)은 LULULULU·RAIDSIMULATOR를 활성으로, pockettactics(12/22, 더 최신)는 이 둘을 만료로 적고 대신 예전에 만료 처리했던 GOLDENDICE·CRYSTALGIFT·UPDATE05·1KLIKES·100KVIS·1KFAV·1KCCU·RELEASE를 활성으로 적어 서로 완전히 엇갈림. 동시 접속자 0명인 게임이라 트래커 신뢰도도 낮아 이번에도 등록하지 않음(활성 코드 0개 유지).",
    "last_checked": "2026-12-26",
    "playing": 1,
-   "visits": 6282204,
+   "visits": 6282362,
    "roblox_updated": "2026-12-09",
    "score_parts": {
     "수요": 0,
@@ -10995,16 +11059,16 @@
    "in_kr": false,
    "note": "beebom(12/24)만 확인한 새 코드(SUNANDMOON·HASHIRAS·FIRSTLIGHT·NIGHTFALL·CHOPPAAAA·DELAYSADERSCHRISTMAS)는 2번째 출처를 못 구해 넣지 않음(progameguides·destructoid·sportskeeda·thegamer 모두 이 세션 네트워크에서 403/404).",
    "last_checked": "2026-12-27",
-   "playing": 13045,
-   "visits": 220500912,
-   "roblox_updated": "2026-12-29",
+   "playing": 11880,
+   "visits": 220837877,
+   "roblox_updated": "2026-12-30",
    "score_parts": {
-    "수요": 14.9,
+    "수요": 14.3,
     "코드": 20.0,
     "경쟁 여유": 5
    },
-   "score": 40,
-   "evidence": "Roblox 동시 접속 13,045명 · 살아 있는 코드 8개 · 미국 큰 코드 사이트 5곳이 다룸"
+   "score": 39,
+   "evidence": "Roblox 동시 접속 11,880명 · 살아 있는 코드 8개 · 미국 큰 코드 사이트 5곳이 다룸"
   },
   "roblox-toilet-tower-defense": {
    "name": "Toilet Tower Defense",
@@ -11025,29 +11089,37 @@
    ],
    "platform": "roblox",
    "universe_id": 4778845442,
-   "redeem": "Open Toilet Tower Defense in Roblox and select the Codes button in the top right corner of the screen. Type a code exactly as shown into the text box and confirm to claim the reward.",
+   "redeem": "Open Toilet Tower Defense in Roblox. Select the Codes button in the top right corner of the screen. Type a code exactly as shown into the text box. Confirm to claim the reward.",
    "code_source": "https://www.roblox.com/games/13775256536/Toilet-Tower-Defense",
    "us_coverage": [
-    "destructoid.com",
     "progameguides.com",
-    "pocketgamer.com",
+    "games.gg",
     "supercheats.com",
-    "rosenberryrooms.com",
-    "boundbyflame.com"
+    "allthings.how",
+    "destructoid.com",
+    "pcgamesn.com",
+    "pocketgamer.com",
+    "pockettactics.com",
+    "bluestacks.com",
+    "levvvel.com",
+    "timesaver.gg",
+    "videogamer.com",
+    "gfinityesports.com",
+    "videogameschronicle.com"
    ],
    "in_kr": false,
-   "note": "이번 라운드 활성 코드 0개. REBALANCE는 근거 사이트(progameguides·destructoid) 둘 다 이 세션에서 접근 불가해 '확인 필요' 상태 유지. 새 후보 ChristmasXP·200FreePresents는 두 출처(progameguides·supercheats)가 ChristmasXP 보상을 다르게 적어 제외.",
-   "last_checked": "2026-12-22",
-   "playing": 34425,
-   "visits": 6455968844,
+   "note": "REBALANCE는 bluestacks.com(2026-12-01, 창 밖)만 활성으로 표기하고 접근 가능한 pcgamesn.com/pockettactics.com은 오래된 페이지에서 '현재 활성 코드 없음'으로 표기. 14일 창 내 접속 가능한 2개 독립 출처로 casing까지 교차 확인되는 코드가 없어 0개 활성 유지(이전과 동일, unconfirmed 상태 지속). games.gg(ChristmasXP/200FreePresents/REBALANCE 활성 주장)는 네트워크 차단 도메인이라 직접 열람/대소문자 확인 불가.",
+   "last_checked": "2026-12-31",
+   "playing": 33604,
+   "visits": 6459542367,
    "roblox_updated": "2026-12-29",
    "score_parts": {
-    "수요": 20.5,
+    "수요": 20.4,
     "코드": 0.0,
     "경쟁 여유": 12
    },
    "score": 32,
-   "evidence": "Roblox 동시 접속 34,425명 · 살아 있는 코드 0개 · 미국 큰 코드 사이트 2곳이 다룸"
+   "evidence": "Roblox 동시 접속 33,604명 · 살아 있는 코드 0개 · 미국 큰 코드 사이트 3곳이 다룸"
   },
   "roblox-ant-evolution": {
    "name": "Ant Evolution",
@@ -11113,16 +11185,16 @@
    "in_kr": false,
    "note": "12/28 재확인: EVOLVE/QUEEN/ANTS/RELEASE 2곳 출처 일치로 확인(기존 '확인 필요' 에서 승격).",
    "last_checked": "2026-12-28",
-   "playing": 1164,
-   "visits": 37045628,
-   "roblox_updated": "2026-12-19",
+   "playing": 958,
+   "visits": 37115818,
+   "roblox_updated": "2026-12-30",
    "score_parts": {
-    "수요": 0.9,
+    "수요": 0,
     "코드": 10.0,
     "경쟁 여유": 5
    },
-   "score": 16,
-   "evidence": "Roblox 동시 접속 1,164명 · 살아 있는 코드 4개 · 미국 큰 코드 사이트 5곳이 다룸"
+   "score": 15,
+   "evidence": "Roblox 동시 접속 958명 · 살아 있는 코드 4개 · 미국 큰 코드 사이트 5곳이 다룸"
   },
   "brown-dust-2": {
    "name": "Brown Dust 2",
@@ -11230,7 +11302,9 @@
      ],
      "first_seen": "2026-11-30",
      "last_verified": "2026-12-23",
-     "status": "active"
+     "status": "expired",
+     "expired_on": "2026-12-27",
+     "expired_source": "https://www.pockettactics.com/stand-out-codes"
     },
     {
      "code": "CRAZYDIAMOND",
@@ -11266,7 +11340,51 @@
       "https://www.pockettactics.com/stand-out-codes"
      ],
      "first_seen": "2026-12-07",
-     "last_verified": "2026-12-23",
+     "last_verified": "2026-12-31",
+     "status": "active"
+    },
+    {
+     "code": "ITSCHRISTMAS",
+     "reward": "5 Bizarre Arrows and 5,000 Dalas",
+     "sources": [
+      "https://beebom.com/stand-out-codes/",
+      "https://www.pockettactics.com/stand-out-codes"
+     ],
+     "first_seen": "2026-12-27",
+     "last_verified": "2026-12-31",
+     "status": "active"
+    },
+    {
+     "code": "STEELBLOCKRUN",
+     "reward": "Corpse Parts and Dalas",
+     "sources": [
+      "https://beebom.com/stand-out-codes/",
+      "https://www.pockettactics.com/stand-out-codes"
+     ],
+     "first_seen": "2026-12-27",
+     "last_verified": "2026-12-31",
+     "status": "active"
+    },
+    {
+     "code": "WEATHERREPORT",
+     "reward": "3 Mysterious Arrows, 1 Lucky Arrow, 3 Arrow Parts, and 333 Dalas",
+     "sources": [
+      "https://beebom.com/stand-out-codes/",
+      "https://www.pockettactics.com/stand-out-codes"
+     ],
+     "first_seen": "2026-12-27",
+     "last_verified": "2026-12-31",
+     "status": "active"
+    },
+    {
+     "code": "300KLIKESWOW",
+     "reward": "3 Mysterious Arrows, 1 Lucky Arrow, 3 Arrow Parts, and 333 Dalas",
+     "sources": [
+      "https://beebom.com/stand-out-codes/",
+      "https://www.pockettactics.com/stand-out-codes"
+     ],
+     "first_seen": "2026-12-27",
+     "last_verified": "2026-12-31",
      "status": "active"
     }
    ],
@@ -11278,21 +11396,31 @@
     "beebom.com",
     "pockettactics.com",
     "dexerto.com",
-    "progameguides.com"
+    "robloxden.com",
+    "supercheats.com",
+    "progameguides.com",
+    "roonby.com",
+    "tryhardguides.com",
+    "timesaver.gg",
+    "beatcopgame.com",
+    "rosenberryrooms.com",
+    "vgtimes.ru",
+    "earnaldo.com",
+    "finalboss.io"
    ],
    "in_kr": false,
-   "note": "재확인(12/23): REAL200KLIKES·COOLPATCHBRO 재확인(beebom 12/14·pockettactics 일치). 새 코드 300KLIKESWOW·WEATHERREPORT·300KMEMBERS!·IMSORRYBANDITS·THANKFULFORSTANDOUT 는 beebom에만 있어 보류. RELEASE·50KLIKES·HUGE100K·100KLIKESHUGE·CRAZYDIAMOND·200KLIKESMASSIVE·SORRYFORSHUTDOWN 은 beebom=만료/pockettactics=사용가능으로 엇갈려 그대로 둠.",
-   "last_checked": "2026-12-23",
-   "playing": 18008,
-   "visits": 109288183,
+   "note": "COOLPATCHBRO 재확인(활성 유지). 신규 코드 4종(ITSCHRISTMAS, STEELBLOCKRUN, WEATHERREPORT, 300KLIKESWOW) 추가, 2개 출처 일치 확인. REAL200KLIKES는 pockettactics(12/27)가 만료로, beebom(12/26)이 활성으로 표기해 출처 간 상태 불일치 — 더 최신 체크를 따라 만료 처리. code_source는 place-id URL로 200 확인됨.",
+   "last_checked": "2026-12-31",
+   "playing": 15563,
+   "visits": 110610868,
    "roblox_updated": "2026-12-27",
    "score_parts": {
-    "수요": 16.7,
-    "코드": 5.0,
+    "수요": 15.9,
+    "코드": 27.5,
     "경쟁 여유": 5
    },
-   "score": 27,
-   "evidence": "Roblox 동시 접속 18,008명 · 살아 있는 코드 2개 · 미국 큰 코드 사이트 4곳이 다룸"
+   "score": 48,
+   "evidence": "Roblox 동시 접속 15,563명 · 살아 있는 코드 5개 (14일 안 새 코드 4개) · 미국 큰 코드 사이트 4곳이 다룸"
   },
   "roblox-ragdoll-soccer": {
    "name": "Ragdoll Soccer",
@@ -11319,7 +11447,7 @@
       "https://www.pockettactics.com/ragdoll-soccer-codes"
      ],
      "first_seen": "2026-12-07",
-     "last_verified": "2026-12-23",
+     "last_verified": "2026-12-31",
      "status": "active"
     },
     {
@@ -11330,7 +11458,18 @@
       "https://www.pockettactics.com/ragdoll-soccer-codes"
      ],
      "first_seen": "2026-12-07",
-     "last_verified": "2026-12-23",
+     "last_verified": "2026-12-31",
+     "status": "active"
+    },
+    {
+     "code": "LEAGUESOON",
+     "reward": "500 Coins",
+     "sources": [
+      "https://beebom.com/ragdoll-soccer-codes/",
+      "https://www.pockettactics.com/ragdoll-soccer-codes"
+     ],
+     "first_seen": "2026-12-26",
+     "last_verified": "2026-12-31",
      "status": "active"
     }
    ],
@@ -11340,23 +11479,33 @@
    "code_source": "https://www.roblox.com/games/106931373443671/Ragdoll-Soccer",
    "us_coverage": [
     "beebom.com",
-    "progameguides.com",
+    "pockettactics.com",
+    "destructoid.com",
     "dexerto.com",
-    "pockettactics.com"
+    "gfinityesports.com",
+    "robloxden.com",
+    "supercheats.com",
+    "progameguides.com",
+    "tryhardguides.com",
+    "timesaver.gg",
+    "ofzenandcomputing.com",
+    "beatcopgame.com",
+    "gamsgo.com",
+    "roonby.com"
    ],
    "in_kr": false,
-   "note": "재확인(12/23): WELCOMEBACK·GOAT7 재확인. LEAGUESOON(beebom 12/19 신규, 한 곳만)·KING(pockettactics 12/21 신규, 한 곳만)은 보류.",
-   "last_checked": "2026-12-23",
-   "playing": 35580,
-   "visits": 273035525,
-   "roblox_updated": "2026-12-30",
+   "note": "WELCOMEBACK, GOAT7 재확인(활성 유지). 신규 코드 LEAGUESOON 추가(beebom·pockettactics 일치, 500 Coins). CHRISTMAS는 beebom 단독 언급이라 미등록. code_source는 place-id URL로 200 확인됨.",
+   "last_checked": "2026-12-31",
+   "playing": 34839,
+   "visits": 279245531,
+   "roblox_updated": "2026-12-31",
    "score_parts": {
-    "수요": 20.7,
-    "코드": 5.0,
+    "수요": 20.6,
+    "코드": 22.5,
     "경쟁 여유": 5
    },
-   "score": 31,
-   "evidence": "Roblox 동시 접속 35,580명 · 살아 있는 코드 2개 · 미국 큰 코드 사이트 4곳이 다룸"
+   "score": 48,
+   "evidence": "Roblox 동시 접속 34,839명 · 살아 있는 코드 3개 (14일 안 새 코드 1개) · 미국 큰 코드 사이트 5곳이 다룸"
   },
   "maplestory-idle-rpg": {
    "name": "MapleStory: Idle RPG",
@@ -11391,12 +11540,22 @@
    "redeem": "Open the in-game menu and go to Settings, then Other. Tap Enter Coupon and type the code. This in-game method works on Android. On iOS, use the official website instead. Find your UID under Settings then Account. Go to mcoupon.nexon.com/maplestoryidle and select English. Enter your UID in the Member Code field. Enter the code in the Coupon Number field. Submit the form. Collect the reward from the in-game mailbox.",
    "code_source": "https://mcoupon.nexon.com/maplestoryidle?lang=en",
    "us_coverage": [
+    "pocketgamer.com",
+    "destructoid.com",
     "progameguides.com",
-    "destructoid.com"
+    "bluestacks.com",
+    "gamingonphone.com",
+    "supercheats.com",
+    "memuplay.com",
+    "roonby.com",
+    "ldshop.gg",
+    "bitrue.com",
+    "ldplayer.net",
+    "rosenberryrooms.com"
    ],
    "in_kr": true,
-   "note": "14일 안 신뢰 가능한 복수 출처 일치 없음 - 코드 추가 안 함",
-   "last_checked": "2026-12-24",
+   "note": "14일 기준일(12/17) 이후 갱신된 출처에서 확인 가능한 활성 코드 없음. LDPlayer(11/11 체크)의 1STANN1V, THANKYOUALL은 기준일 이전이라 미등록, 0건 유지.",
+   "last_checked": "2026-12-31",
    "app_rank": {},
    "score_parts": {
     "수요": 0.0,
@@ -11426,13 +11585,13 @@
     },
     {
      "code": "R4NG3",
-     "reward": "2x Train for 5 minutes",
+     "reward": "2x Training for 5 minutes",
      "sources": [
-      "https://beebom.com/snipe-for-animals-codes/",
+      "https://www.destructoid.com/snipe-for-animals-codes/",
       "https://www.pockettactics.com/snipe-for-animals-codes"
      ],
      "first_seen": "2026-12-05",
-     "last_verified": "2026-12-23",
+     "last_verified": "2026-12-31",
      "status": "active"
     },
     {
@@ -11444,17 +11603,30 @@
      ],
      "first_seen": "2026-12-14",
      "last_verified": "2026-12-15",
-     "status": "unconfirmed"
+     "status": "expired",
+     "expired_on": "2026-12-23",
+     "expired_source": "https://www.pockettactics.com/snipe-for-animals-codes"
     },
     {
      "code": "KING",
      "reward": "2x Training for 5 minutes",
      "sources": [
-      "https://beebom.com/snipe-for-animals-codes/",
-      "https://www.pockettactics.com/snipe-for-animals-codes"
+      "https://www.destructoid.com/snipe-for-animals-codes/",
+      "https://progameguides.com/roblox/snipe-for-animals-codes/"
      ],
      "first_seen": "2026-12-21",
-     "last_verified": "2026-12-23",
+     "last_verified": "2026-12-31",
+     "status": "active"
+    },
+    {
+     "code": "GUNDRIP",
+     "reward": "2x Money for 5 minutes",
+     "sources": [
+      "https://www.pockettactics.com/snipe-for-animals-codes",
+      "https://progameguides.com/roblox/snipe-for-animals-codes/"
+     ],
+     "first_seen": "2026-12-25",
+     "last_verified": "2026-12-31",
      "status": "active"
     }
    ],
@@ -11463,25 +11635,34 @@
    "redeem": "Open Snipe For Animals on Roblox. Click the Shop button (the basket icon) on the edge of the screen. Scroll to the Codes section. Enter the code exactly. Press Redeem.",
    "code_source": "https://www.roblox.com/games/134649509355224/Snipe-For-Animals",
    "us_coverage": [
-    "destructoid.com",
-    "beebom.com",
+    "pockettactics.com",
     "progameguides.com",
+    "destructoid.com",
     "dexerto.com",
-    "pockettactics.com"
+    "robloxden.com",
+    "supercheats.com",
+    "beatcopgame.com",
+    "rosenberryrooms.com",
+    "twinfinite.net",
+    "techwiser.com",
+    "timesaver.gg",
+    "pocketgamer.com",
+    "eldorado.gg",
+    "tryhardguides.com"
    ],
    "in_kr": false,
-   "note": "재확인(12/23): R4NG3 재확인, KING 새로 확인(beebom·pockettactics 둘 다 12/21 전후 표기 일치). GOBLINS12 는 beebom=사용가능/pockettactics=만료로 엇갈려 확인 필요로 둠.",
-   "last_checked": "2026-12-23",
-   "playing": 99976,
-   "visits": 357586853,
-   "roblox_updated": "2026-12-29",
+   "note": "GOBLINS12 만료 확정(pockettactics 12/23, 기존엔 disputed였음). 신규 코드 GUNDRIP 추가. R4NG3/KING 재확인, 보상 문구를 'Training'으로 통일(기존 'Train' 오탈자 수정). WINTERISCOMING은 출처 간 상태 불일치(활성/만료 혼재)로 미등록. code_source는 place-id URL로 200 확인됨.",
+   "last_checked": "2026-12-31",
+   "playing": 90543,
+   "visits": 365237420,
+   "roblox_updated": "2026-12-30",
    "score_parts": {
-    "수요": 26.7,
-    "코드": 20.0,
+    "수요": 26.1,
+    "코드": 22.5,
     "경쟁 여유": 5
    },
-   "score": 52,
-   "evidence": "Roblox 동시 접속 99,976명 · 살아 있는 코드 2개 (14일 안 새 코드 1개) · 미국 큰 코드 사이트 5곳이 다룸"
+   "score": 54,
+   "evidence": "Roblox 동시 접속 90,543명 · 살아 있는 코드 3개 (14일 안 새 코드 2개) · 미국 큰 코드 사이트 4곳이 다룸"
   },
   "roblox-anime-pixel-legends": {
    "name": "Anime Pixel Legends",
@@ -11590,16 +11771,16 @@
    "in_kr": false,
    "note": "beebom만 본 MERRYCHRISTMAS(신규)는 2번째 출처 없어 제외.",
    "last_checked": "2026-12-27",
-   "playing": 779243,
-   "visits": 464510781,
-   "roblox_updated": "2026-12-28",
+   "playing": 1044814,
+   "visits": 476663462,
+   "roblox_updated": "2026-12-30",
    "score_parts": {
-    "수요": 38.6,
+    "수요": 40,
     "코드": 20.0,
     "경쟁 여유": 5
    },
-   "score": 64,
-   "evidence": "Roblox 동시 접속 779,243명 · 살아 있는 코드 2개 (14일 안 새 코드 2개) · 미국 큰 코드 사이트 5곳이 다룸"
+   "score": 65,
+   "evidence": "Roblox 동시 접속 1,044,814명 · 살아 있는 코드 2개 (14일 안 새 코드 2개) · 미국 큰 코드 사이트 5곳이 다룸"
   },
   "roblox-throw-an-egg-into-space": {
    "name": "Throw An Egg Into Space",
@@ -11681,16 +11862,16 @@
    "in_kr": false,
    "note": "12/28 재확인: TOSSCREW·HOHOHO 재확인됨. METEOR(pocketgamer 12/27 신규)는 출처 1곳뿐이라 보류.",
    "last_checked": "2026-12-28",
-   "playing": 54933,
-   "visits": 180588656,
-   "roblox_updated": "2026-12-30",
+   "playing": 50001,
+   "visits": 185461270,
+   "roblox_updated": "2026-12-31",
    "score_parts": {
-    "수요": 23.2,
+    "수요": 22.7,
     "코드": 20.0,
     "경쟁 여유": 12
    },
    "score": 55,
-   "evidence": "Roblox 동시 접속 54,933명 · 살아 있는 코드 2개 (14일 안 새 코드 2개) · 미국 큰 코드 사이트 3곳이 다룸"
+   "evidence": "Roblox 동시 접속 50,001명 · 살아 있는 코드 2개 (14일 안 새 코드 2개) · 미국 큰 코드 사이트 3곳이 다룸"
   },
   "roblox-build-an-ai": {
    "name": "Build an AI",
@@ -11790,16 +11971,16 @@
    "in_kr": false,
    "note": "",
    "last_checked": "2026-12-27",
-   "playing": 20153,
-   "visits": 61389958,
-   "roblox_updated": "2026-12-30",
+   "playing": 18279,
+   "visits": 62867719,
+   "roblox_updated": "2026-12-31",
    "score_parts": {
-    "수요": 17.4,
-    "코드": 32.5,
+    "수요": 16.8,
+    "코드": 17.5,
     "경쟁 여유": 0
    },
-   "score": 50,
-   "evidence": "Roblox 동시 접속 20,153명 · 살아 있는 코드 7개 (14일 안 새 코드 1개) · 미국 큰 코드 사이트 6곳이 다룸"
+   "score": 34,
+   "evidence": "Roblox 동시 접속 18,279명 · 살아 있는 코드 7개 · 미국 큰 코드 사이트 6곳이 다룸"
   },
   "roblox-road-to-area-51": {
    "name": "Road to Area 51",
@@ -11941,16 +12122,16 @@
    "in_kr": false,
    "note": "12/28 재확인: 크리스마스 코드 5개(XMASPT1/XMASFLAG/XMASSMOKE/HAPPYXMAS/100M) 추가. OGFLAG/MORESTAMPS/LAUNCH30 은 이번에 재확인 안 됨(확인 필요로 전환됨).",
    "last_checked": "2026-12-28",
-   "playing": 52078,
-   "visits": 214257462,
+   "playing": 47857,
+   "visits": 219692954,
    "roblox_updated": "2026-12-29",
    "score_parts": {
-    "수요": 22.9,
+    "수요": 22.4,
     "코드": 35.0,
     "경쟁 여유": 5
    },
-   "score": 63,
-   "evidence": "Roblox 동시 접속 52,078명 · 살아 있는 코드 8개 (14일 안 새 코드 8개) · 미국 큰 코드 사이트 4곳이 다룸"
+   "score": 62,
+   "evidence": "Roblox 동시 접속 47,857명 · 살아 있는 코드 8개 (14일 안 새 코드 8개) · 미국 큰 코드 사이트 4곳이 다룸"
   },
   "roblox-chop-a-tree-and-grow-an-egg": {
    "name": "Chop a Tree and Grow an Egg",
@@ -12049,16 +12230,16 @@
    "in_kr": false,
    "note": "",
    "last_checked": "2026-12-27",
-   "playing": 184989,
-   "visits": 172619580,
+   "playing": 190980,
+   "visits": 181131942,
    "roblox_updated": "2026-12-30",
    "score_parts": {
-    "수요": 30.2,
+    "수요": 30.4,
     "코드": 32.5,
     "경쟁 여유": 5
    },
    "score": 68,
-   "evidence": "Roblox 동시 접속 184,989명 · 살아 있는 코드 7개 (14일 안 새 코드 2개) · 미국 큰 코드 사이트 5곳이 다룸"
+   "evidence": "Roblox 동시 접속 190,980명 · 살아 있는 코드 7개 (14일 안 새 코드 2개) · 미국 큰 코드 사이트 5곳이 다룸"
   },
   "roblox-shinobi-origins": {
    "name": "Shinobi Origins",
@@ -12174,16 +12355,16 @@
    "in_kr": false,
    "note": "12/28 재확인: 크리스마스 업데이트로 코드 전부 교체(SNOWY 등 6개 새로 추가). 옛 코드 STATSRESET/RESETTREE 는 만료.",
    "last_checked": "2026-12-28",
-   "playing": 13737,
-   "visits": 22147263,
+   "playing": 11143,
+   "visits": 23000045,
    "roblox_updated": "2026-12-25",
    "score_parts": {
-    "수요": 15.2,
+    "수요": 14.0,
     "코드": 30.0,
     "경쟁 여유": 5
    },
-   "score": 50,
-   "evidence": "Roblox 동시 접속 13,737명 · 살아 있는 코드 6개 (14일 안 새 코드 6개) · 미국 큰 코드 사이트 5곳이 다룸"
+   "score": 49,
+   "evidence": "Roblox 동시 접속 11,143명 · 살아 있는 코드 6개 (14일 안 새 코드 6개) · 미국 큰 코드 사이트 5곳이 다룸"
   },
   "roblox-jailbreak": {
    "name": "Jailbreak",
@@ -12215,17 +12396,17 @@
    "in_kr": false,
    "note": "공식 게임 페이지 설명문에 적힌 winter26 코드 1개(15,000 캐시, Dec 22-28 한정)가 유효하여 추가함; place-id 소스(roblox.com/games/606849621/Jailbreak)가 HTTP 200으로 확인됨.",
    "last_checked": "2026-12-25",
-   "playing": 9712,
-   "visits": 8122465723,
+   "playing": 9426,
+   "visits": 8123484382,
    "roblox_updated": "2026-12-28",
    "score_parts": {
-    "수요": 13.2,
+    "수요": 13.0,
     "코드": 2.5,
     "경쟁 여유": 5
    },
-   "score": 21,
-   "evidence": "Roblox 동시 접속 9,712명 · 살아 있는 코드 1개 · 미국 큰 코드 사이트 5곳이 다룸"
+   "score": 20,
+   "evidence": "Roblox 동시 접속 9,426명 · 살아 있는 코드 1개 · 미국 큰 코드 사이트 5곳이 다룸"
   }
  },
- "updated": "2026-12-30 13:12"
+ "updated": "2026-12-31 13:18"
 }
