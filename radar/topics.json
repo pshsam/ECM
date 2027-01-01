@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-02 05:56",
+ "updated": "2027-01-02 06:01",
  "mode": "새 날",
  "blogs": {
   "gamenews": [
@@ -654,177 +654,218 @@
   ]
  },
  "ecm": {
-  "report_date": "2027-01-01",
+  "report_date": "2027-01-02",
   "topics": [
    {
     "rank": 1,
-    "title": "검은사막 PC 신년 쿠폰 \"찬란하게빛날2027년\" 총정리, 크론석 2027개 받는 법",
+    "title": "로스트아크 8주년 감사·라이브방송 기념 쿠폰 받는 법, 3월17일까지",
     "keywords": [
-     "검은사막 신년 쿠폰",
-     "찬란하게빛날2027년",
-     "검은사막 크론석"
+     "로스트아크 8주년 쿠폰",
+     "로스트아크 라이브방송 보상",
+     "로스트아크 쿠폰 코드"
     ],
-    "reason": "ECM 자체 쿠폰 루틴이 오늘(1/1) 공식 공지(kr.playblackdesert.com) 원문 코드 문자열을 직접 대조해 카탈로그에 막 추가한 신년 쿠폰(크론석 2,027개 외, ~2027-02-03, 가문당 1회). 공식 확인·만료일·카탈로그 반영까지 끝난 가장 확실한 오늘자 소재다. (네이버 검색량지수 데이터 없음, 추세 데이터 없음, 경쟁글 83건)",
-    "outline": "1) 코드와 받는 법 2) 보상 구성(크론석 2,027개 외) 3) 사용 기한(2027-02-03)·가문당 1회 제한 4) 공식 공지 원문 링크 5) ECM 검은사막 PC 쿠폰 페이지로 연결(다른 살아있는 코드도 같이 안내)",
-    "score": 9.5,
-    "game_name": "검은사막 PC",
+    "reason": "ECM 쿠폰 루틴이 오늘(1/2) 카탈로그에 확인·반영한 로스트아크 공식 코드 2개(8주년 기념 상자, 라이브 방송 기념 보상, 계정당 1회, ~2027-03-17)를 다루는 이벤트 쿠폰 글이다. 기존 '로스트아크 쿠폰 코드' 글은 있지만 8주년 코드 전용 글은 없어 겹치지 않는다. (검색량지수 36.8421, 추세 하락, 경쟁글 494건)",
+    "outline": "1) 코드 받는 법과 등록 경로(공식 홈페이지 쿠폰 페이지) 2) 보상 구성(8주년 기념 상자·라이브 방송 기념 보상) 3) 사용 기한(2027-03-17)·계정당 1회 제한 4) 공식 공지 원문 링크 5) ECM 로스트아크 쿠폰 페이지로 연결(다른 살아있는 코드도 같이 안내)",
+    "score": 9.0,
+    "game_name": "로스트아크",
     "catalog_status": "있음_쿠폰있음",
-    "evidence_date": "2027-01-01",
-    "evidence_url": "https://kr.playblackdesert.com",
-    "fact_check": "확인"
+    "evidence_date": "2027-01-02",
+    "evidence_url": "https://lostark.game.onstove.com/News/Notice/Views/13626",
+    "fact_check": "확인",
+    "blog_post_count": 494,
+    "search_volume_latest": 36.8421,
+    "search_volume_trend": "하락",
+    "monthly_search_total": 50,
+    "est_click_total": 0
    },
    {
     "rank": 2,
-    "title": "승리의 여신 니케 신년 방송 교환 코드 5종 총정리, 사용 기한 확인",
+    "title": "보더랜드 SHiFT 코드 16개 한 번에 입력하는 법, 볼트 헌터 스킨 받기",
     "keywords": [
-     "니케 쿠폰 코드",
-     "니케 신년 코드",
-     "니케 교환코드 2027"
+     "보더랜드 쉬프트코드",
+     "보더랜드4 스킨 코드",
+     "SHiFT 코드 등록"
     ],
-    "reason": "니케 공식 X 계정(@NIKKE_kr)이 새해 기념 특별 방송에서 교환 코드 5종(DOROTHY2027GIFT 외)을 공식 발표했다. ECM 카탈로그에는 니케 페이지가 있지만 지금 살아 있는 코드가 0개라 틈새가 가장 크다 — 코드 생존만 한 번 더 확인하면 바로 카탈로그에 추가할 수 있는 주제. (네이버 검색량지수 데이터 없음, 추세 데이터 없음, 경쟁글 1797건)",
-    "outline": "1) 코드 5종 목록과 각 보상 2) 사용 기한(유튜브 설명란 기준 1/27, 공식 공지로 재확인 권장) 3) 교환 경로(로비 우측 상단 공지→교환 코드) 4) 주의: 유튜브 설명란·매체 기사 출처라 공식 공지로 한 번 더 확인 권장",
-    "score": 9.0,
-    "game_name": "승리의 여신: 니케",
-    "catalog_status": "있음_쿠폰없음",
-    "evidence_date": "2026-12-31",
-    "evidence_url": "https://x.com/NIKKE_kr/status/2005593131706949947",
-    "fact_check": "확인"
+    "reason": "카탈로그에 이미 반영된 보더랜드4 SHiFT 코드 16개(볼트 헌터·무기 스킨, 만료 2030-12-31로 여유 있음)를 한 번에 등록하는 공략 꿀팁 글이다. 코드 개수가 많아 '한 번에 입력하는 법' 각도가 기존 쿠폰 코드 나열 글과 겹치지 않는다. (검색량지수 데이터 없음, 추세 데이터 없음, 경쟁글 99건)",
+    "outline": "1) SHiFT 코드가 뭔가요(2K 계정 연동) 2) 한 번에 여러 개 입력하는 법(SHiFT 웹사이트 코드 redemption 페이지) 3) 받는 스킨 종류(볼트 헌터별 정리) 4) 받은 보상 게임 내에서 확인하는 법 5) ECM 보더랜드 쿠폰 페이지로 연결",
+    "score": 8.0,
+    "game_name": "보더랜드 (SHiFT)",
+    "catalog_status": "있음_쿠폰있음",
+    "evidence_date": "2027-01-01",
+    "evidence_url": "https://shift.gearboxsoftware.com",
+    "fact_check": "확인",
+    "blog_post_count": 99,
+    "search_volume_latest": null,
+    "search_volume_trend": null,
+    "monthly_search_total": null,
+    "est_click_total": 0
    },
    {
     "rank": 3,
-    "title": "마비노기 RE:MEMBER 쇼케이스 쿠폰 등록 방법, 에린을기억하는당신에게",
+    "title": "포켓몬 GO 코드 2개, 아디다스·크록스 콜라보 아이템 받는 법",
     "keywords": [
-     "마비노기 쿠폰 코드",
-     "에린을기억하는당신에게",
-     "마비노기 RE:MEMBER"
+     "포켓몬GO 프로모션코드",
+     "포켓몬GO 아디다스",
+     "포켓몬GO 크록스"
     ],
-    "reason": "마비노기(PC) 2026 겨울 'RE:MEMBER' 쇼케이스 기념 쿠폰(번호: 에린을기억하는당신에게, 넥슨ID당 1회, ~2027-06-30)이 공식 계정 글을 재게시한 X 게시물로 확인됐다. 원 출처는 팬 계정의 재게시라 넥슨 공식 홈페이지 공지에서 코드 문자열을 한 번 더 대조해야 한다. 마비노기(PC)는 ECM 카탈로그에 아직 없다(마비노기 모바일만 있음). (네이버 검색량지수 데이터 없음, 추세 데이터 없음, 경쟁글 1410건)",
-    "outline": "1) 쿠폰 번호와 등록 경로(공식 홈페이지 개인메뉴→쿠폰 등록) 2) 보상 구성 3) 사용 기한(2027-06-30)·넥슨ID당 1회 4) 주의: 코드 문자열은 넥슨 공식 홈페이지 공지에서 재대조 필요(출처가 팬 계정 재게시)",
-    "score": 7.0,
-    "game_name": "마비노기",
-    "catalog_status": "없음",
-    "evidence_date": "2026-12-30",
-    "evidence_url": "https://x.com/LT_Hanui/status/2126287159162470556",
-    "fact_check": "확인"
-   },
-   {
-    "rank": 4,
-    "title": "포켓몬GO 뉴이어 2027 이벤트 총정리, 받을 수 있는 보너스",
-    "keywords": [
-     "포켓몬고 뉴이어",
-     "포켓몬고 2027 이벤트",
-     "포켓몬고 이로치 아브라"
-    ],
-    "reason": "나이언틱 공식 이벤트가 2026-12-29 10시~2027-01-04 20시(현지시간) 진행 중이다(leekduck·pokemongohub 등 팬 사이트가 같은 내용을 전함). 이로치 아브라·에이팸·포플리오 확률 증가, 테마 필드 리서치, 뉴이어 아바타 아이템 무료 제공이 핵심. 포켓몬GO는 ECM에 이미 쿠폰 페이지가 있다(살아있는 코드 2개). (네이버 검색량지수 데이터 없음, 추세 데이터 없음, 경쟁글 1683건)",
-    "outline": "1) 이벤트 기간(12/29~1/4) 2) 이로치(색이 다른 포켓몬) 확률 증가 대상 3) 필드 리서치·무료 아바타 아이템 4) 분기형 타임드 리서치 마감(1/4 20시) 5) ECM 포켓몬GO 쿠폰 페이지로 연결",
+    "reason": "카탈로그에 반영된 포켓몬 GO 코드 2개(아디다스 콜라보 아바타 신발 ~1/15, 크록스 콜라보 피카츄 클로그 ~12/31)를 다루는 이벤트 쿠폰 글이다. 브랜드 콜라보 코드라 일반 쿠폰 글과 각도가 다르다. (검색량지수 데이터 없음, 추세 데이터 없음, 경쟁글 1033건)",
+    "outline": "1) 코드 입력하는 법(공식 프로모션 페이지) 2) 아디다스 콜라보 아바타 신발 받기(~1/15) 3) 크록스 콜라보 피카츄 클로그 받기(~12/31) 4) 코드 안 될 때 확인할 것 5) ECM 포켓몬 GO 쿠폰 페이지로 연결",
     "score": 7.5,
     "game_name": "포켓몬 GO",
     "catalog_status": "있음_쿠폰있음",
-    "evidence_date": "2026-12-29",
-    "evidence_url": "https://leekduck.com/events/new-years-2027/",
-    "fact_check": "확인"
+    "evidence_date": "2027-01-02",
+    "evidence_url": "https://pokemongolive.com",
+    "fact_check": "확인",
+    "blog_post_count": 1033,
+    "search_volume_latest": null,
+    "search_volume_trend": null,
+    "monthly_search_total": null,
+    "est_click_total": 0
+   },
+   {
+    "rank": 4,
+    "title": "인피니티 니키 코드 2개, 다이아·블링 받는 법",
+    "keywords": [
+     "인피니티니키 코드",
+     "인피니티니키 다이아 코드",
+     "인피니티니키 교환코드"
+    ],
+    "reason": "카탈로그에 반영된 인피니티 니키 코드 2개(헤드웨어 ~8/9, 다이아 200+블링 20,000 ~7/24)를 다루는 이벤트 쿠폰 글이다. 만료일이 여유 있어 당분간 유효한 틈새 주제다. (검색량지수 데이터 없음, 추세 데이터 없음, 경쟁글 152건)",
+    "outline": "1) 코드 입력하는 법(인게임 교환 메뉴) 2) 받는 보상 정리(헤드웨어·다이아·블링) 3) 코드 유효기간 확인 4) ECM 인피니티 니키 쿠폰 페이지로 연결",
+    "score": 7.0,
+    "game_name": "인피니티 니키",
+    "catalog_status": "있음_쿠폰있음",
+    "evidence_date": "2027-01-01",
+    "evidence_url": "https://infinitynikki.infoldgames.com",
+    "fact_check": "확인",
+    "blog_post_count": 152,
+    "search_volume_latest": null,
+    "search_volume_trend": null,
+    "monthly_search_total": null,
+    "est_click_total": 0
    },
    {
     "rank": 5,
-    "title": "단간론파 2x2 1월14일 출시, 한국어 지원 미정 속 플랫폼·가격 정리",
+    "title": "Armatus 1월7일 출시, 게임패스 데이원·플랫폼 정리",
     "keywords": [
-     "단간론파 2x2",
-     "단간론파 2x2 출시일",
-     "단간론파 2x2 한국어"
+     "Armatus 출시일",
+     "Armatus 게임패스"
     ],
-    "reason": "닌텐도 다이렉트에서 발표된 신작으로 2027년1월14일 PC·PS5·Xbox Series·스위치·스위치2 동시 출시. 네이버 검색량지수 100(상승 추세)으로 숫자가 가장 좋다. 트렌드 레이더 게임뉴스 블로그 후보에서 재활용. (네이버 검색량지수 100, 추세 상승, 경쟁글 181건)",
-    "outline": "1) 출시일·플랫폼 2) 게임 소개 3) 한국어 지원 미정이라는 점 4) 스위치2 게임 키 카드 방식 5) ✨ 구매 전 체크리스트",
-    "score": 6.5,
-    "game_name": "단간론파 2x2",
+    "reason": "트렌드 레이더 게임뉴스 후보 조사에서 확인한 신작으로, 1월7일 PC·PS5·Xbox·스위치2 동시 출시·게임패스 데이원이 공식 확정됐다. 카탈로그에 없는 신작 소식이다. (검색량지수 데이터 없음, 추세 데이터 없음, 경쟁글 56건) (카탈로그 없음 — 추가 필요).",
+    "outline": "1) 어떤 게임인가(초자연 로그라이트 슈터) 2) 출시일·플랫폼(1/7, PC·PS5·Xbox·스위치2) 3) 게임패스 데이원 포함 4) 코드·쿠폰 계획은 아직 없음(출시 후 확인 예정)",
+    "score": 6.0,
+    "game_name": "Armatus",
     "catalog_status": "없음",
-    "evidence_date": "2026-12-16",
-    "evidence_url": "https://www.gamemeca.com/en/view.php?gid=1780283",
-    "fact_check": "확인"
+    "evidence_date": "2026-08-01",
+    "evidence_url": "https://gamingbolt.com/?p=651601",
+    "fact_check": "확인",
+    "blog_post_count": 56,
+    "search_volume_latest": null,
+    "search_volume_trend": null,
+    "monthly_search_total": null,
+    "est_click_total": 0
    },
    {
     "rank": 6,
-    "title": "Fate/EXTRA Record 1월28일 한국어판 정식 출시, 가격·플랫폼 정리",
+    "title": "Until Dawn 2 PS5 단독 1월28일 출시, 가격·사양 정리",
     "keywords": [
-     "Fate EXTRA Record 출시일",
-     "페이트 엑스트라 레코드 한국어판",
-     "Fate EXTRA Record 가격"
+     "Until Dawn 2 출시일"
     ],
-    "reason": "아크시스템웍스 아시아 공식 공지로 한국어 패키지판·한정판 예약 판매가 12월3일 시작됐고(한정판 수주는 12월13일 마감), 출시일은 2027년1월28일(PS5·스위치2·스팀)로 복수 매체가 같은 날짜를 반복 확인 중. 근거 공지 자체는 29일 전이지만 출시가 27일 앞으로 다가온 '일정' 성격이라 신선도보다 확정성이 중요하다고 판단. (네이버 검색량지수 데이터 없음, 추세 데이터 없음, 경쟁글 144건)",
-    "outline": "1) 출시일·플랫폼 3종 2) 한국어판 퍼블리셔(아크시스템웍스 아시아) 3) 한정판 예약 마감(12/13)이라 일반판 구매 경로 안내 4) 원작과의 관계(2010년작 리메이크)",
-    "score": 5.5,
-    "game_name": "Fate/EXTRA Record",
+    "reason": "트렌드 레이더 게임뉴스 후보 조사에서 확인한 PS5 단독 신작(1/28 출시, 소니 공식 발표). 코드·쿠폰은 없는 싱글플레이 게임이라 score 는 낮지만 신작 소식 카테고리를 채운다. (검색량지수 데이터 없음, 추세 데이터 없음, 경쟁글 812건) (카탈로그 없음 — 추가 필요).",
+    "outline": "1) 전작과 이어지는 서바이벌 호러 시리즈 후속작 2) 출시일(1/28)·PS5 단독 3) 에디션 구성 4) 코드 없는 싱글 게임이라는 점(카탈로그 없음 — 추가 필요)",
+    "score": 4.5,
+    "game_name": "Until Dawn 2",
     "catalog_status": "없음",
-    "evidence_date": "2026-12-03",
-    "evidence_url": "https://www.arcsystemworks.asia/bbs/board.php?bo_table=notice&wr_id=1010",
-    "fact_check": "확인"
+    "evidence_date": "2026-09-10",
+    "evidence_url": "https://blog.playstation.com/?p=422640",
+    "fact_check": "확인",
+    "blog_post_count": 812,
+    "search_volume_latest": null,
+    "search_volume_trend": null,
+    "monthly_search_total": null,
+    "est_click_total": 0
    },
    {
     "rank": 7,
-    "title": "테라니그마 리메이크 스위치2판 1월14일 출시, 뭐가 달라졌나",
+    "title": "13Z: The Zodiac Trials 1월14일 출시, 한국어 자막 지원 확인",
     "keywords": [
-     "테라니그마 리메이크",
-     "테라니그마 스위치2",
-     "테라니그마 리메이크 출시일"
+     "13Z 더 조디악 트라이얼"
     ],
-    "reason": "90년대 SFC 명작 리메이크가 2027년1월14일 스위치2 에디션으로 나온다(닌텐도 공식 소프트웨어 페이지 발매일 기준). 한국어 지원·국내 발매 여부는 확인 안 됨. 추억 명작 수요는 있으나 검색량 숫자는 약함. (네이버 검색량지수 데이터 없음, 추세 데이터 없음, 경쟁글 16건)",
-    "outline": "1) 원작 소개(1995년) 2) 출시일(1/14)·플랫폼 3) 공식 확인된 변경점(해상도·프레임레이트) 4) 한국어 지원 미확인",
-    "score": 4.0,
-    "game_name": "테라니그마",
+    "reason": "트렌드 레이더 후보 조사에서 확인한 협동 로그라이트 신작(1/14 PS5·스위치2, 한국어 자막 지원). 경쟁글이 2건뿐으로 매우 적어 틈새가 크다. (검색량지수 데이터 없음, 추세 데이터 없음, 경쟁글 2건) (카탈로그 없음 — 추가 필요).",
+    "outline": "1) 협동 로그라이트 액션 소개 2) 출시일·플랫폼(1/14, PS5·스위치2) 3) 한국어 자막 지원 확인 4) 체험판(데모) 안내",
+    "score": 5.5,
+    "game_name": "13Z: The Zodiac Trials",
     "catalog_status": "없음",
-    "evidence_date": "2026-12-20",
-    "evidence_url": "https://www.nintendo.com/en-gb/Games/Nintendo-Switch-2-games/Terranigma-Nintendo-Switch-2-Edition-3250402.html",
-    "fact_check": "확인"
+    "evidence_date": "2026-08-27",
+    "evidence_url": "https://www.invenglobal.com/articles/25251/action-roguelike-13z-the-zodiac-trials-to-launch-on-january-14-2027",
+    "fact_check": "확인",
+    "blog_post_count": 2,
+    "search_volume_latest": null,
+    "search_volume_trend": null,
+    "monthly_search_total": null,
+    "est_click_total": 0
    },
    {
     "rank": 8,
-    "title": "닌텐도 스위치2 프로 컨트롤러 바이오하자드 리퀴엠 에디션 사전예약, 가격·출시일 정리",
+    "title": "Stranger Than Heaven 1월15일 출시, 한국어 지원 여부 정리",
     "keywords": [
-     "스위치2 프로컨트롤러 바이오하자드",
-     "바이오하자드 리퀴엠 컨트롤러",
-     "스위치2 프로컨트롤러 가격"
+     "Stranger Than Heaven 출시일"
     ],
-    "reason": "닌텐도 코리아 공식 액세서리 페이지에 새로 올라온 한정판 액세서리(2027-02-27 출시, 129,800원, 내장 amiibo 최초 탑재). 게임 자체가 아니라 액세서리 신제품 소식이라 카탈로그 쿠폰과는 무관하지만 신작 소식 카테고리의 틈새 소재. (네이버 검색량지수 데이터 없음, 추세 데이터 없음, 경쟁글 636건)",
-    "outline": "1) 바이오하자드 리퀴엠 테마·내장 amiibo 2) 가격·출시일 3) 기본 프로 컨트롤러와 스펙 동일 4) 예약 경로",
-    "score": 3.5,
-    "game_name": null,
-    "catalog_status": null,
-    "evidence_date": "2027-01-01",
-    "evidence_url": "https://www.nintendo.co.kr/hardware/switch2/accessories/index.html",
-    "fact_check": "확인"
+    "reason": "RGG 스튜디오(용과 같이 제작진)의 느와르 신작으로, 세가 공식 보도자료 기준 1월15일 PC·PS5·Xbox 동시 출시가 확정됐다. PS스토어에 한국어 버전이 등록돼 있어 국내 팬층 관심이 예상된다. (검색량지수 데이터 없음, 추세 데이터 없음, 경쟁글 306건) (카탈로그 없음 — 추가 필요).",
+    "outline": "1) 용과 같이 제작진 신작이라는 점 2) 출시일·플랫폼(1/15) 3) 한국어 지원 여부(확인 필요로 표기) 4) 에디션 구성",
+    "score": 5.0,
+    "game_name": "Stranger Than Heaven",
+    "catalog_status": "없음",
+    "evidence_date": "2026-06-08",
+    "evidence_url": "https://www.playnews.gg/en/release-dates/stranger-than-heaven-release-date-january-15-2027-on-pc-ps5-and-xbox-series",
+    "fact_check": "확인",
+    "blog_post_count": 306,
+    "search_volume_latest": null,
+    "search_volume_trend": null,
+    "monthly_search_total": null,
+    "est_click_total": 0
    },
    {
     "rank": 9,
-    "title": "PS5 QSSR 업스케일링 켜는 법, 지원 게임에서 그래픽 설정 확인하기",
+    "title": "트릭컬 리바이브 브랜드 사이트 런칭 기념 코드, 사도 모집 티켓 받는 법",
     "keywords": [
-     "PS5 QSSR",
-     "PS5 업스케일링 설정",
-     "PS5 그래픽 옵션 QSSR"
+     "트릭컬리바이브 코드",
+     "트릭컬리바이브 사도모집티켓"
     ],
-    "reason": "일반 PS5(프로 아닌 모델)에도 AI 업스케일링 QSSR이 적용된 패치로, 시스템 메뉴가 아니라 게임 내 그래픽 옵션에서 켜야 해서 모르는 사람이 많다. 쿠폰과 무관한 공략 꿀팁 소재지만 검색량지수는 확인됨. (네이버 검색량지수 15.1, 추세 하락, 경쟁글 192건)",
-    "outline": "1) QSSR·PSSR 차이 2) 게임 내 그래픽 옵션에서 켜는 법 3) 지원 게임(울버린·고스트 오브 요테이) 4) 안 될 때 체크리스트",
-    "score": 3.0,
-    "game_name": null,
-    "catalog_status": null,
+    "reason": "카탈로그에 반영된 트릭컬 리바이브 상시 코드(브랜드 사이트 런칭 기념, 사도 모집 티켓 10개+시온 포스터)를 다루는 이벤트 쿠폰 글이다. 상시 코드라 꾸준한 유입이 기대된다. (검색량지수 데이터 없음, 추세 데이터 없음, 경쟁글 440건)",
+    "outline": "1) 코드 입력하는 법(인게임 쿠폰 메뉴) 2) 받는 보상(사도 모집 티켓 10개·시온 포스터) 3) 상시 코드라 지금도 유효하다는 점 4) ECM 트릭컬 리바이브 쿠폰 페이지로 연결",
+    "score": 5.0,
+    "game_name": "트릭컬 리바이브",
+    "catalog_status": "있음_쿠폰있음",
     "evidence_date": "2027-01-01",
-    "evidence_url": "https://wccftech.com/sony-brings-ps5-pro-style-ai-upscaling-to-base-ps5-qssr/",
-    "fact_check": "확인"
+    "evidence_url": "https://trickcal-revive.com",
+    "fact_check": "확인",
+    "blog_post_count": 440,
+    "search_volume_latest": null,
+    "search_volume_trend": null,
+    "monthly_search_total": 10,
+    "est_click_total": 0
    },
    {
     "rank": 10,
-    "title": "검은사막 PC vs 니케, 오늘 나온 신년 쿠폰 중 뭘 챙겨야 하나",
+    "title": "슈퍼바이브 서비스 종료 2월26일, 환불 방법 정리",
     "keywords": [
-     "신년 쿠폰 비교",
-     "검은사막 니케 쿠폰",
-     "게임 신년 쿠폰 2027"
+     "슈퍼바이브 서비스 종료",
+     "슈퍼바이브 환불"
     ],
-    "reason": "위 1·2위 주제(검은사막 PC·니케)가 모두 오늘 확인된 공식 신년 코드라, 두 게임을 같이 하는 유저를 위한 비교 묶음 글로 트래픽을 한 번 더 모을 수 있다. 새로운 사실 조사 없이 1·2위 내용을 재구성하는 형태라 score는 낮게 뒀다. (네이버 검색량지수 데이터 없음, 추세 데이터 없음, 경쟁글 6593건)",
-    "outline": "1) 검은사막 PC 코드 요약(1위 글 요약) 2) 니케 코드 요약(2위 글 요약) 3) 두 코드 다 입력하는 순서 추천 4) 각 글로 연결하는 링크",
-    "score": 2.5,
-    "game_name": null,
-    "catalog_status": null,
-    "evidence_date": "2027-01-01",
-    "evidence_url": "https://kr.playblackdesert.com",
-    "fact_check": "확인"
+    "reason": "넥슨·띠어리크래프트 게임즈가 12월17일 공식 공지로 서비스 종료(2027-02-26)와 전액 환불 방침을 발표했다. 쿠폰 소재는 아니지만 결제 이력이 있는 유저의 검색 수요가 있어 업계 소식으로 다룬다. (검색량지수 데이터 없음, 추세 데이터 없음, 경쟁글 828건) (카탈로그 없음 — 추가 필요).",
+    "outline": "1) 종료일(2/26)·공지일(12/17) 2) 환불 방식(넥슨 캐시 전액) 3) 종료 전까지 이용 가능 여부 4) 카탈로그 없음 — 쿠폰 없는 게임이라 추가 불필요",
+    "score": 4.0,
+    "game_name": "슈퍼바이브",
+    "catalog_status": "없음",
+    "evidence_date": "2026-12-17",
+    "evidence_url": "https://www.newsis.com/view/NISX20261218_0003922000",
+    "fact_check": "확인",
+    "blog_post_count": 828,
+    "search_volume_latest": null,
+    "search_volume_trend": null,
+    "monthly_search_total": null,
+    "est_click_total": 0
    }
   ]
  },
